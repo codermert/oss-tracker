@@ -1,20 +1,20 @@
 # Önerilen Issue'lar
 
-_Son güncelleme: 2026-11-27 15:47 UTC_
+_Son güncelleme: 2026-11-28 14:43 UTC_
 
 Bu liste her gün otomatik güncellenir. Bir issue seçip PR açtığında
 `scripts/log_contribution.sh` ile `CONTRIBUTIONS.md`'ye kaydet.
 
 ## Python
 
-- [ ] [[Chore/Refactor] use sqlalchemy engine](https://github.com/langgenius/dify/issues/45584) — `langgenius/dify` (güncellendi: 2026-11-27)
-- [ ] [Revisión comunitaria: auditar el recibo del agua de Andalucía (5 revisiones independientes)](https://github.com/gsusI/vota-con-la-chola/issues/20) — `gsusI/vota-con-la-chola` (güncellendi: 2026-11-27)
-- [ ] [AP-11.3: Bestellübersicht und Excel (F-34, F-35)](https://github.com/DAPM-josephinum/mitgliederverwaltung_fjgenossenschaft/issues/73) — `DAPM-josephinum/mitgliederverwaltung_fjgenossenschaft` (güncellendi: 2026-11-27)
-- [ ] [AP-11.2: Öffentliche Seite und Bestellformular (F-31, F-32)](https://github.com/DAPM-josephinum/mitgliederverwaltung_fjgenossenschaft/issues/72) — `DAPM-josephinum/mitgliederverwaltung_fjgenossenschaft` (güncellendi: 2026-11-27)
-- [ ] [AP-11.1: Körbe verwalten (F-33)](https://github.com/DAPM-josephinum/mitgliederverwaltung_fjgenossenschaft/issues/71) — `DAPM-josephinum/mitgliederverwaltung_fjgenossenschaft` (güncellendi: 2026-11-27)
-- [ ] [Add an end-to-end test for `provena demo`](https://github.com/admiralpunk/Provena/issues/36) — `admiralpunk/Provena` (güncellendi: 2026-11-27)
-- [ ] [Bring 10 prototype agents up to 10 distinct eval cases](https://github.com/rupeshbharambe24/agents-for-everything/issues/30) — `rupeshbharambe24/agents-for-everything` (güncellendi: 2026-11-27)
-- [ ] [Show the retrieval method clearly in the console](https://github.com/admiralpunk/Provena/issues/35) — `admiralpunk/Provena` (güncellendi: 2026-11-27)
+- [ ] [build: add project URLs, keywords and classifiers to pyproject.toml](https://github.com/LolPanda2004/repoflow/issues/5) — `LolPanda2004/repoflow` (güncellendi: 2026-11-28)
+- [ ] [refactor: keep the package version in one place](https://github.com/LolPanda2004/repoflow/issues/4) — `LolPanda2004/repoflow` (güncellendi: 2026-11-28)
+- [ ] [docs: explain how to run the tests without Docker (as CI does)](https://github.com/LolPanda2004/repoflow/issues/3) — `LolPanda2004/repoflow` (güncellendi: 2026-11-28)
+- [ ] [fix: clear error for a bad REPOFLOW_TIMEOUT_S, and tests for core/config.py](https://github.com/LolPanda2004/repoflow/issues/2) — `LolPanda2004/repoflow` (güncellendi: 2026-11-28)
+- [ ] [docs: add a Configuration section listing all environment variables](https://github.com/LolPanda2004/repoflow/issues/1) — `LolPanda2004/repoflow` (güncellendi: 2026-11-28)
+- [ ] [Respect browser shortcuts on comparison report links](https://github.com/shuxiachai/academic-commercialization-agent/issues/524) — `shuxiachai/academic-commercialization-agent` (güncellendi: 2026-11-28)
+- [ ] [Revisión comunitaria: auditar el recibo del agua de Andalucía (5 revisiones independientes)](https://github.com/gsusI/vota-con-la-chola/issues/20) — `gsusI/vota-con-la-chola` (güncellendi: 2026-11-28)
+- [ ] [Add actor_act support for LIBERO-PRO](https://github.com/Elvin-yk/EvoAB/issues/36) — `Elvin-yk/EvoAB` (güncellendi: 2026-11-28)
 
 ## Javascript
 
