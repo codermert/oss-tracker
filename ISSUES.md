@@ -1,20 +1,20 @@
 # Önerilen Issue'lar
 
-_Son güncelleme: 2026-11-28 14:43 UTC_
+_Son güncelleme: 2026-11-29 14:43 UTC_
 
 Bu liste her gün otomatik güncellenir. Bir issue seçip PR açtığında
 `scripts/log_contribution.sh` ile `CONTRIBUTIONS.md`'ye kaydet.
 
 ## Python
 
-- [ ] [build: add project URLs, keywords and classifiers to pyproject.toml](https://github.com/LolPanda2004/repoflow/issues/5) — `LolPanda2004/repoflow` (güncellendi: 2026-11-28)
-- [ ] [refactor: keep the package version in one place](https://github.com/LolPanda2004/repoflow/issues/4) — `LolPanda2004/repoflow` (güncellendi: 2026-11-28)
-- [ ] [docs: explain how to run the tests without Docker (as CI does)](https://github.com/LolPanda2004/repoflow/issues/3) — `LolPanda2004/repoflow` (güncellendi: 2026-11-28)
-- [ ] [fix: clear error for a bad REPOFLOW_TIMEOUT_S, and tests for core/config.py](https://github.com/LolPanda2004/repoflow/issues/2) — `LolPanda2004/repoflow` (güncellendi: 2026-11-28)
-- [ ] [docs: add a Configuration section listing all environment variables](https://github.com/LolPanda2004/repoflow/issues/1) — `LolPanda2004/repoflow` (güncellendi: 2026-11-28)
-- [ ] [Respect browser shortcuts on comparison report links](https://github.com/shuxiachai/academic-commercialization-agent/issues/524) — `shuxiachai/academic-commercialization-agent` (güncellendi: 2026-11-28)
-- [ ] [Revisión comunitaria: auditar el recibo del agua de Andalucía (5 revisiones independientes)](https://github.com/gsusI/vota-con-la-chola/issues/20) — `gsusI/vota-con-la-chola` (güncellendi: 2026-11-28)
-- [ ] [Add actor_act support for LIBERO-PRO](https://github.com/Elvin-yk/EvoAB/issues/36) — `Elvin-yk/EvoAB` (güncellendi: 2026-11-28)
+- [ ] [Add a memorization case that separates training accuracy from held-out evaluation](https://github.com/sricharanreddycheruku/ml-failure-lab/issues/14) — `sricharanreddycheruku/ml-failure-lab` (güncellendi: 2026-11-29)
+- [ ] [Add a regression fixture for shared entities with unequal record counts](https://github.com/sricharanreddycheruku/ml-failure-lab/issues/5) — `sricharanreddycheruku/ml-failure-lab` (güncellendi: 2026-11-29)
+- [ ] [Add a case where an aggregate score hides failure in a predefined group](https://github.com/sricharanreddycheruku/ml-failure-lab/issues/13) — `sricharanreddycheruku/ml-failure-lab` (güncellendi: 2026-11-29)
+- [ ] [Technical feedback and implementation review for VATE](https://github.com/Poke-nushi/Verifiable-Agent-Trust-Envelope/issues/2) — `Poke-nushi/Verifiable-Agent-Trust-Envelope` (güncellendi: 2026-11-29)
+- [ ] [A tool write is sometimes logged as a USER edit](https://github.com/Besermenji/tr8s-studio/issues/16) — `Besermenji/tr8s-studio` (güncellendi: 2026-11-29)
+- [ ] [Text size setting: the UI type is small (feedback from CDM's Peter Kirn)](https://github.com/Besermenji/tr8s-studio/issues/26) — `Besermenji/tr8s-studio` (güncellendi: 2026-11-29)
+- [ ] [README screenshots: retake at a wider viewport](https://github.com/Besermenji/tr8s-studio/issues/25) — `Besermenji/tr8s-studio` (güncellendi: 2026-11-29)
+- [ ] [Change log: group per-step detail for the human view](https://github.com/Besermenji/tr8s-studio/issues/24) — `Besermenji/tr8s-studio` (güncellendi: 2026-11-29)
 
 ## Javascript
 
