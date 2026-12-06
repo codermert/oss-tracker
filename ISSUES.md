@@ -1,20 +1,20 @@
 # Önerilen Issue'lar
 
-_Son güncelleme: 2026-12-05 14:52 UTC_
+_Son güncelleme: 2026-12-06 14:51 UTC_
 
 Bu liste her gün otomatik güncellenir. Bir issue seçip PR açtığında
 `scripts/log_contribution.sh` ile `CONTRIBUTIONS.md`'ye kaydet.
 
 ## Python
 
-- [ ] [[good first issue] tests: cover to_dot export and diamond/dangling-edge deduplication in provenance/graph.py](https://github.com/Under-Research-Labs/CONTINUUM/issues/2194) — `Under-Research-Labs/CONTINUUM` (güncellendi: 2026-12-05)
-- [ ] [[good first issue] tests: cover empty-run rendering, malformed plan steps, and revocation counting in policy_review.py](https://github.com/Under-Research-Labs/CONTINUUM/issues/2193) — `Under-Research-Labs/CONTINUUM` (güncellendi: 2026-12-05)
-- [ ] [[good first issue] tests: cover negative-duration guard, Metrics.reset, and dashboard empty/uncertain sections in observability.py](https://github.com/Under-Research-Labs/CONTINUUM/issues/2192) — `Under-Research-Labs/CONTINUUM` (güncellendi: 2026-12-05)
-- [ ] [[good first issue] tests: cover missing-claim guards, artifact path fallbacks, and build_probe errors in evidence.py](https://github.com/Under-Research-Labs/CONTINUUM/issues/2191) — `Under-Research-Labs/CONTINUUM` (güncellendi: 2026-12-05)
-- [ ] [[good first issue] tests: cover approve_merge validation refusals and explicit source_anchor handling in merge.py](https://github.com/Under-Research-Labs/CONTINUUM/issues/2190) — `Under-Research-Labs/CONTINUUM` (güncellendi: 2026-12-05)
-- [ ] [Add a contributor quickstart for inventory rules and synthetic fixtures](https://github.com/AetherAi4/Protocol-Q/issues/17) — `AetherAi4/Protocol-Q` (güncellendi: 2026-12-05)
-- [ ] [confluence: space listing ignores label, where real filters by it](https://github.com/brekkylab/backlot/issues/1543) — `brekkylab/backlot` (güncellendi: 2026-12-05)
-- [ ] [`test_cookies_expire_with_tokens` is flaky](https://github.com/wemake-services/django-modern-rest/issues/1894) — `wemake-services/django-modern-rest` (güncellendi: 2026-12-05)
+- [ ] [Recognise more post-quantum schemes (FrodoKEM, Classic McEliece, BIKE) in iack-pqc](https://github.com/Anthonybryan2021/iack-framework/issues/52) — `Anthonybryan2021/iack-framework` (güncellendi: 2026-12-06)
+- [ ] [examples: 같은 비교를 JavaScript(fetch) 로 — compare_signals.mjs](https://github.com/younghwan91/fin-checkup/issues/66) — `younghwan91/fin-checkup` (güncellendi: 2026-12-06)
+- [ ] [Flag days that look like short-haul exception days](https://github.com/aamirtechs/truck-hos-doctor/issues/4) — `aamirtechs/truck-hos-doctor` (güncellendi: 2026-12-06)
+- [ ] [Let the audit cover only named drivers](https://github.com/aamirtechs/truck-hos-doctor/issues/3) — `aamirtechs/truck-hos-doctor` (güncellendi: 2026-12-06)
+- [ ] [docs: add quick MCP client table (Claude, Cursor, VS Code) to README.md](https://github.com/reillywalter/win-dev-doctor/issues/200) — `reillywalter/win-dev-doctor` (güncellendi: 2026-12-06)
+- [ ] [Recognize a split sleeper berth pair as a qualifying break](https://github.com/aamirtechs/truck-hos-doctor/issues/2) — `aamirtechs/truck-hos-doctor` (güncellendi: 2026-12-06)
+- [ ] [docs: add PyPI and MCP Registry badges to README.md](https://github.com/reillywalter/win-dev-doctor/issues/199) — `reillywalter/win-dev-doctor` (güncellendi: 2026-12-06)
+- [ ] [cli: add --no-emoji / plain ASCII status badge option](https://github.com/reillywalter/win-dev-doctor/issues/198) — `reillywalter/win-dev-doctor` (güncellendi: 2026-12-06)
 
 ## Javascript
 
