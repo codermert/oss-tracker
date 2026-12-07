@@ -1,20 +1,20 @@
 # Önerilen Issue'lar
 
-_Son güncelleme: 2026-12-06 14:51 UTC_
+_Son güncelleme: 2026-12-07 17:50 UTC_
 
 Bu liste her gün otomatik güncellenir. Bir issue seçip PR açtığında
 `scripts/log_contribution.sh` ile `CONTRIBUTIONS.md`'ye kaydet.
 
 ## Python
 
-- [ ] [Recognise more post-quantum schemes (FrodoKEM, Classic McEliece, BIKE) in iack-pqc](https://github.com/Anthonybryan2021/iack-framework/issues/52) — `Anthonybryan2021/iack-framework` (güncellendi: 2026-12-06)
-- [ ] [examples: 같은 비교를 JavaScript(fetch) 로 — compare_signals.mjs](https://github.com/younghwan91/fin-checkup/issues/66) — `younghwan91/fin-checkup` (güncellendi: 2026-12-06)
-- [ ] [Flag days that look like short-haul exception days](https://github.com/aamirtechs/truck-hos-doctor/issues/4) — `aamirtechs/truck-hos-doctor` (güncellendi: 2026-12-06)
-- [ ] [Let the audit cover only named drivers](https://github.com/aamirtechs/truck-hos-doctor/issues/3) — `aamirtechs/truck-hos-doctor` (güncellendi: 2026-12-06)
-- [ ] [docs: add quick MCP client table (Claude, Cursor, VS Code) to README.md](https://github.com/reillywalter/win-dev-doctor/issues/200) — `reillywalter/win-dev-doctor` (güncellendi: 2026-12-06)
-- [ ] [Recognize a split sleeper berth pair as a qualifying break](https://github.com/aamirtechs/truck-hos-doctor/issues/2) — `aamirtechs/truck-hos-doctor` (güncellendi: 2026-12-06)
-- [ ] [docs: add PyPI and MCP Registry badges to README.md](https://github.com/reillywalter/win-dev-doctor/issues/199) — `reillywalter/win-dev-doctor` (güncellendi: 2026-12-06)
-- [ ] [cli: add --no-emoji / plain ASCII status badge option](https://github.com/reillywalter/win-dev-doctor/issues/198) — `reillywalter/win-dev-doctor` (güncellendi: 2026-12-06)
+- [ ] [[Feature Request]: Add tests to fully cover all branches of the backend code.](https://github.com/oppia/oppia/issues/21308) — `oppia/oppia` (güncellendi: 2026-12-07)
+- [ ] [Document installing for one agent with the skills CLI](https://github.com/codalio/codalio-blueprint/issues/41) — `codalio/codalio-blueprint` (güncellendi: 2026-12-07)
+- [ ] [Add a smoke test for the rollout-collection CLI (training/rollout_collection.py, 0% coverage)](https://github.com/VirusHacks/parkinson-disease/issues/283) — `VirusHacks/parkinson-disease` (güncellendi: 2026-12-07)
+- [ ] [compare_code_to_params raises OverflowError on integers too large for a float](https://github.com/ML4SCI/DeepLense-AI-Scientist/issues/123) — `ML4SCI/DeepLense-AI-Scientist` (güncellendi: 2026-12-07)
+- [ ] [Put top_k in the cache key](https://github.com/Data-Engineering-for-Multimodal-AI/playbook-06-multimodal-graph-rag/issues/4) — `Data-Engineering-for-Multimodal-AI/playbook-06-multimodal-graph-rag` (güncellendi: 2026-12-07)
+- [ ] [Add power operation to calculator](https://github.com/Rajivswain-17/Github-Understand/issues/1) — `Rajivswain-17/Github-Understand` (güncellendi: 2026-12-07)
+- [ ] [Check keyboard-only navigation in macOS Receiver](https://github.com/indipranisha/GhostKeys/issues/20) — `indipranisha/GhostKeys` (güncellendi: 2026-12-07)
+- [ ] [Verify Windows Sender shortcuts after setup on Windows 11](https://github.com/indipranisha/GhostKeys/issues/19) — `indipranisha/GhostKeys` (güncellendi: 2026-12-07)
 
 ## Javascript
 
