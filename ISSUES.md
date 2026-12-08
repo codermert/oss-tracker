@@ -1,20 +1,20 @@
 # Önerilen Issue'lar
 
-_Son güncelleme: 2026-12-07 17:50 UTC_
+_Son güncelleme: 2026-12-08 17:25 UTC_
 
 Bu liste her gün otomatik güncellenir. Bir issue seçip PR açtığında
 `scripts/log_contribution.sh` ile `CONTRIBUTIONS.md`'ye kaydet.
 
 ## Python
 
-- [ ] [[Feature Request]: Add tests to fully cover all branches of the backend code.](https://github.com/oppia/oppia/issues/21308) — `oppia/oppia` (güncellendi: 2026-12-07)
-- [ ] [Document installing for one agent with the skills CLI](https://github.com/codalio/codalio-blueprint/issues/41) — `codalio/codalio-blueprint` (güncellendi: 2026-12-07)
-- [ ] [Add a smoke test for the rollout-collection CLI (training/rollout_collection.py, 0% coverage)](https://github.com/VirusHacks/parkinson-disease/issues/283) — `VirusHacks/parkinson-disease` (güncellendi: 2026-12-07)
-- [ ] [compare_code_to_params raises OverflowError on integers too large for a float](https://github.com/ML4SCI/DeepLense-AI-Scientist/issues/123) — `ML4SCI/DeepLense-AI-Scientist` (güncellendi: 2026-12-07)
-- [ ] [Put top_k in the cache key](https://github.com/Data-Engineering-for-Multimodal-AI/playbook-06-multimodal-graph-rag/issues/4) — `Data-Engineering-for-Multimodal-AI/playbook-06-multimodal-graph-rag` (güncellendi: 2026-12-07)
-- [ ] [Add power operation to calculator](https://github.com/Rajivswain-17/Github-Understand/issues/1) — `Rajivswain-17/Github-Understand` (güncellendi: 2026-12-07)
-- [ ] [Check keyboard-only navigation in macOS Receiver](https://github.com/indipranisha/GhostKeys/issues/20) — `indipranisha/GhostKeys` (güncellendi: 2026-12-07)
-- [ ] [Verify Windows Sender shortcuts after setup on Windows 11](https://github.com/indipranisha/GhostKeys/issues/19) — `indipranisha/GhostKeys` (güncellendi: 2026-12-07)
+- [ ] [Document the train.py arguments and fix --gradient_checkpointing](https://github.com/soynade-research/oolel-trainer/issues/6) — `soynade-research/oolel-trainer` (güncellendi: 2026-12-08)
+- [ ] [Add a Bambara example to the usage section](https://github.com/soynade-research/oolel-translator/issues/7) — `soynade-research/oolel-translator` (güncellendi: 2026-12-08)
+- [ ] [Add a quick-start retrieval example](https://github.com/soynade-research/oolel-embed/issues/8) — `soynade-research/oolel-embed` (güncellendi: 2026-12-08)
+- [ ] [fix(frontend): editing a delivery challan shows the item's new GST rate and HSN, not the ones saved on the challan](https://github.com/nikhilb2/simple-invoicing-free-gst-billing-software/issues/1613) — `nikhilb2/simple-invoicing-free-gst-billing-software` (güncellendi: 2026-12-08)
+- [ ] [Clean up the README structure](https://github.com/soynade-research/oolel-embed/issues/7) — `soynade-research/oolel-embed` (güncellendi: 2026-12-08)
+- [ ] [Read the Hugging Face token from the environment in train.sh](https://github.com/soynade-research/oolel-trainer/issues/5) — `soynade-research/oolel-trainer` (güncellendi: 2026-12-08)
+- [ ] [Fix the attn_implementation value in train.sh](https://github.com/soynade-research/oolel-trainer/issues/4) — `soynade-research/oolel-trainer` (güncellendi: 2026-12-08)
+- [ ] [Make tool-output truncation limit configurable](https://github.com/aleducode/cc-search/issues/3) — `aleducode/cc-search` (güncellendi: 2026-12-08)
 
 ## Javascript
 
