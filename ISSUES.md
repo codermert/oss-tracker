@@ -1,20 +1,20 @@
 # Önerilen Issue'lar
 
-_Son güncelleme: 2026-12-09 19:39 UTC_
+_Son güncelleme: 2026-12-10 21:35 UTC_
 
 Bu liste her gün otomatik güncellenir. Bir issue seçip PR açtığında
 `scripts/log_contribution.sh` ile `CONTRIBUTIONS.md`'ye kaydet.
 
 ## Python
 
-- [ ] [fix() puts a space inside numbers: 1,000.50 becomes 1, 000. 50](https://github.com/omarelshamy25x/shamy-tarqim/issues/6) — `omarelshamy25x/shamy-tarqim` (güncellendi: 2026-12-09)
-- [ ] [Reject an empty ID when showing a context pack](https://github.com/escoffier-labs/brigadestack/issues/3495) — `escoffier-labs/brigadestack` (güncellendi: 2026-12-09)
-- [ ] [Add a 'focus-visible' state improvement to existing focus styles](https://github.com/BistaDinesh03/critique/issues/862) — `BistaDinesh03/critique` (güncellendi: 2026-12-09)
-- [ ] [Align audit-alert documentation with actual coverage states](https://github.com/hermes-labs-ai/little-canary/issues/173) — `hermes-labs-ai/little-canary` (güncellendi: 2026-12-09)
-- [ ] [`std.iter`: add `take`, `zip`, `enumerate` and `fold`](https://github.com/prismio-lang/prismio/issues/11) — `prismio-lang/prismio` (güncellendi: 2026-12-09)
-- [ ] [`export naked section(".text.boot") fn` aborts inside LLVM on macOS](https://github.com/prismio-lang/prismio/issues/10) — `prismio-lang/prismio` (güncellendi: 2026-12-09)
-- [ ] [A call with 65 to 128 arguments ends in `internal backend error`](https://github.com/prismio-lang/prismio/issues/9) — `prismio-lang/prismio` (güncellendi: 2026-12-09)
-- [ ] [Two declarations with the same name are not refused](https://github.com/prismio-lang/prismio/issues/8) — `prismio-lang/prismio` (güncellendi: 2026-12-09)
+- [ ] [Revisión comunitaria: auditar el recibo del agua de Andalucía (5 revisiones independientes)](https://github.com/gsusI/vota-con-la-chola/issues/20) — `gsusI/vota-con-la-chola` (güncellendi: 2026-12-10)
+- [ ] [Document tokenizer pitfalls with a test](https://github.com/Xeltic69/wmverify/issues/2) — `Xeltic69/wmverify` (güncellendi: 2026-12-10)
+- [ ] [Add a worked example notebook or script for the HTTP API](https://github.com/Xeltic69/wmverify/issues/1) — `Xeltic69/wmverify` (güncellendi: 2026-12-10)
+- [ ] [Add an SPDX SBOM variant of an existing fixture](https://github.com/Xeltic69/vex-conformance/issues/2) — `Xeltic69/vex-conformance` (güncellendi: 2026-12-10)
+- [ ] [Add fixtures with OS packages (deb/rpm/apk)](https://github.com/Xeltic69/vex-conformance/issues/1) — `Xeltic69/vex-conformance` (güncellendi: 2026-12-10)
+- [ ] [Compare seller street address lines](https://github.com/Xeltic69/twinvoice/issues/2) — `Xeltic69/twinvoice` (güncellendi: 2026-12-10)
+- [ ] [Read dates in more formats than 102 (CCYYMMDD)](https://github.com/Xeltic69/twinvoice/issues/1) — `Xeltic69/twinvoice` (güncellendi: 2026-12-10)
+- [ ] [Document MessageRefId / DocRefId structure with examples](https://github.com/Xeltic69/carfkit/issues/2) — `Xeltic69/carfkit` (güncellendi: 2026-12-10)
 
 ## Javascript
 
