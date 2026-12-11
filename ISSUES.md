@@ -1,20 +1,20 @@
 # Önerilen Issue'lar
 
-_Son güncelleme: 2026-12-10 21:35 UTC_
+_Son güncelleme: 2026-12-11 22:38 UTC_
 
 Bu liste her gün otomatik güncellenir. Bir issue seçip PR açtığında
 `scripts/log_contribution.sh` ile `CONTRIBUTIONS.md`'ye kaydet.
 
 ## Python
 
-- [ ] [Revisión comunitaria: auditar el recibo del agua de Andalucía (5 revisiones independientes)](https://github.com/gsusI/vota-con-la-chola/issues/20) — `gsusI/vota-con-la-chola` (güncellendi: 2026-12-10)
-- [ ] [Document tokenizer pitfalls with a test](https://github.com/Xeltic69/wmverify/issues/2) — `Xeltic69/wmverify` (güncellendi: 2026-12-10)
-- [ ] [Add a worked example notebook or script for the HTTP API](https://github.com/Xeltic69/wmverify/issues/1) — `Xeltic69/wmverify` (güncellendi: 2026-12-10)
-- [ ] [Add an SPDX SBOM variant of an existing fixture](https://github.com/Xeltic69/vex-conformance/issues/2) — `Xeltic69/vex-conformance` (güncellendi: 2026-12-10)
-- [ ] [Add fixtures with OS packages (deb/rpm/apk)](https://github.com/Xeltic69/vex-conformance/issues/1) — `Xeltic69/vex-conformance` (güncellendi: 2026-12-10)
-- [ ] [Compare seller street address lines](https://github.com/Xeltic69/twinvoice/issues/2) — `Xeltic69/twinvoice` (güncellendi: 2026-12-10)
-- [ ] [Read dates in more formats than 102 (CCYYMMDD)](https://github.com/Xeltic69/twinvoice/issues/1) — `Xeltic69/twinvoice` (güncellendi: 2026-12-10)
-- [ ] [Document MessageRefId / DocRefId structure with examples](https://github.com/Xeltic69/carfkit/issues/2) — `Xeltic69/carfkit` (güncellendi: 2026-12-10)
+- [ ] [Email tool: daily send limit never resets; EMAIL_DRY_RUN only honors exact 'true'](https://github.com/TMHSDigital/DeepSeek-Wrapper/issues/59) — `TMHSDigital/DeepSeek-Wrapper` (güncellendi: 2026-12-11)
+- [ ] [Saving keys in Settings deletes comments and blank lines from .env](https://github.com/TMHSDigital/DeepSeek-Wrapper/issues/58) — `TMHSDigital/DeepSeek-Wrapper` (güncellendi: 2026-12-11)
+- [ ] [Changing one email or search setting in Settings does not update the running tool](https://github.com/TMHSDigital/DeepSeek-Wrapper/issues/57) — `TMHSDigital/DeepSeek-Wrapper` (güncellendi: 2026-12-11)
+- [ ] [Text tool calls pass numbers as strings and drop booleans](https://github.com/TMHSDigital/DeepSeek-Wrapper/issues/56) — `TMHSDigital/DeepSeek-Wrapper` (güncellendi: 2026-12-11)
+- [ ] [Email tool caches sends: an identical second email is reported sent but not sent](https://github.com/TMHSDigital/DeepSeek-Wrapper/issues/55) — `TMHSDigital/DeepSeek-Wrapper` (güncellendi: 2026-12-11)
+- [ ] [docs: repair dead citations in the October 2026 evidence review](https://github.com/aplicy-com/guarded-trader/issues/20) — `aplicy-com/guarded-trader` (güncellendi: 2026-12-11)
+- [ ] [Docs: normalize punctuation in the Chinese manual (docs/manual-zh.md)](https://github.com/kufeng76/compound-ops/issues/9) — `kufeng76/compound-ops` (güncellendi: 2026-12-11)
+- [ ] [Chore: remove the unused STUB_PHASE branch in the CLI dispatcher](https://github.com/kufeng76/compound-ops/issues/8) — `kufeng76/compound-ops` (güncellendi: 2026-12-11)
 
 ## Javascript
 
