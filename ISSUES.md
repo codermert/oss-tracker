@@ -1,20 +1,20 @@
 # Önerilen Issue'lar
 
-_Son güncelleme: 2026-12-12 21:13 UTC_
+_Son güncelleme: 2026-12-13 20:35 UTC_
 
 Bu liste her gün otomatik güncellenir. Bir issue seçip PR açtığında
 `scripts/log_contribution.sh` ile `CONTRIBUTIONS.md`'ye kaydet.
 
 ## Python
 
-- [ ] [generate_text and chat_completion can return a dict instead of a string](https://github.com/TMHSDigital/DeepSeek-Wrapper/issues/117) — `TMHSDigital/DeepSeek-Wrapper` (güncellendi: 2026-12-12)
-- [ ] [Chat page: empty date labels above hidden messages, broken name truncation, export without dates](https://github.com/TMHSDigital/DeepSeek-Wrapper/issues/116) — `TMHSDigital/DeepSeek-Wrapper` (güncellendi: 2026-12-12)
-- [ ] [Copying .env.example as instructed registers four tools with fake keys](https://github.com/TMHSDigital/DeepSeek-Wrapper/issues/100) — `TMHSDigital/DeepSeek-Wrapper` (güncellendi: 2026-12-12)
-- [ ] [README tool-calling example raises KeyError: tool_usage items have no 'tool' key](https://github.com/TMHSDigital/DeepSeek-Wrapper/issues/97) — `TMHSDigital/DeepSeek-Wrapper` (güncellendi: 2026-12-12)
-- [ ] [Copy buttons on code blocks in replies do nothing](https://github.com/TMHSDigital/DeepSeek-Wrapper/issues/83) — `TMHSDigital/DeepSeek-Wrapper` (güncellendi: 2026-12-12)
-- [ ] ["Extract answer only" matches words like "results" and replaces replies with fragments](https://github.com/TMHSDigital/DeepSeek-Wrapper/issues/81) — `TMHSDigital/DeepSeek-Wrapper` (güncellendi: 2026-12-12)
-- [ ] [Email tool accepts BCC recipients but never sends to them](https://github.com/TMHSDigital/DeepSeek-Wrapper/issues/79) — `TMHSDigital/DeepSeek-Wrapper` (güncellendi: 2026-12-12)
-- [ ] [Weather tool never calls OpenWeatherMap when a key is configured](https://github.com/TMHSDigital/DeepSeek-Wrapper/issues/74) — `TMHSDigital/DeepSeek-Wrapper` (güncellendi: 2026-12-12)
+- [ ] [`iterative_train.py` accepts `--learning-rate nan` and `--learning-rate inf`](https://github.com/ML4SCI/DeepLense-AI-Scientist/issues/321) — `ML4SCI/DeepLense-AI-Scientist` (güncellendi: 2026-12-13)
+- [ ] [train_ppo.py: add --env-id so PPO trains on Push-L and Push-T with posts](https://github.com/CLICKPCLICK/modo-sim/issues/6) — `CLICKPCLICK/modo-sim` (güncellendi: 2026-12-13)
+- [ ] [Plot script for the expert-data dose-response curve](https://github.com/CLICKPCLICK/modo-sim/issues/7) — `CLICKPCLICK/modo-sim` (güncellendi: 2026-12-13)
+- [ ] [Docs: explain Spearman and MMRV in plain words, with a tiny example](https://github.com/CLICKPCLICK/modo-sim/issues/8) — `CLICKPCLICK/modo-sim` (güncellendi: 2026-12-13)
+- [ ] [Timeout for process termination upon receiving sigterm should be a user configurable parameter](https://github.com/pytorch/pytorch/issues/119856) — `pytorch/pytorch` (güncellendi: 2026-12-13)
+- [ ] [Plot: imagined vs real score for every policy (scatter)](https://github.com/CLICKPCLICK/modo-sim/issues/4) — `CLICKPCLICK/modo-sim` (güncellendi: 2026-12-13)
+- [ ] [Colab quickstart for Push-L](https://github.com/CLICKPCLICK/modo-sim/issues/5) — `CLICKPCLICK/modo-sim` (güncellendi: 2026-12-13)
+- [ ] [New task: a fourth block shape (for example a U or a plus sign)](https://github.com/CLICKPCLICK/modo-sim/issues/2) — `CLICKPCLICK/modo-sim` (güncellendi: 2026-12-13)
 
 ## Javascript
 
