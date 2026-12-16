@@ -1,50 +1,50 @@
 # Önerilen Issue'lar
 
-_Son güncelleme: 2026-12-16 01:43 UTC_
+_Son güncelleme: 2026-12-16 16:28 UTC_
 
 Bu liste her gün otomatik güncellenir. Bir issue seçip PR açtığında
 `scripts/log_contribution.sh` ile `CONTRIBUTIONS.md`'ye kaydet.
 
 ## Python
 
-- [ ] [hubspot: GET /crm/v3/properties/{objectType}/{propertyName} is a 404, where real serves that property's definition](https://github.com/brekkylab/backlot/issues/1926) — `brekkylab/backlot` (güncellendi: 2026-12-16)
-- [ ] [Docs: say in both READMEs that VM mode sets the system up for the virtual machine's hardware](https://github.com/hackinglabs-stack/install-os-in-usb/issues/59) — `hackinglabs-stack/install-os-in-usb` (güncellendi: 2026-12-16)
-- [ ] [Form: use the form's spelling for this computer's language (it_IT.utf8, de_DE)](https://github.com/hackinglabs-stack/install-os-in-usb/issues/57) — `hackinglabs-stack/install-os-in-usb` (güncellendi: 2026-12-16)
+- [ ] [Documenter les possibilités pour voter et les exemples existants](https://github.com/dataforgoodfr/15-Les-cahiers-pour-decider-et-agir/issues/260) — `dataforgoodfr/15-Les-cahiers-pour-decider-et-agir` (güncellendi: 2026-12-16)
+- [ ] [[feature] Flip a coin / roll a dice](https://github.com/vanshsharma69/ronnie/issues/104) — `vanshsharma69/ronnie` (güncellendi: 2026-12-16)
+- [ ] [[Bug] docs/business/COMMERCIAL.md says COBOL copybooks do not resolve, but they have since 0.59](https://github.com/repowise-dev/repowise/issues/7412) — `repowise-dev/repowise` (güncellendi: 2026-12-16)
+- [ ] [Recognize quoted image candidates inside CSS image-set()](https://github.com/Foxy9795/packready/issues/48) — `Foxy9795/packready` (güncellendi: 2026-12-16)
+- [ ] [Translate an existing Python solution into another language](https://github.com/Huerte/algo-solutions/issues/639) — `Huerte/algo-solutions` (güncellendi: 2026-12-16)
+- [ ] [Add `--markdown` output for PR comments](https://github.com/karthik1219/flakyguard/issues/31) — `karthik1219/flakyguard` (güncellendi: 2026-12-16)
+- [ ] [chore(make): add lint and format-check targets to Makefile matching ruff.toml](https://github.com/StellarCanary/ProtocolCanary-Fixtures/issues/759) — `StellarCanary/ProtocolCanary-Fixtures` (güncellendi: 2026-12-16)
 - [ ] [Revisión comunitaria: auditar el recibo del agua de Andalucía (5 revisiones independientes)](https://github.com/gsusI/vota-con-la-chola/issues/20) — `gsusI/vota-con-la-chola` (güncellendi: 2026-12-16)
-- [ ] [Machine-readable audit output (--json) with CI exit code](https://github.com/aniketatgithub/compactionguard/issues/7) — `aniketatgithub/compactionguard` (güncellendi: 2026-12-16)
-- [ ] [CSV calibration input (score,correct columns)](https://github.com/aniketatgithub/conformal-gate/issues/2) — `aniketatgithub/conformal-gate` (güncellendi: 2026-12-16)
-- [ ] [Docs: recipe for transactional enqueue from Django](https://github.com/Shreyash021104/job-queue/issues/16) — `Shreyash021104/job-queue` (güncellendi: 2026-12-16)
-- [ ] [cargo semver-checks in CI](https://github.com/OlexiyOdarchuk/monobank-rs/issues/20) — `OlexiyOdarchuk/monobank-rs` (güncellendi: 2026-12-16)
 
 ## Javascript
 
-- [ ] [code_metrics: testCaseCount misses chained modifiers such as it.skip.each and test.only.each](https://github.com/nxtg-ai/forge-plugin/issues/192) — `nxtg-ai/forge-plugin` (güncellendi: 2026-12-16)
-- [ ] [code_metrics: totalLines is not measured when a source file name has a space](https://github.com/nxtg-ai/forge-plugin/issues/194) — `nxtg-ai/forge-plugin` (güncellendi: 2026-12-16)
-- [ ] [MCP server: test the 10-second request timeout, and retry a response body that stalls](https://github.com/Drix10/ai-resources/issues/148) — `Drix10/ai-resources` (güncellendi: 2026-12-16)
-- [ ] [Reject a `ranges` key that is not a Rust identifier](https://github.com/codepacct/codepact-core/issues/68) — `codepacct/codepact-core` (güncellendi: 2026-12-16)
-- [ ] [Signals page: link each rising name to a search for it](https://github.com/Drix10/ai-resources/issues/159) — `Drix10/ai-resources` (güncellendi: 2026-12-16)
-- [ ] [Pipeline: look up the run branches once per upload, not once per folder](https://github.com/Drix10/ai-resources/issues/158) — `Drix10/ai-resources` (güncellendi: 2026-12-16)
-- [ ] [Pipeline: refresh the lockfile (npm audit reports undici and ws, and a misleading cheerio advice)](https://github.com/Drix10/ai-resources/issues/157) — `Drix10/ai-resources` (güncellendi: 2026-12-16)
-- [ ] [MCP: refresh the lockfile (npm audit reports cross-spawn, hono and @hono/node-server)](https://github.com/Drix10/ai-resources/issues/155) — `Drix10/ai-resources` (güncellendi: 2026-12-16)
+- [ ] [[BACKEND] feat(game): enrich PGN export headers with WhiteElo, BlackElo, TimeControl, and Variant tags in pgnService.js](https://github.com/Kaycee276/Chesster/issues/884) — `Kaycee276/Chesster` (güncellendi: 2026-12-16)
+- [ ] [[BACKEND] feat(health): add Redis Streams consumer lag and matchmaking queue depth to /health/detailed in healthRoutes.js](https://github.com/Kaycee276/Chesster/issues/883) — `Kaycee276/Chesster` (güncellendi: 2026-12-16)
+- [ ] [[BACKEND] feat(escrow): add Zod request validation middleware to POST /api/escrow/resolve in escrowRoutes.js](https://github.com/Kaycee276/Chesster/issues/882) — `Kaycee276/Chesster` (güncellendi: 2026-12-16)
+- [ ] [[BACKEND] feat(config): validate JWT_SECRET, REDIS_URL, and ESCROW_CONTRACT_ADDRESS format in envValidator.js](https://github.com/Kaycee276/Chesster/issues/881) — `Kaycee276/Chesster` (güncellendi: 2026-12-16)
+- [ ] [[CONTRACTS] refactor(escrow): replace manual acquire_reentrancy/release_reentrancy in create_match_internal with RAII ReentrancyGuard](https://github.com/Kaycee276/Chesster/issues/873) — `Kaycee276/Chesster` (güncellendi: 2026-12-16)
+- [ ] [[CONTRACTS] feat(escrow): emit typed MatchCreatedEvent and MatchJoinedEvent structs with token and wager metadata](https://github.com/Kaycee276/Chesster/issues/874) — `Kaycee276/Chesster` (güncellendi: 2026-12-16)
+- [ ] [[DEVOPS] ci(docker): add multi-stage Hadolint and Trivy container image scan job to security-audit.yml](https://github.com/Kaycee276/Chesster/issues/867) — `Kaycee276/Chesster` (güncellendi: 2026-12-16)
+- [ ] [[DOCS] docs(guides): author Chesster chess-variant ruleset and anti-cheat telemetry transparency guide in docs/](https://github.com/Kaycee276/Chesster/issues/863) — `Kaycee276/Chesster` (güncellendi: 2026-12-16)
 
 ## Typescript
 
-- [ ] [i18n: o cartão de planilha da Nova campanha não tem tradução em inglês](https://github.com/melgarafael/DeskcommCRM/issues/6368) — `melgarafael/DeskcommCRM` (güncellendi: 2026-12-16)
-- [ ] [[docs] Requirements from ADR-006 (data and AI)](https://github.com/Open-Hub-Tec/yucu-protocol/issues/286) — `Open-Hub-Tec/yucu-protocol` (güncellendi: 2026-12-16)
-- [ ] [[uml] Sequence diagram: an artisan gets paid in pesos](https://github.com/Open-Hub-Tec/yucu-protocol/issues/269) — `Open-Hub-Tec/yucu-protocol` (güncellendi: 2026-12-16)
-- [ ] [[docs] Remove unsupported claims from the pitch deck and the dossier](https://github.com/Open-Hub-Tec/yucu-protocol/issues/261) — `Open-Hub-Tec/yucu-protocol` (güncellendi: 2026-12-16)
-- [ ] [[docs] English summary for ADR-007](https://github.com/Open-Hub-Tec/yucu-protocol/issues/237) — `Open-Hub-Tec/yucu-protocol` (güncellendi: 2026-12-16)
-- [ ] [Build the organizer breadcrumb trails from shared steps](https://github.com/openpickleball/frontend/issues/680) — `openpickleball/frontend` (güncellendi: 2026-12-16)
-- [ ] [CI: format and lint checks plus Dependabot](https://github.com/David1984TK/orbita/issues/33) — `David1984TK/orbita` (güncellendi: 2026-12-16)
-- [ ] [Landing: optimize images (WebP/AVIF, responsive sizes, lazy loading)](https://github.com/David1984TK/orbita/issues/29) — `David1984TK/orbita` (güncellendi: 2026-12-16)
+- [ ] [Tests for the sign-in sheet](https://github.com/milepost-labs/milepost/issues/802) — `milepost-labs/milepost` (güncellendi: 2026-12-16)
+- [ ] [sign-fee-bump: unit-test logFeeBumpRequest log level by status](https://github.com/SmartDropLabs/smartdrop-frontend/issues/891) — `SmartDropLabs/smartdrop-frontend` (güncellendi: 2026-12-16)
+- [ ] [Tests for withdrawing an application](https://github.com/milepost-labs/milepost/issues/801) — `milepost-labs/milepost` (güncellendi: 2026-12-16)
+- [ ] [Add Rust (Cargo) stack detection to `factory init`](https://github.com/agentrail-co/software-factory/issues/99) — `agentrail-co/software-factory` (güncellendi: 2026-12-16)
+- [ ] [docs(treasury): document API contracts, invariants, and error semantics for comebackhere-backend/src/routes/treasury.ts](https://github.com/WHEELBACK/COMEBACKHERE/issues/1292) — `WHEELBACK/COMEBACKHERE` (güncellendi: 2026-12-16)
+- [ ] [[BE-336] GET /webhooks still returns each webhook's signing secret ([BE-233] never landed)](https://github.com/CodeGirlsInc/FrieghtFlow/issues/1949) — `CodeGirlsInc/FrieghtFlow` (güncellendi: 2026-12-16)
+- [ ] [Tests for the protocol settings card: loading and errors](https://github.com/milepost-labs/milepost/issues/797) — `milepost-labs/milepost` (güncellendi: 2026-12-16)
+- [ ] [Support Intel macOS and Linux ARM64 in install-gitleaks.sh and verifier digest manifest](https://github.com/agentrail-co/software-factory/issues/173) — `agentrail-co/software-factory` (güncellendi: 2026-12-16)
 
 ## Dart
 
-- [ ] [Add accessible screen descriptions for the four demo dashboards](https://github.com/Tomadm21/pulshain/issues/5) — `Tomadm21/pulshain` (güncellendi: 2026-12-16)
-- [ ] [Add a Windows checksum example to the iPhone guide](https://github.com/Tomadm21/pulshain/issues/2) — `Tomadm21/pulshain` (güncellendi: 2026-12-16)
-- [ ] [[woc-2027] test: add a widget test for FlightRecorderOverlay](https://github.com/syntax-error002/flight_recorder/issues/11) — `syntax-error002/flight_recorder` (güncellendi: 2026-12-16)
-- [ ] [[woc-2027] test: add unit tests for FlightLifecycleObserver](https://github.com/syntax-error002/flight_recorder/issues/10) — `syntax-error002/flight_recorder` (güncellendi: 2026-12-16)
-- [ ] [[woc-2027] test: add unit tests for FlightRecorderNavigatorObserver](https://github.com/syntax-error002/flight_recorder/issues/9) — `syntax-error002/flight_recorder` (güncellendi: 2026-12-16)
-- [ ] [[woc-2027] docs: add --import and --help to the README CLI options table](https://github.com/syntax-error002/flight_recorder/issues/8) — `syntax-error002/flight_recorder` (güncellendi: 2026-12-16)
-- [ ] [docs: document web-only apps and web builds for the Core template](https://github.com/VeryGoodOpenSource/very_good_cli/issues/1879) — `VeryGoodOpenSource/very_good_cli` (güncellendi: 2026-12-15)
-- [ ] [[ffigen] Include Clang diagnostics in HeaderParserException.message](https://github.com/dart-lang/native/issues/3849) — `dart-lang/native` (güncellendi: 2026-12-15)
+- [ ] [Character card import sheet says "Character Card V2" for V1 cards](https://github.com/blorpleapp/blorple/issues/428) — `blorpleapp/blorple` (güncellendi: 2026-12-16)
+- [ ] [Localize the Error Log screen](https://github.com/blorpleapp/blorple/issues/427) — `blorpleapp/blorple` (güncellendi: 2026-12-16)
+- [ ] [Skill index is added to the system prompt even when load_skill is not offered](https://github.com/blorpleapp/blorple/issues/426) — `blorpleapp/blorple` (güncellendi: 2026-12-16)
+- [ ] [Overheating message recommends Qwen3 0.6B even when that is the model that overheated](https://github.com/blorpleapp/blorple/issues/425) — `blorpleapp/blorple` (güncellendi: 2026-12-16)
+- [ ] [Unexpected crashes are filed under "storage" in the Error Log](https://github.com/blorpleapp/blorple/issues/424) — `blorpleapp/blorple` (güncellendi: 2026-12-16)
+- [ ] [docs: document web-only apps and web builds for the Core template](https://github.com/VeryGoodOpenSource/very_good_cli/issues/1879) — `VeryGoodOpenSource/very_good_cli` (güncellendi: 2026-12-16)
+- [ ] [Save a chat to a file](https://github.com/zamansheikh/smolflock/issues/26) — `zamansheikh/smolflock` (güncellendi: 2026-12-16)
+- [ ] [Small-model checklist for phones: which GGUF models and quants run usably with llamafu](https://github.com/local-llm-net/llamafu/issues/37) — `local-llm-net/llamafu` (güncellendi: 2026-12-16)
