@@ -1,50 +1,50 @@
 # Önerilen Issue'lar
 
-_Son güncelleme: 2026-12-16 16:28 UTC_
+_Son güncelleme: 2026-12-17 12:03 UTC_
 
 Bu liste her gün otomatik güncellenir. Bir issue seçip PR açtığında
 `scripts/log_contribution.sh` ile `CONTRIBUTIONS.md`'ye kaydet.
 
 ## Python
 
-- [ ] [Documenter les possibilités pour voter et les exemples existants](https://github.com/dataforgoodfr/15-Les-cahiers-pour-decider-et-agir/issues/260) — `dataforgoodfr/15-Les-cahiers-pour-decider-et-agir` (güncellendi: 2026-12-16)
-- [ ] [[feature] Flip a coin / roll a dice](https://github.com/vanshsharma69/ronnie/issues/104) — `vanshsharma69/ronnie` (güncellendi: 2026-12-16)
-- [ ] [[Bug] docs/business/COMMERCIAL.md says COBOL copybooks do not resolve, but they have since 0.59](https://github.com/repowise-dev/repowise/issues/7412) — `repowise-dev/repowise` (güncellendi: 2026-12-16)
-- [ ] [Recognize quoted image candidates inside CSS image-set()](https://github.com/Foxy9795/packready/issues/48) — `Foxy9795/packready` (güncellendi: 2026-12-16)
-- [ ] [Translate an existing Python solution into another language](https://github.com/Huerte/algo-solutions/issues/639) — `Huerte/algo-solutions` (güncellendi: 2026-12-16)
-- [ ] [Add `--markdown` output for PR comments](https://github.com/karthik1219/flakyguard/issues/31) — `karthik1219/flakyguard` (güncellendi: 2026-12-16)
-- [ ] [chore(make): add lint and format-check targets to Makefile matching ruff.toml](https://github.com/StellarCanary/ProtocolCanary-Fixtures/issues/759) — `StellarCanary/ProtocolCanary-Fixtures` (güncellendi: 2026-12-16)
-- [ ] [Revisión comunitaria: auditar el recibo del agua de Andalucía (5 revisiones independientes)](https://github.com/gsusI/vota-con-la-chola/issues/20) — `gsusI/vota-con-la-chola` (güncellendi: 2026-12-16)
+- [ ] [Follow-ups from #529: UTC+10 as_of guard, recovery primitives, CHANGELOG, contest note](https://github.com/awslabs/cli-agent-orchestrator/issues/945) — `awslabs/cli-agent-orchestrator` (güncellendi: 2026-12-17)
+- [ ] [Revisión comunitaria: auditar el recibo del agua de Andalucía (5 revisiones independientes)](https://github.com/gsusI/vota-con-la-chola/issues/20) — `gsusI/vota-con-la-chola` (güncellendi: 2026-12-17)
+- [ ] [Flag Role rules removed](https://github.com/aniketatgithub/oncall-skills/issues/172) — `aniketatgithub/oncall-skills` (güncellendi: 2026-12-17)
+- [ ] [Flag ClusterRole aggregationRule removed](https://github.com/aniketatgithub/oncall-skills/issues/171) — `aniketatgithub/oncall-skills` (güncellendi: 2026-12-17)
+- [ ] [Tutorial used outdated info](https://github.com/canonical/indico-operator/issues/782) — `canonical/indico-operator` (güncellendi: 2026-12-17)
+- [ ] [[Good First Issue] Add API-to-Bronze lineage connecting REST endpoints to raw_external tables in OpenMetadata](https://github.com/division-labs/edu-oss/issues/51) — `division-labs/edu-oss` (güncellendi: 2026-12-17)
+- [ ] [Add examples folder with sample data and quickstart](https://github.com/everrisellc2026-byte/gammalevels/issues/5) — `everrisellc2026-byte/gammalevels` (güncellendi: 2026-12-17)
+- [ ] [GEX breakdown by expiry (0DTE vs later)](https://github.com/everrisellc2026-byte/gammalevels/issues/4) — `everrisellc2026-byte/gammalevels` (güncellendi: 2026-12-17)
 
 ## Javascript
 
-- [ ] [[BACKEND] feat(game): enrich PGN export headers with WhiteElo, BlackElo, TimeControl, and Variant tags in pgnService.js](https://github.com/Kaycee276/Chesster/issues/884) — `Kaycee276/Chesster` (güncellendi: 2026-12-16)
-- [ ] [[BACKEND] feat(health): add Redis Streams consumer lag and matchmaking queue depth to /health/detailed in healthRoutes.js](https://github.com/Kaycee276/Chesster/issues/883) — `Kaycee276/Chesster` (güncellendi: 2026-12-16)
-- [ ] [[BACKEND] feat(escrow): add Zod request validation middleware to POST /api/escrow/resolve in escrowRoutes.js](https://github.com/Kaycee276/Chesster/issues/882) — `Kaycee276/Chesster` (güncellendi: 2026-12-16)
-- [ ] [[BACKEND] feat(config): validate JWT_SECRET, REDIS_URL, and ESCROW_CONTRACT_ADDRESS format in envValidator.js](https://github.com/Kaycee276/Chesster/issues/881) — `Kaycee276/Chesster` (güncellendi: 2026-12-16)
-- [ ] [[CONTRACTS] refactor(escrow): replace manual acquire_reentrancy/release_reentrancy in create_match_internal with RAII ReentrancyGuard](https://github.com/Kaycee276/Chesster/issues/873) — `Kaycee276/Chesster` (güncellendi: 2026-12-16)
-- [ ] [[CONTRACTS] feat(escrow): emit typed MatchCreatedEvent and MatchJoinedEvent structs with token and wager metadata](https://github.com/Kaycee276/Chesster/issues/874) — `Kaycee276/Chesster` (güncellendi: 2026-12-16)
-- [ ] [[DEVOPS] ci(docker): add multi-stage Hadolint and Trivy container image scan job to security-audit.yml](https://github.com/Kaycee276/Chesster/issues/867) — `Kaycee276/Chesster` (güncellendi: 2026-12-16)
-- [ ] [[DOCS] docs(guides): author Chesster chess-variant ruleset and anti-cheat telemetry transparency guide in docs/](https://github.com/Kaycee276/Chesster/issues/863) — `Kaycee276/Chesster` (güncellendi: 2026-12-16)
+- [ ] [Keep accented letters readable in download names](https://github.com/jigballeta/BalanceKit/issues/27) — `jigballeta/BalanceKit` (güncellendi: 2026-12-17)
+- [ ] [Make the command-line help easier to read](https://github.com/jigballeta/BalanceKit/issues/29) — `jigballeta/BalanceKit` (güncellendi: 2026-12-17)
+- [ ] [Describe each built-in scenario in the Open menu](https://github.com/jigballeta/BalanceKit/issues/28) — `jigballeta/BalanceKit` (güncellendi: 2026-12-17)
+- [ ] [Name the file when the CLI can't read it](https://github.com/jigballeta/BalanceKit/issues/26) — `jigballeta/BalanceKit` (güncellendi: 2026-12-17)
+- [ ] [Tests: run the CLI tests on Windows](https://github.com/jesusborobia3/sass2-check/issues/5) — `jesusborobia3/sass2-check` (güncellendi: 2026-12-17)
+- [ ] [Site: link to the rows that match my filter](https://github.com/jesusborobia3/sass2-check/issues/4) — `jesusborobia3/sass2-check` (güncellendi: 2026-12-17)
+- [ ] [CLI: add --ignore for files and folders](https://github.com/jesusborobia3/sass2-check/issues/2) — `jesusborobia3/sass2-check` (güncellendi: 2026-12-17)
+- [ ] [CLI: add --format markdown and use it in the Action's job summary](https://github.com/jesusborobia3/sass2-check/issues/3) — `jesusborobia3/sass2-check` (güncellendi: 2026-12-17)
 
 ## Typescript
 
-- [ ] [Tests for the sign-in sheet](https://github.com/milepost-labs/milepost/issues/802) — `milepost-labs/milepost` (güncellendi: 2026-12-16)
-- [ ] [sign-fee-bump: unit-test logFeeBumpRequest log level by status](https://github.com/SmartDropLabs/smartdrop-frontend/issues/891) — `SmartDropLabs/smartdrop-frontend` (güncellendi: 2026-12-16)
-- [ ] [Tests for withdrawing an application](https://github.com/milepost-labs/milepost/issues/801) — `milepost-labs/milepost` (güncellendi: 2026-12-16)
-- [ ] [Add Rust (Cargo) stack detection to `factory init`](https://github.com/agentrail-co/software-factory/issues/99) — `agentrail-co/software-factory` (güncellendi: 2026-12-16)
-- [ ] [docs(treasury): document API contracts, invariants, and error semantics for comebackhere-backend/src/routes/treasury.ts](https://github.com/WHEELBACK/COMEBACKHERE/issues/1292) — `WHEELBACK/COMEBACKHERE` (güncellendi: 2026-12-16)
-- [ ] [[BE-336] GET /webhooks still returns each webhook's signing secret ([BE-233] never landed)](https://github.com/CodeGirlsInc/FrieghtFlow/issues/1949) — `CodeGirlsInc/FrieghtFlow` (güncellendi: 2026-12-16)
-- [ ] [Tests for the protocol settings card: loading and errors](https://github.com/milepost-labs/milepost/issues/797) — `milepost-labs/milepost` (güncellendi: 2026-12-16)
-- [ ] [Support Intel macOS and Linux ARM64 in install-gitleaks.sh and verifier digest manifest](https://github.com/agentrail-co/software-factory/issues/173) — `agentrail-co/software-factory` (güncellendi: 2026-12-16)
+- [ ] [Hold admin_grants_independent_boosts_to_all_players in contract/integration-tests/src/boost_admin_flow.rs to its documented behavior](https://github.com/SaboStudios/Tycoon-Monorepo/issues/2301) — `SaboStudios/Tycoon-Monorepo` (güncellendi: 2026-12-17)
+- [ ] [[Docs] Add the missing LICENSE file and update outdated AGENTS.md guidance](https://github.com/Aboyeji-Isaac/StellarCore/issues/763) — `Aboyeji-Isaac/StellarCore` (güncellendi: 2026-12-17)
+- [ ] [docs: architecture decision records (ADR) directory with the first decisions](https://github.com/feyisaralawal/Bazaar/issues/324) — `feyisaralawal/Bazaar` (güncellendi: 2026-12-17)
+- [ ] [Hold getIdempotencyKeyForPurchase in frontend/src/lib/api.ts to its documented behavior](https://github.com/SaboStudios/Tycoon-Monorepo/issues/2307) — `SaboStudios/Tycoon-Monorepo` (güncellendi: 2026-12-17)
+- [ ] [Hold purchasePayloadFingerprint in frontend/src/lib/api.ts to its documented behavior](https://github.com/SaboStudios/Tycoon-Monorepo/issues/2306) — `SaboStudios/Tycoon-Monorepo` (güncellendi: 2026-12-17)
+- [ ] [Hold admin_grant_boost_affects_reward_calculation in contract/integration-tests/src/boost_admin_flow.rs to its documented behavior](https://github.com/SaboStudios/Tycoon-Monorepo/issues/2299) — `SaboStudios/Tycoon-Monorepo` (güncellendi: 2026-12-17)
+- [ ] [Stop button for a running program](https://github.com/shwetankg07/loopback/issues/27) — `shwetankg07/loopback` (güncellendi: 2026-12-17)
+- [ ] [chore(devops): expanded label taxonomy (priority, size, area) and auto-labeler by path](https://github.com/feyisaralawal/Bazaar/issues/331) — `feyisaralawal/Bazaar` (güncellendi: 2026-12-17)
 
 ## Dart
 
-- [ ] [Character card import sheet says "Character Card V2" for V1 cards](https://github.com/blorpleapp/blorple/issues/428) — `blorpleapp/blorple` (güncellendi: 2026-12-16)
-- [ ] [Localize the Error Log screen](https://github.com/blorpleapp/blorple/issues/427) — `blorpleapp/blorple` (güncellendi: 2026-12-16)
-- [ ] [Skill index is added to the system prompt even when load_skill is not offered](https://github.com/blorpleapp/blorple/issues/426) — `blorpleapp/blorple` (güncellendi: 2026-12-16)
-- [ ] [Overheating message recommends Qwen3 0.6B even when that is the model that overheated](https://github.com/blorpleapp/blorple/issues/425) — `blorpleapp/blorple` (güncellendi: 2026-12-16)
-- [ ] [Unexpected crashes are filed under "storage" in the Error Log](https://github.com/blorpleapp/blorple/issues/424) — `blorpleapp/blorple` (güncellendi: 2026-12-16)
-- [ ] [docs: document web-only apps and web builds for the Core template](https://github.com/VeryGoodOpenSource/very_good_cli/issues/1879) — `VeryGoodOpenSource/very_good_cli` (güncellendi: 2026-12-16)
-- [ ] [Save a chat to a file](https://github.com/zamansheikh/smolflock/issues/26) — `zamansheikh/smolflock` (güncellendi: 2026-12-16)
-- [ ] [Small-model checklist for phones: which GGUF models and quants run usably with llamafu](https://github.com/local-llm-net/llamafu/issues/37) — `local-llm-net/llamafu` (güncellendi: 2026-12-16)
+- [ ] [[woc-2027] docs: add --import and --help to the README CLI options table](https://github.com/syntax-error002/flight_recorder/issues/8) — `syntax-error002/flight_recorder` (güncellendi: 2026-12-17)
+- [ ] [Add unit tests for SMB local HTTP Range proxy edge cases](https://github.com/youppos/AIxPlayer/issues/4) — `youppos/AIxPlayer` (güncellendi: 2026-12-17)
+- [ ] [Proofread & improve translations for priority languages (EN / JA / ZH-TW)](https://github.com/youppos/AIxPlayer/issues/3) — `youppos/AIxPlayer` (güncellendi: 2026-12-17)
+- [ ] [Add GitHub Issue & PR templates (.github/ISSUE_TEMPLATE)](https://github.com/youppos/AIxPlayer/issues/1) — `youppos/AIxPlayer` (güncellendi: 2026-12-17)
+- [ ] [UI shows raw 'Failure.errorFailure(message: …)' text in six error messages](https://github.com/basictech01/uniun/issues/327) — `basictech01/uniun` (güncellendi: 2026-12-17)
+- [ ] [Feature Request: Add a Paste Button to the URL TextField](https://github.com/ImranR98/Obtainium/issues/3390) — `ImranR98/Obtainium` (güncellendi: 2026-12-17)
+- [ ] [Large comic image hard to read](https://github.com/canonical/standup-timer/issues/88) — `canonical/standup-timer` (güncellendi: 2026-12-16)
+- [ ] [Let people choose the date format](https://github.com/Ghostzy0/standby-pro/issues/23) — `Ghostzy0/standby-pro` (güncellendi: 2026-12-16)
