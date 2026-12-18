@@ -1,50 +1,50 @@
 # Önerilen Issue'lar
 
-_Son güncelleme: 2026-12-17 12:03 UTC_
+_Son güncelleme: 2026-12-18 11:45 UTC_
 
 Bu liste her gün otomatik güncellenir. Bir issue seçip PR açtığında
 `scripts/log_contribution.sh` ile `CONTRIBUTIONS.md`'ye kaydet.
 
 ## Python
 
-- [ ] [Follow-ups from #529: UTC+10 as_of guard, recovery primitives, CHANGELOG, contest note](https://github.com/awslabs/cli-agent-orchestrator/issues/945) — `awslabs/cli-agent-orchestrator` (güncellendi: 2026-12-17)
-- [ ] [Revisión comunitaria: auditar el recibo del agua de Andalucía (5 revisiones independientes)](https://github.com/gsusI/vota-con-la-chola/issues/20) — `gsusI/vota-con-la-chola` (güncellendi: 2026-12-17)
-- [ ] [Flag Role rules removed](https://github.com/aniketatgithub/oncall-skills/issues/172) — `aniketatgithub/oncall-skills` (güncellendi: 2026-12-17)
-- [ ] [Flag ClusterRole aggregationRule removed](https://github.com/aniketatgithub/oncall-skills/issues/171) — `aniketatgithub/oncall-skills` (güncellendi: 2026-12-17)
-- [ ] [Tutorial used outdated info](https://github.com/canonical/indico-operator/issues/782) — `canonical/indico-operator` (güncellendi: 2026-12-17)
-- [ ] [[Good First Issue] Add API-to-Bronze lineage connecting REST endpoints to raw_external tables in OpenMetadata](https://github.com/division-labs/edu-oss/issues/51) — `division-labs/edu-oss` (güncellendi: 2026-12-17)
-- [ ] [Add examples folder with sample data and quickstart](https://github.com/everrisellc2026-byte/gammalevels/issues/5) — `everrisellc2026-byte/gammalevels` (güncellendi: 2026-12-17)
-- [ ] [GEX breakdown by expiry (0DTE vs later)](https://github.com/everrisellc2026-byte/gammalevels/issues/4) — `everrisellc2026-byte/gammalevels` (güncellendi: 2026-12-17)
+- [ ] [feat: add read-only view function is_po_cancelled(po_id)](https://github.com/starboytiimz/procuresettle/issues/274) — `starboytiimz/procuresettle` (güncellendi: 2026-12-18)
+- [ ] [feat: add read-only view function get_line_accepted_quantity(po_id, line_id)](https://github.com/starboytiimz/procuresettle/issues/287) — `starboytiimz/procuresettle` (güncellendi: 2026-12-18)
+- [ ] [feat: add read-only view function get_line_ordered_quantity(po_id, line_id)](https://github.com/starboytiimz/procuresettle/issues/288) — `starboytiimz/procuresettle` (güncellendi: 2026-12-18)
+- [ ] [Page monitor: arrests-org](https://github.com/markramm/data-broker-registry/issues/358) — `markramm/data-broker-registry` (güncellendi: 2026-12-18)
+- [ ] [test: add unit tests for scripts/generate-mock-po.py in tests/test_generate_mock_po.py](https://github.com/starboytiimz/procuresettle/issues/273) — `starboytiimz/procuresettle` (güncellendi: 2026-12-18)
+- [ ] [marriott.com: new CA-registry broker, privacy notice returns 403 Access Denied to automated fetch](https://github.com/markramm/data-broker-registry/issues/434) — `markramm/data-broker-registry` (güncellendi: 2026-12-18)
+- [ ] [test: verify create_po and submit_receipt succeed with maximum u64::MAX identifiers](https://github.com/starboytiimz/procuresettle/issues/275) — `starboytiimz/procuresettle` (güncellendi: 2026-12-18)
+- [ ] [test: verify cancel_po fails with InvalidState when called twice on an already-Cancelled PO](https://github.com/starboytiimz/procuresettle/issues/281) — `starboytiimz/procuresettle` (güncellendi: 2026-12-18)
 
 ## Javascript
 
-- [ ] [Keep accented letters readable in download names](https://github.com/jigballeta/BalanceKit/issues/27) — `jigballeta/BalanceKit` (güncellendi: 2026-12-17)
-- [ ] [Make the command-line help easier to read](https://github.com/jigballeta/BalanceKit/issues/29) — `jigballeta/BalanceKit` (güncellendi: 2026-12-17)
-- [ ] [Describe each built-in scenario in the Open menu](https://github.com/jigballeta/BalanceKit/issues/28) — `jigballeta/BalanceKit` (güncellendi: 2026-12-17)
-- [ ] [Name the file when the CLI can't read it](https://github.com/jigballeta/BalanceKit/issues/26) — `jigballeta/BalanceKit` (güncellendi: 2026-12-17)
-- [ ] [Tests: run the CLI tests on Windows](https://github.com/jesusborobia3/sass2-check/issues/5) — `jesusborobia3/sass2-check` (güncellendi: 2026-12-17)
-- [ ] [Site: link to the rows that match my filter](https://github.com/jesusborobia3/sass2-check/issues/4) — `jesusborobia3/sass2-check` (güncellendi: 2026-12-17)
-- [ ] [CLI: add --ignore for files and folders](https://github.com/jesusborobia3/sass2-check/issues/2) — `jesusborobia3/sass2-check` (güncellendi: 2026-12-17)
-- [ ] [CLI: add --format markdown and use it in the Action's job summary](https://github.com/jesusborobia3/sass2-check/issues/3) — `jesusborobia3/sass2-check` (güncellendi: 2026-12-17)
+- [ ] [[SDK] Python: SEP-7 payment URI builder and parser](https://github.com/Abdulazeem-code/stellar-tags/issues/1098) — `Abdulazeem-code/stellar-tags` (güncellendi: 2026-12-18)
+- [ ] [[SDK] @stellar-tags/sep7: build and parse SEP-7 payment URIs](https://github.com/Abdulazeem-code/stellar-tags/issues/1095) — `Abdulazeem-code/stellar-tags` (güncellendi: 2026-12-18)
+- [ ] [a11y(catalog): announce game result counts after filtering](https://github.com/Aaqibhafeezkhan/GameVault/issues/137) — `Aaqibhafeezkhan/GameVault` (güncellendi: 2026-12-18)
+- [ ] [[Starter · Docs] Verify the no-key MCP report receipt in one copyable example](https://github.com/hpoenixf/fundlix/issues/409) — `hpoenixf/fundlix` (güncellendi: 2026-12-18)
+- [ ] [[Starter · Docs] Show how to identify an old research source after editing its local file](https://github.com/hpoenixf/fundlix/issues/408) — `hpoenixf/fundlix` (güncellendi: 2026-12-18)
+- [ ] [El color de la J no está bien, debe ser un azul pálido test](https://github.com/patricio-dev-web/claude-tetris/issues/4) — `patricio-dev-web/claude-tetris` (güncellendi: 2026-12-18)
+- [ ] [tooling: add sample Soroban contract in `examples/sample-contract` for quick testing](https://github.com/WeighInNG/WeighIn/issues/340) — `WeighInNG/WeighIn` (güncellendi: 2026-12-18)
+- [ ] [Contributor page: copy as Markdown and copy link](https://github.com/TanbirRamim/open-source-radar/issues/968) — `TanbirRamim/open-source-radar` (güncellendi: 2026-12-18)
 
 ## Typescript
 
-- [ ] [Hold admin_grants_independent_boosts_to_all_players in contract/integration-tests/src/boost_admin_flow.rs to its documented behavior](https://github.com/SaboStudios/Tycoon-Monorepo/issues/2301) — `SaboStudios/Tycoon-Monorepo` (güncellendi: 2026-12-17)
-- [ ] [[Docs] Add the missing LICENSE file and update outdated AGENTS.md guidance](https://github.com/Aboyeji-Isaac/StellarCore/issues/763) — `Aboyeji-Isaac/StellarCore` (güncellendi: 2026-12-17)
-- [ ] [docs: architecture decision records (ADR) directory with the first decisions](https://github.com/feyisaralawal/Bazaar/issues/324) — `feyisaralawal/Bazaar` (güncellendi: 2026-12-17)
-- [ ] [Hold getIdempotencyKeyForPurchase in frontend/src/lib/api.ts to its documented behavior](https://github.com/SaboStudios/Tycoon-Monorepo/issues/2307) — `SaboStudios/Tycoon-Monorepo` (güncellendi: 2026-12-17)
-- [ ] [Hold purchasePayloadFingerprint in frontend/src/lib/api.ts to its documented behavior](https://github.com/SaboStudios/Tycoon-Monorepo/issues/2306) — `SaboStudios/Tycoon-Monorepo` (güncellendi: 2026-12-17)
-- [ ] [Hold admin_grant_boost_affects_reward_calculation in contract/integration-tests/src/boost_admin_flow.rs to its documented behavior](https://github.com/SaboStudios/Tycoon-Monorepo/issues/2299) — `SaboStudios/Tycoon-Monorepo` (güncellendi: 2026-12-17)
-- [ ] [Stop button for a running program](https://github.com/shwetankg07/loopback/issues/27) — `shwetankg07/loopback` (güncellendi: 2026-12-17)
-- [ ] [chore(devops): expanded label taxonomy (priority, size, area) and auto-labeler by path](https://github.com/feyisaralawal/Bazaar/issues/331) — `feyisaralawal/Bazaar` (güncellendi: 2026-12-17)
+- [ ] [8.40 - Render config: the new environment variables in render.yaml and render.mainnet.yaml](https://github.com/determined-001/Quay/issues/749) — `determined-001/Quay` (güncellendi: 2026-12-18)
+- [ ] [/fees: add the fee for transfers from Sui, Solana, Aptos and EVM chains](https://github.com/xebra-org/xebra/issues/356) — `xebra-org/xebra` (güncellendi: 2026-12-18)
+- [ ] [Hub FAQ says Xebra has no memo field; it now has one for memo IDs](https://github.com/xebra-org/xebra/issues/359) — `xebra-org/xebra` (güncellendi: 2026-12-18)
+- [ ] [Four styles ask for a "Geist Mono" font that is never loaded](https://github.com/xebra-org/xebra/issues/360) — `xebra-org/xebra` (güncellendi: 2026-12-18)
+- [ ] [Remove modules nothing imports](https://github.com/xebra-org/xebra/issues/365) — `xebra-org/xebra` (güncellendi: 2026-12-18)
+- [ ] [Docs Routes page says Sui reaches only Stellar and Solana is destination-only](https://github.com/xebra-org/xebra/issues/363) — `xebra-org/xebra` (güncellendi: 2026-12-18)
+- [ ] [Coin logos for USDT0, PYUSD, USDe, USDG and AUSD](https://github.com/xebra-org/xebra/issues/367) — `xebra-org/xebra` (güncellendi: 2026-12-18)
+- [ ] [Transfers record: tests for `parseCctpMessage` and `stellarRow`, and refuse short messages](https://github.com/xebra-org/xebra/issues/366) — `xebra-org/xebra` (güncellendi: 2026-12-18)
 
 ## Dart
 
-- [ ] [[woc-2027] docs: add --import and --help to the README CLI options table](https://github.com/syntax-error002/flight_recorder/issues/8) — `syntax-error002/flight_recorder` (güncellendi: 2026-12-17)
-- [ ] [Add unit tests for SMB local HTTP Range proxy edge cases](https://github.com/youppos/AIxPlayer/issues/4) — `youppos/AIxPlayer` (güncellendi: 2026-12-17)
-- [ ] [Proofread & improve translations for priority languages (EN / JA / ZH-TW)](https://github.com/youppos/AIxPlayer/issues/3) — `youppos/AIxPlayer` (güncellendi: 2026-12-17)
-- [ ] [Add GitHub Issue & PR templates (.github/ISSUE_TEMPLATE)](https://github.com/youppos/AIxPlayer/issues/1) — `youppos/AIxPlayer` (güncellendi: 2026-12-17)
-- [ ] [UI shows raw 'Failure.errorFailure(message: …)' text in six error messages](https://github.com/basictech01/uniun/issues/327) — `basictech01/uniun` (güncellendi: 2026-12-17)
-- [ ] [Feature Request: Add a Paste Button to the URL TextField](https://github.com/ImranR98/Obtainium/issues/3390) — `ImranR98/Obtainium` (güncellendi: 2026-12-17)
-- [ ] [Large comic image hard to read](https://github.com/canonical/standup-timer/issues/88) — `canonical/standup-timer` (güncellendi: 2026-12-16)
-- [ ] [Let people choose the date format](https://github.com/Ghostzy0/standby-pro/issues/23) — `Ghostzy0/standby-pro` (güncellendi: 2026-12-16)
+- [ ] [Large comic image hard to read](https://github.com/canonical/standup-timer/issues/88) — `canonical/standup-timer` (güncellendi: 2026-12-18)
+- [ ] [Add deep-link capture for Products I Added (https://world.openfoodfacts.org/contributor/teolemon)](https://github.com/openfoodfacts/smooth-app/issues/4173) — `openfoodfacts/smooth-app` (güncellendi: 2026-12-18)
+- [ ] [[swift2objc] Support default param values](https://github.com/dart-lang/native/issues/1752) — `dart-lang/native` (güncellendi: 2026-12-18)
+- [ ] [[swift2objc] Add support for private setters on variables](https://github.com/dart-lang/native/issues/2049) — `dart-lang/native` (güncellendi: 2026-12-18)
+- [ ] [Add deep-link capture for Products I Photographed (https://world.openfoodfacts.org/photographer/teolemon)](https://github.com/openfoodfacts/smooth-app/issues/4174) — `openfoodfacts/smooth-app` (güncellendi: 2026-12-17)
+- [ ] [Modo de Enseinagem e Tutoriais Interativos](https://github.com/A11yDevs/acessilia-flutter/issues/15) — `A11yDevs/acessilia-flutter` (güncellendi: 2026-12-17)
+- [ ] [Testes Abrangentes e Fixtures](https://github.com/A11yDevs/acessilia-flutter/issues/9) — `A11yDevs/acessilia-flutter` (güncellendi: 2026-12-17)
+- [ ] [Update GitHub Actions to Node 24 versions](https://github.com/hermanosflorezdev/hf-mirror/issues/5) — `hermanosflorezdev/hf-mirror` (güncellendi: 2026-12-17)
