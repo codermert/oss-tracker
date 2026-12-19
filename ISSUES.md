@@ -1,50 +1,50 @@
 # Önerilen Issue'lar
 
-_Son güncelleme: 2026-12-18 11:45 UTC_
+_Son güncelleme: 2026-12-19 11:12 UTC_
 
 Bu liste her gün otomatik güncellenir. Bir issue seçip PR açtığında
 `scripts/log_contribution.sh` ile `CONTRIBUTIONS.md`'ye kaydet.
 
 ## Python
 
-- [ ] [feat: add read-only view function is_po_cancelled(po_id)](https://github.com/starboytiimz/procuresettle/issues/274) — `starboytiimz/procuresettle` (güncellendi: 2026-12-18)
-- [ ] [feat: add read-only view function get_line_accepted_quantity(po_id, line_id)](https://github.com/starboytiimz/procuresettle/issues/287) — `starboytiimz/procuresettle` (güncellendi: 2026-12-18)
-- [ ] [feat: add read-only view function get_line_ordered_quantity(po_id, line_id)](https://github.com/starboytiimz/procuresettle/issues/288) — `starboytiimz/procuresettle` (güncellendi: 2026-12-18)
-- [ ] [Page monitor: arrests-org](https://github.com/markramm/data-broker-registry/issues/358) — `markramm/data-broker-registry` (güncellendi: 2026-12-18)
-- [ ] [test: add unit tests for scripts/generate-mock-po.py in tests/test_generate_mock_po.py](https://github.com/starboytiimz/procuresettle/issues/273) — `starboytiimz/procuresettle` (güncellendi: 2026-12-18)
-- [ ] [marriott.com: new CA-registry broker, privacy notice returns 403 Access Denied to automated fetch](https://github.com/markramm/data-broker-registry/issues/434) — `markramm/data-broker-registry` (güncellendi: 2026-12-18)
-- [ ] [test: verify create_po and submit_receipt succeed with maximum u64::MAX identifiers](https://github.com/starboytiimz/procuresettle/issues/275) — `starboytiimz/procuresettle` (güncellendi: 2026-12-18)
-- [ ] [test: verify cancel_po fails with InvalidState when called twice on an already-Cancelled PO](https://github.com/starboytiimz/procuresettle/issues/281) — `starboytiimz/procuresettle` (güncellendi: 2026-12-18)
+- [ ] [Improve crawler-policy fixture coverage](https://github.com/haliisback/web-discoverability-audit/issues/2) — `haliisback/web-discoverability-audit` (güncellendi: 2026-12-19)
+- [ ] [Add canonical URL edge-case tests](https://github.com/haliisback/web-discoverability-audit/issues/1) — `haliisback/web-discoverability-audit` (güncellendi: 2026-12-19)
+- [ ] [Include `schema_version`, `generated_at`, and `target` metadata in `recon.py --json` output](https://github.com/Kuldeeep18/fullstack-audit-skill/issues/23) — `Kuldeeep18/fullstack-audit-skill` (güncellendi: 2026-12-19)
+- [ ] [Support 2–8+ heterogeneous nodes and per-node cache budgets in cluster runner / 扩展集群框架支持任意节点数与单机独立缓存预算](https://github.com/haoruilee/DeepInfer-Mac/issues/14) — `haoruilee/DeepInfer-Mac` (güncellendi: 2026-12-19)
+- [ ] [Show evaluation scores without printing captured examples](https://github.com/modelpath-dev/Distill/issues/25) — `modelpath-dev/Distill` (güncellendi: 2026-12-19)
+- [ ] [Add remember --from-file to save note text from a file](https://github.com/Xylos-Labs/agent-memory-mini/issues/213) — `Xylos-Labs/agent-memory-mini` (güncellendi: 2026-12-19)
+- [ ] [`scoutctl connectors --help` says the group is "read-only in v0.4", but it adds, removes and writes connectors](https://github.com/Raven-Scout/Scout/issues/1098) — `Raven-Scout/Scout` (güncellendi: 2026-12-19)
+- [ ] [Document how to remove one installed skill without removing its neighbors](https://github.com/metraflaxtech-png/agent-toolbelt/issues/115) — `metraflaxtech-png/agent-toolbelt` (güncellendi: 2026-12-19)
 
 ## Javascript
 
-- [ ] [[SDK] Python: SEP-7 payment URI builder and parser](https://github.com/Abdulazeem-code/stellar-tags/issues/1098) — `Abdulazeem-code/stellar-tags` (güncellendi: 2026-12-18)
-- [ ] [[SDK] @stellar-tags/sep7: build and parse SEP-7 payment URIs](https://github.com/Abdulazeem-code/stellar-tags/issues/1095) — `Abdulazeem-code/stellar-tags` (güncellendi: 2026-12-18)
-- [ ] [a11y(catalog): announce game result counts after filtering](https://github.com/Aaqibhafeezkhan/GameVault/issues/137) — `Aaqibhafeezkhan/GameVault` (güncellendi: 2026-12-18)
-- [ ] [[Starter · Docs] Verify the no-key MCP report receipt in one copyable example](https://github.com/hpoenixf/fundlix/issues/409) — `hpoenixf/fundlix` (güncellendi: 2026-12-18)
-- [ ] [[Starter · Docs] Show how to identify an old research source after editing its local file](https://github.com/hpoenixf/fundlix/issues/408) — `hpoenixf/fundlix` (güncellendi: 2026-12-18)
-- [ ] [El color de la J no está bien, debe ser un azul pálido test](https://github.com/patricio-dev-web/claude-tetris/issues/4) — `patricio-dev-web/claude-tetris` (güncellendi: 2026-12-18)
-- [ ] [tooling: add sample Soroban contract in `examples/sample-contract` for quick testing](https://github.com/WeighInNG/WeighIn/issues/340) — `WeighInNG/WeighIn` (güncellendi: 2026-12-18)
-- [ ] [Contributor page: copy as Markdown and copy link](https://github.com/TanbirRamim/open-source-radar/issues/968) — `TanbirRamim/open-source-radar` (güncellendi: 2026-12-18)
+- [ ] [buildWorkerWithdrawTx hardcodes a 1,000,000-stroop fee](https://github.com/Arbiter-xyz/arbiter-backend/issues/656) — `Arbiter-xyz/arbiter-backend` (güncellendi: 2026-12-19)
+- [ ] [Payer cancel route ignores the :address path parameter](https://github.com/Arbiter-xyz/arbiter-backend/issues/650) — `Arbiter-xyz/arbiter-backend` (güncellendi: 2026-12-19)
+- [ ] [Stop room card images being cropped to a thin strip on phones](https://github.com/hannahro15/classical-music-themed-escape-room/issues/208) — `hannahro15/classical-music-themed-escape-room` (güncellendi: 2026-12-19)
+- [ ] [Remove unused imports and dead functions flagged by ESLint warnings](https://github.com/Arbiter-xyz/arbiter-backend/issues/657) — `Arbiter-xyz/arbiter-backend` (güncellendi: 2026-12-19)
+- [ ] [docs(cli): refresh --help text for removed [free] markers and new environment variables](https://github.com/d-kavinraja/openbridge/issues/83) — `d-kavinraja/openbridge` (güncellendi: 2026-12-19)
+- [ ] [Style the Zen mode button like the other menu buttons](https://github.com/hannahro15/Musical-Match-Saga/issues/556) — `hannahro15/Musical-Match-Saga` (güncellendi: 2026-12-19)
+- [ ] [[TEST BOUNTY] Fix typo in README](https://github.com/jomaaabbe78-spec/bookningsapp/issues/1) — `jomaaabbe78-spec/bookningsapp` (güncellendi: 2026-12-19)
+- [ ] [Say in the contributing guide and README: up to 3 issues at a time, and a pull request within 2 weeks](https://github.com/hannahro15/classical-music-themed-escape-room/issues/378) — `hannahro15/classical-music-themed-escape-room` (güncellendi: 2026-12-19)
 
 ## Typescript
 
-- [ ] [8.40 - Render config: the new environment variables in render.yaml and render.mainnet.yaml](https://github.com/determined-001/Quay/issues/749) — `determined-001/Quay` (güncellendi: 2026-12-18)
-- [ ] [/fees: add the fee for transfers from Sui, Solana, Aptos and EVM chains](https://github.com/xebra-org/xebra/issues/356) — `xebra-org/xebra` (güncellendi: 2026-12-18)
-- [ ] [Hub FAQ says Xebra has no memo field; it now has one for memo IDs](https://github.com/xebra-org/xebra/issues/359) — `xebra-org/xebra` (güncellendi: 2026-12-18)
-- [ ] [Four styles ask for a "Geist Mono" font that is never loaded](https://github.com/xebra-org/xebra/issues/360) — `xebra-org/xebra` (güncellendi: 2026-12-18)
-- [ ] [Remove modules nothing imports](https://github.com/xebra-org/xebra/issues/365) — `xebra-org/xebra` (güncellendi: 2026-12-18)
-- [ ] [Docs Routes page says Sui reaches only Stellar and Solana is destination-only](https://github.com/xebra-org/xebra/issues/363) — `xebra-org/xebra` (güncellendi: 2026-12-18)
-- [ ] [Coin logos for USDT0, PYUSD, USDe, USDG and AUSD](https://github.com/xebra-org/xebra/issues/367) — `xebra-org/xebra` (güncellendi: 2026-12-18)
-- [ ] [Transfers record: tests for `parseCctpMessage` and `stellarRow`, and refuse short messages](https://github.com/xebra-org/xebra/issues/366) — `xebra-org/xebra` (güncellendi: 2026-12-18)
+- [ ] [Search box in the loadout slot picker](https://github.com/titantf/titan/issues/158) — `titantf/titan` (güncellendi: 2026-12-19)
+- [ ] [`src/lib/env.ts` accepts an empty string for required variables](https://github.com/Refract-Protocol/refract-frontend/issues/692) — `Refract-Protocol/refract-frontend` (güncellendi: 2026-12-19)
+- [ ] [docs/breakpoints.md lists Tailwind screens that tailwind.config.ts no longer defines](https://github.com/Refract-Protocol/refract-frontend/issues/694) — `Refract-Protocol/refract-frontend` (güncellendi: 2026-12-19)
+- [ ] [Realtime inspector re-decodes the same frame on every render](https://github.com/Refract-Protocol/refract-frontend/issues/688) — `Refract-Protocol/refract-frontend` (güncellendi: 2026-12-19)
+- [ ] [In-game news menu: list headlines without the body text](https://github.com/titantf/titan/issues/145) — `titantf/titan` (güncellendi: 2026-12-19)
+- [ ] [Stop re-parsing the OpenAPI spec on every drift check run](https://github.com/Refract-Protocol/refract-frontend/issues/684) — `Refract-Protocol/refract-frontend` (güncellendi: 2026-12-19)
+- [ ] [`npm run dev` should print the URLs it is actually serving](https://github.com/Refract-Protocol/refract-frontend/issues/680) — `Refract-Protocol/refract-frontend` (güncellendi: 2026-12-19)
+- [ ] [Add a !sus fun chat command](https://github.com/titantf/titan/issues/143) — `titantf/titan` (güncellendi: 2026-12-19)
 
 ## Dart
 
-- [ ] [Large comic image hard to read](https://github.com/canonical/standup-timer/issues/88) — `canonical/standup-timer` (güncellendi: 2026-12-18)
-- [ ] [Add deep-link capture for Products I Added (https://world.openfoodfacts.org/contributor/teolemon)](https://github.com/openfoodfacts/smooth-app/issues/4173) — `openfoodfacts/smooth-app` (güncellendi: 2026-12-18)
-- [ ] [[swift2objc] Support default param values](https://github.com/dart-lang/native/issues/1752) — `dart-lang/native` (güncellendi: 2026-12-18)
-- [ ] [[swift2objc] Add support for private setters on variables](https://github.com/dart-lang/native/issues/2049) — `dart-lang/native` (güncellendi: 2026-12-18)
-- [ ] [Add deep-link capture for Products I Photographed (https://world.openfoodfacts.org/photographer/teolemon)](https://github.com/openfoodfacts/smooth-app/issues/4174) — `openfoodfacts/smooth-app` (güncellendi: 2026-12-17)
-- [ ] [Modo de Enseinagem e Tutoriais Interativos](https://github.com/A11yDevs/acessilia-flutter/issues/15) — `A11yDevs/acessilia-flutter` (güncellendi: 2026-12-17)
-- [ ] [Testes Abrangentes e Fixtures](https://github.com/A11yDevs/acessilia-flutter/issues/9) — `A11yDevs/acessilia-flutter` (güncellendi: 2026-12-17)
-- [ ] [Update GitHub Actions to Node 24 versions](https://github.com/hermanosflorezdev/hf-mirror/issues/5) — `hermanosflorezdev/hf-mirror` (güncellendi: 2026-12-17)
+- [ ] [Wellness Knowledge Seed: Evidence-Based Habit Guides](https://github.com/opencodeiiita/BloomPath/issues/82) — `opencodeiiita/BloomPath` (güncellendi: 2026-12-19)
+- [ ] [Tests fail on develop since #3369 because of stale mocks](https://github.com/PalisadoesFoundation/talawa/issues/3380) — `PalisadoesFoundation/talawa` (güncellendi: 2026-12-19)
+- [ ] [Add CODE_OF_CONDUCT.md (Contributor Covenant) and link it from CONTRIBUTING](https://github.com/SatnamSinghToor/Infinity-Multi-Vendor-All-In-One-Marketplace/issues/7) — `SatnamSinghToor/Infinity-Multi-Vendor-All-In-One-Marketplace` (güncellendi: 2026-12-18)
+- [ ] [Add widget tests for SafeSetState (lib/utils/safe_state.dart)](https://github.com/SatnamSinghToor/Infinity-Multi-Vendor-All-In-One-Marketplace/issues/5) — `SatnamSinghToor/Infinity-Multi-Vendor-All-In-One-Marketplace` (güncellendi: 2026-12-18)
+- [ ] [Add unit tests for formatRupees (lib/utils/format.dart)](https://github.com/SatnamSinghToor/Infinity-Multi-Vendor-All-In-One-Marketplace/issues/4) — `SatnamSinghToor/Infinity-Multi-Vendor-All-In-One-Marketplace` (güncellendi: 2026-12-18)
+- [ ] [Add issue templates and pull request template under .github/](https://github.com/SatnamSinghToor/Infinity-Multi-Vendor-All-In-One-Marketplace/issues/3) — `SatnamSinghToor/Infinity-Multi-Vendor-All-In-One-Marketplace` (güncellendi: 2026-12-18)
+- [ ] [docs: refresh CONTRIBUTING.md setup steps (Flutter version, clone URL, l10n step)](https://github.com/SatnamSinghToor/Infinity-Multi-Vendor-All-In-One-Marketplace/issues/2) — `SatnamSinghToor/Infinity-Multi-Vendor-All-In-One-Marketplace` (güncellendi: 2026-12-18)
+- [ ] [Check ownership before body parsing on publication, activation and conflict routes](https://github.com/mikejr83/rc-soar-score/issues/908) — `mikejr83/rc-soar-score` (güncellendi: 2026-12-18)
