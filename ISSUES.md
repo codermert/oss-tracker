@@ -1,50 +1,50 @@
 # Önerilen Issue'lar
 
-_Son güncelleme: 2026-12-19 11:12 UTC_
+_Son güncelleme: 2026-12-20 11:21 UTC_
 
 Bu liste her gün otomatik güncellenir. Bir issue seçip PR açtığında
 `scripts/log_contribution.sh` ile `CONTRIBUTIONS.md`'ye kaydet.
 
 ## Python
 
-- [ ] [Improve crawler-policy fixture coverage](https://github.com/haliisback/web-discoverability-audit/issues/2) — `haliisback/web-discoverability-audit` (güncellendi: 2026-12-19)
-- [ ] [Add canonical URL edge-case tests](https://github.com/haliisback/web-discoverability-audit/issues/1) — `haliisback/web-discoverability-audit` (güncellendi: 2026-12-19)
-- [ ] [Include `schema_version`, `generated_at`, and `target` metadata in `recon.py --json` output](https://github.com/Kuldeeep18/fullstack-audit-skill/issues/23) — `Kuldeeep18/fullstack-audit-skill` (güncellendi: 2026-12-19)
-- [ ] [Support 2–8+ heterogeneous nodes and per-node cache budgets in cluster runner / 扩展集群框架支持任意节点数与单机独立缓存预算](https://github.com/haoruilee/DeepInfer-Mac/issues/14) — `haoruilee/DeepInfer-Mac` (güncellendi: 2026-12-19)
-- [ ] [Show evaluation scores without printing captured examples](https://github.com/modelpath-dev/Distill/issues/25) — `modelpath-dev/Distill` (güncellendi: 2026-12-19)
-- [ ] [Add remember --from-file to save note text from a file](https://github.com/Xylos-Labs/agent-memory-mini/issues/213) — `Xylos-Labs/agent-memory-mini` (güncellendi: 2026-12-19)
-- [ ] [`scoutctl connectors --help` says the group is "read-only in v0.4", but it adds, removes and writes connectors](https://github.com/Raven-Scout/Scout/issues/1098) — `Raven-Scout/Scout` (güncellendi: 2026-12-19)
-- [ ] [Document how to remove one installed skill without removing its neighbors](https://github.com/metraflaxtech-png/agent-toolbelt/issues/115) — `metraflaxtech-png/agent-toolbelt` (güncellendi: 2026-12-19)
+- [ ] [Implement missing domain objects with full `validate()` function.](https://github.com/oppia/oppia/issues/21970) — `oppia/oppia` (güncellendi: 2026-12-20)
+- [ ] [NotificationService ignores the timestamp argument in its history and log files, so replayed alerts are logged as today](https://github.com/esploro-group/autoxgb/issues/251) — `esploro-group/autoxgb` (güncellendi: 2026-12-20)
+- [ ] [Write a JavaScript example that lists all six teams in a match](https://github.com/Paradox2102/frc-vision-scorer/issues/5) — `Paradox2102/frc-vision-scorer` (güncellendi: 2026-12-20)
+- [ ] [static/js: spinners built in JavaScript are not hidden from screen readers](https://github.com/LearningCircuit/local-deep-research/issues/9313) — `LearningCircuit/local-deep-research` (güncellendi: 2026-12-20)
+- [ ] [Runnable example for the LangChain retriever integration (FAISS + local embeddings)](https://github.com/LearningCircuit/local-deep-research/issues/6714) — `LearningCircuit/local-deep-research` (güncellendi: 2026-12-20)
+- [ ] [llm: _TOOL_CALL_BLOCK_TYPES drops server_tool_call, mcp_tool_use and custom_tool tool calls](https://github.com/LearningCircuit/local-deep-research/issues/10224) — `LearningCircuit/local-deep-research` (güncellendi: 2026-12-20)
+- [ ] [test(wikinews): the publication-month live test pins live ranking and a single search page; the month names are a further hard-coded copy](https://github.com/LearningCircuit/local-deep-research/issues/10694) — `LearningCircuit/local-deep-research` (güncellendi: 2026-12-20)
+- [ ] [save_settings: sentinel-rejected settings don't increment any counter, so the summary flash overreports success](https://github.com/LearningCircuit/local-deep-research/issues/5819) — `LearningCircuit/local-deep-research` (güncellendi: 2026-12-20)
 
 ## Javascript
 
-- [ ] [buildWorkerWithdrawTx hardcodes a 1,000,000-stroop fee](https://github.com/Arbiter-xyz/arbiter-backend/issues/656) — `Arbiter-xyz/arbiter-backend` (güncellendi: 2026-12-19)
-- [ ] [Payer cancel route ignores the :address path parameter](https://github.com/Arbiter-xyz/arbiter-backend/issues/650) — `Arbiter-xyz/arbiter-backend` (güncellendi: 2026-12-19)
-- [ ] [Stop room card images being cropped to a thin strip on phones](https://github.com/hannahro15/classical-music-themed-escape-room/issues/208) — `hannahro15/classical-music-themed-escape-room` (güncellendi: 2026-12-19)
-- [ ] [Remove unused imports and dead functions flagged by ESLint warnings](https://github.com/Arbiter-xyz/arbiter-backend/issues/657) — `Arbiter-xyz/arbiter-backend` (güncellendi: 2026-12-19)
-- [ ] [docs(cli): refresh --help text for removed [free] markers and new environment variables](https://github.com/d-kavinraja/openbridge/issues/83) — `d-kavinraja/openbridge` (güncellendi: 2026-12-19)
-- [ ] [Style the Zen mode button like the other menu buttons](https://github.com/hannahro15/Musical-Match-Saga/issues/556) — `hannahro15/Musical-Match-Saga` (güncellendi: 2026-12-19)
-- [ ] [[TEST BOUNTY] Fix typo in README](https://github.com/jomaaabbe78-spec/bookningsapp/issues/1) — `jomaaabbe78-spec/bookningsapp` (güncellendi: 2026-12-19)
-- [ ] [Say in the contributing guide and README: up to 3 issues at a time, and a pull request within 2 weeks](https://github.com/hannahro15/classical-music-themed-escape-room/issues/378) — `hannahro15/classical-music-themed-escape-room` (güncellendi: 2026-12-19)
+- [ ] [Open a file and download the result](https://github.com/jesusborobia3/bootstrap6-convert/issues/2) — `jesusborobia3/bootstrap6-convert` (güncellendi: 2026-12-20)
+- [ ] [Add .NET: suggest how to restore, build and test a C# app](https://github.com/modjolt/modjolt/issues/23) — `modjolt/modjolt` (güncellendi: 2026-12-20)
+- [ ] [Submit one track each to the free and refundable playlist routes](https://github.com/RaisedByWeb/ureal-scared-of-the-dark/issues/18) — `RaisedByWeb/ureal-scared-of-the-dark` (güncellendi: 2026-12-20)
+- [ ] [bug(web): ExplorerLink and VerifiedOnChainBadge ignore dark mode](https://github.com/mind-vault-1/mindvault/issues/1414) — `mind-vault-1/mindvault` (güncellendi: 2026-12-20)
+- [ ] [Translation review: Galician (Galego)](https://github.com/jesusgarrigues/botesplit/issues/52) — `jesusgarrigues/botesplit` (güncellendi: 2026-12-20)
+- [ ] [Translation review: Catalan (Català)](https://github.com/jesusgarrigues/botesplit/issues/51) — `jesusgarrigues/botesplit` (güncellendi: 2026-12-20)
+- [ ] [Translation review: Urdu (اردو)](https://github.com/jesusgarrigues/botesplit/issues/50) — `jesusgarrigues/botesplit` (güncellendi: 2026-12-20)
+- [ ] [Translation review: Persian (فارسی)](https://github.com/jesusgarrigues/botesplit/issues/49) — `jesusgarrigues/botesplit` (güncellendi: 2026-12-20)
 
 ## Typescript
 
-- [ ] [Search box in the loadout slot picker](https://github.com/titantf/titan/issues/158) — `titantf/titan` (güncellendi: 2026-12-19)
-- [ ] [`src/lib/env.ts` accepts an empty string for required variables](https://github.com/Refract-Protocol/refract-frontend/issues/692) — `Refract-Protocol/refract-frontend` (güncellendi: 2026-12-19)
-- [ ] [docs/breakpoints.md lists Tailwind screens that tailwind.config.ts no longer defines](https://github.com/Refract-Protocol/refract-frontend/issues/694) — `Refract-Protocol/refract-frontend` (güncellendi: 2026-12-19)
-- [ ] [Realtime inspector re-decodes the same frame on every render](https://github.com/Refract-Protocol/refract-frontend/issues/688) — `Refract-Protocol/refract-frontend` (güncellendi: 2026-12-19)
-- [ ] [In-game news menu: list headlines without the body text](https://github.com/titantf/titan/issues/145) — `titantf/titan` (güncellendi: 2026-12-19)
-- [ ] [Stop re-parsing the OpenAPI spec on every drift check run](https://github.com/Refract-Protocol/refract-frontend/issues/684) — `Refract-Protocol/refract-frontend` (güncellendi: 2026-12-19)
-- [ ] [`npm run dev` should print the URLs it is actually serving](https://github.com/Refract-Protocol/refract-frontend/issues/680) — `Refract-Protocol/refract-frontend` (güncellendi: 2026-12-19)
-- [ ] [Add a !sus fun chat command](https://github.com/titantf/titan/issues/143) — `titantf/titan` (güncellendi: 2026-12-19)
+- [ ] [Write an ADR for scanner keys vs organizer keys](https://github.com/StellarTickets/backend/issues/699) — `StellarTickets/backend` (güncellendi: 2026-12-20)
+- [ ] [Write an ADR for promo code settlement](https://github.com/StellarTickets/backend/issues/698) — `StellarTickets/backend` (güncellendi: 2026-12-20)
+- [ ] [Document the reconciliation job and its RPC cost](https://github.com/StellarTickets/backend/issues/696) — `StellarTickets/backend` (güncellendi: 2026-12-20)
+- [ ] [Add a sequence diagram for publish](https://github.com/StellarTickets/backend/issues/691) — `StellarTickets/backend` (güncellendi: 2026-12-20)
+- [ ] [Add Bruno requests for refunds](https://github.com/StellarTickets/backend/issues/689) — `StellarTickets/backend` (güncellendi: 2026-12-20)
+- [ ] [Document the multi-replica deployment caveats](https://github.com/StellarTickets/backend/issues/693) — `StellarTickets/backend` (güncellendi: 2026-12-20)
+- [ ] [Add Bruno requests for issue-batch and invitations list](https://github.com/StellarTickets/backend/issues/690) — `StellarTickets/backend` (güncellendi: 2026-12-20)
+- [ ] [ISSUE_BATCH_MAX_SIZE default is 50 but the contract max is 35](https://github.com/StellarTickets/backend/issues/620) — `StellarTickets/backend` (güncellendi: 2026-12-20)
 
 ## Dart
 
-- [ ] [Wellness Knowledge Seed: Evidence-Based Habit Guides](https://github.com/opencodeiiita/BloomPath/issues/82) — `opencodeiiita/BloomPath` (güncellendi: 2026-12-19)
-- [ ] [Tests fail on develop since #3369 because of stale mocks](https://github.com/PalisadoesFoundation/talawa/issues/3380) — `PalisadoesFoundation/talawa` (güncellendi: 2026-12-19)
-- [ ] [Add CODE_OF_CONDUCT.md (Contributor Covenant) and link it from CONTRIBUTING](https://github.com/SatnamSinghToor/Infinity-Multi-Vendor-All-In-One-Marketplace/issues/7) — `SatnamSinghToor/Infinity-Multi-Vendor-All-In-One-Marketplace` (güncellendi: 2026-12-18)
-- [ ] [Add widget tests for SafeSetState (lib/utils/safe_state.dart)](https://github.com/SatnamSinghToor/Infinity-Multi-Vendor-All-In-One-Marketplace/issues/5) — `SatnamSinghToor/Infinity-Multi-Vendor-All-In-One-Marketplace` (güncellendi: 2026-12-18)
-- [ ] [Add unit tests for formatRupees (lib/utils/format.dart)](https://github.com/SatnamSinghToor/Infinity-Multi-Vendor-All-In-One-Marketplace/issues/4) — `SatnamSinghToor/Infinity-Multi-Vendor-All-In-One-Marketplace` (güncellendi: 2026-12-18)
-- [ ] [Add issue templates and pull request template under .github/](https://github.com/SatnamSinghToor/Infinity-Multi-Vendor-All-In-One-Marketplace/issues/3) — `SatnamSinghToor/Infinity-Multi-Vendor-All-In-One-Marketplace` (güncellendi: 2026-12-18)
-- [ ] [docs: refresh CONTRIBUTING.md setup steps (Flutter version, clone URL, l10n step)](https://github.com/SatnamSinghToor/Infinity-Multi-Vendor-All-In-One-Marketplace/issues/2) — `SatnamSinghToor/Infinity-Multi-Vendor-All-In-One-Marketplace` (güncellendi: 2026-12-18)
-- [ ] [Check ownership before body parsing on publication, activation and conflict routes](https://github.com/mikejr83/rc-soar-score/issues/908) — `mikejr83/rc-soar-score` (güncellendi: 2026-12-18)
+- [ ] [Emergency contacts: stop at 5 in the app, matching the crash-alert function](https://github.com/blankframe-tech/ThrottleIQ/issues/100) — `blankframe-tech/ThrottleIQ` (güncellendi: 2026-12-20)
+- [ ] [Clear the remaining analyzer notes](https://github.com/Sym-jay/WildID/issues/24) — `Sym-jay/WildID` (güncellendi: 2026-12-20)
+- [ ] [Wellness Knowledge Seed: Evidence-Based Habit Guides](https://github.com/opencodeiiita/BloomPath/issues/82) — `opencodeiiita/BloomPath` (güncellendi: 2026-12-20)
+- [ ] [[Good First Issue] 补充主流国产 ROM 小组件与后台保活路径说明至 docs/FAQ.md](https://github.com/goesblank/AHPU_NEXT/issues/7) — `goesblank/AHPU_NEXT` (güncellendi: 2026-12-20)
+- [ ] [[Good First Issue] 新增一款低饱和度护眼课表配色方案并补充单测](https://github.com/goesblank/AHPU_NEXT/issues/6) — `goesblank/AHPU_NEXT` (güncellendi: 2026-12-20)
+- [ ] [[Good First Issue] 排查 320dp 窄屏与大字号模式下的长课程名/按钮截断](https://github.com/goesblank/AHPU_NEXT/issues/5) — `goesblank/AHPU_NEXT` (güncellendi: 2026-12-20)
+- [ ] [[Good First Issue] 为 ExamsPage 补充空状态与手动删考 Widget 测试](https://github.com/goesblank/AHPU_NEXT/issues/4) — `goesblank/AHPU_NEXT` (güncellendi: 2026-12-20)
+- [ ] [Support formatting and styling console messages with the chrome console format](https://github.com/flutter/devtools/issues/5409) — `flutter/devtools` (güncellendi: 2026-12-19)
