@@ -1,50 +1,50 @@
 # Önerilen Issue'lar
 
-_Son güncelleme: 2026-12-22 13:09 UTC_
+_Son güncelleme: 2026-12-23 12:51 UTC_
 
 Bu liste her gün otomatik güncellenir. Bir issue seçip PR açtığında
 `scripts/log_contribution.sh` ile `CONTRIBUTIONS.md`'ye kaydet.
 
 ## Python
 
-- [ ] [The history folder depends on where the server is started](https://github.com/ozkanerbatuhan/energy-direction-agent/issues/14) — `ozkanerbatuhan/energy-direction-agent` (güncellendi: 2026-12-22)
-- [ ] [Link the macOS and Windows system proxy pages from the docs index](https://github.com/DavidVoitenko/proxy-workbench/issues/117) — `DavidVoitenko/proxy-workbench` (güncellendi: 2026-12-22)
-- [ ] [apm install does not report context links whose target file is missing](https://github.com/microsoft/apm/issues/7252) — `microsoft/apm` (güncellendi: 2026-12-22)
-- [ ] [fix(ui): the scan-history CSV export cannot tell a waived failure from a real one](https://github.com/nazarli-shabnam/clevis/issues/2072) — `nazarli-shabnam/clevis` (güncellendi: 2026-12-22)
-- [ ] [[Good first issue] Turn any photo into an editable SVG color swatch card with one recipe](https://github.com/imagine-art/CreativeWorkshop-for-Agents/issues/63) — `imagine-art/CreativeWorkshop-for-Agents` (güncellendi: 2026-12-22)
-- [ ] [Label three code blocks in the docs](https://github.com/DavidVoitenko/proxy-workbench/issues/116) — `DavidVoitenko/proxy-workbench` (güncellendi: 2026-12-22)
-- [ ] [Test reports: how far does it get on your PC?](https://github.com/rwwo8/yotei-port/issues/4) — `rwwo8/yotei-port` (güncellendi: 2026-12-22)
-- [ ] [Exclude Dockerfile-specific ignore sidecars from container build evidence](https://github.com/study8677/architecture-copilot/issues/30) — `study8677/architecture-copilot` (güncellendi: 2026-12-22)
+- [ ] [[Test] Add tests to events-catalog and storage-kinds](https://github.com/Soroban-Cookbook/Soroban_Cookbook_online/issues/1657) — `Soroban-Cookbook/Soroban_Cookbook_online` (güncellendi: 2026-12-23)
+- [ ] [[P1] Windows 安装完成后首次启动长时间没有可见反馈](https://github.com/ThinkFlowLab/OpenDirector/issues/1286) — `ThinkFlowLab/OpenDirector` (güncellendi: 2026-12-23)
+- [ ] [[Test] Add tests to marketplace](https://github.com/Soroban-Cookbook/Soroban_Cookbook_online/issues/1658) — `Soroban-Cookbook/Soroban_Cookbook_online` (güncellendi: 2026-12-23)
+- [ ] [Feature: add a temperature table command](https://github.com/codepiyusss/open_source_issue_contribution/issues/340) — `codepiyusss/open_source_issue_contribution` (güncellendi: 2026-12-23)
+- [ ] [Improve: add type hints to fixit/wordcount.py](https://github.com/codepiyusss/open_source_issue_contribution/issues/342) — `codepiyusss/open_source_issue_contribution` (güncellendi: 2026-12-23)
+- [ ] [[shared-ci] suite failing across AI-native-Systems-Research/ascender](https://github.com/AI-native-Systems-Research/ascender/issues/488) — `AI-native-Systems-Research/ascender` (güncellendi: 2026-12-23)
+- [ ] [Bind implicit nested HTML form labels to their controls](https://github.com/kunaldrafts25/OriginSpan-MCP/issues/12) — `kunaldrafts25/OriginSpan-MCP` (güncellendi: 2026-12-23)
+- [ ] [Show how to use the local gateway from your language](https://github.com/DavidVoitenko/proxy-workbench/issues/174) — `DavidVoitenko/proxy-workbench` (güncellendi: 2026-12-23)
 
 ## Javascript
 
-- [ ] [[operations] subscribe --stall-after cannot detect a detached pipe-pane — a healthy-but-inputless watcher keeps the supervisor green while the session records nothing](https://github.com/hivecommons/pluk/issues/695) — `hivecommons/pluk` (güncellendi: 2026-12-22)
-- [ ] [Update all the data of the application](https://github.com/open-source-uom/myuom/issues/122) — `open-source-uom/myuom` (güncellendi: 2026-12-22)
-- [ ] [HER Hack-Astron #10 | Spark × SparkACEHarness Local Agent Challenge｜端侧 Agent 实战挑战赛](https://github.com/XHToken/spark-ace-harness/issues/7) — `XHToken/spark-ace-harness` (güncellendi: 2026-12-22)
-- [ ] [Neo.tree.Accordion ignores fields.icon and custom fields on update](https://github.com/neomjs/neo/issues/24570) — `neomjs/neo` (güncellendi: 2026-12-22)
-- [ ] [generatePostmortem reads config.anthropic.model, which does not exist](https://github.com/Arbiter-xyz/arbiter-backend/issues/648) — `Arbiter-xyz/arbiter-backend` (güncellendi: 2026-12-22)
-- [ ] [Ignore fenced code examples when validating required template headings](https://github.com/study8677/awesome-architecture/issues/116) — `study8677/awesome-architecture` (güncellendi: 2026-12-22)
-- [ ] [Tests for the command line](https://github.com/clean09/segue-mixer/issues/10) — `clean09/segue-mixer` (güncellendi: 2026-12-22)
-- [ ] [Tests for track list times](https://github.com/clean09/segue-mixer/issues/9) — `clean09/segue-mixer` (güncellendi: 2026-12-22)
+- [ ] [Add `enum` and `variant` fields to JSON findings](https://github.com/codepacct/codepact-core/issues/44) — `codepacct/codepact-core` (güncellendi: 2026-12-23)
+- [ ] [安卓图标与启动图补齐](https://github.com/daiyihui06/qingsheng-voice-call/issues/2) — `daiyihui06/qingsheng-voice-call` (güncellendi: 2026-12-23)
+- [ ] [[Starter · Build] Compare rental offers by true cost and move-in cash](https://github.com/hpoenixf/fundlix/issues/875) — `hpoenixf/fundlix` (güncellendi: 2026-12-23)
+- [ ] [Add a `max-annotations` input](https://github.com/codepacct/codepact-action/issues/29) — `codepacct/codepact-action` (güncellendi: 2026-12-23)
+- [ ] [Native speakers wanted: check the editor's translations](https://github.com/Psychronic-Games/RPGReactor/issues/148) — `Psychronic-Games/RPGReactor` (güncellendi: 2026-12-23)
+- [ ] [Tests: Add unit tests for src/unified-chat/chat-memory.js](https://github.com/hubforge-labs/Knitz/issues/184) — `hubforge-labs/Knitz` (güncellendi: 2026-12-23)
+- [ ] [Tests: Add unit tests for src/handoff/relevance.js](https://github.com/hubforge-labs/Knitz/issues/183) — `hubforge-labs/Knitz` (güncellendi: 2026-12-23)
+- [ ] [Tests: Add unit tests for src/browsers.js](https://github.com/hubforge-labs/Knitz/issues/182) — `hubforge-labs/Knitz` (güncellendi: 2026-12-23)
 
 ## Typescript
 
-- [ ] [API: write tests for userStore (userStore (in-memory fallback, no DATABASE_URL configured))](https://github.com/Haroldwonder/SwiftRemit/issues/2019) — `Haroldwonder/SwiftRemit` (güncellendi: 2026-12-22)
-- [ ] [Add a table with sparklines as an example](https://github.com/BRichardy/edward-tufte-charts/issues/14) — `BRichardy/edward-tufte-charts` (güncellendi: 2026-12-22)
-- [ ] [Any SVG filter is reported as a drop shadow](https://github.com/BRichardy/edward-tufte-charts/issues/11) — `BRichardy/edward-tufte-charts` (güncellendi: 2026-12-22)
-- [ ] [Numeric entities in labels aren't decoded](https://github.com/BRichardy/edward-tufte-charts/issues/10) — `BRichardy/edward-tufte-charts` (güncellendi: 2026-12-22)
-- [ ] [Horizontal bars with a cut axis aren't caught](https://github.com/BRichardy/edward-tufte-charts/issues/6) — `BRichardy/edward-tufte-charts` (güncellendi: 2026-12-22)
-- [ ] [decoder: add handling test for empty Vec/Map ScVal values](https://github.com/Raveu-lab/soroban-devkit-core/issues/61) — `Raveu-lab/soroban-devkit-core` (güncellendi: 2026-12-22)
-- [ ] [package: add a minimal `CHANGELOG.md` validation script](https://github.com/Raveu-lab/soroban-devkit-core/issues/55) — `Raveu-lab/soroban-devkit-core` (güncellendi: 2026-12-22)
-- [ ] [simulator: add retries specifically for RPC rate-limit (429) responses](https://github.com/Raveu-lab/soroban-devkit-core/issues/59) — `Raveu-lab/soroban-devkit-core` (güncellendi: 2026-12-22)
+- [ ] [Hold tokensMatch in apps/oracle/routes/health.ts to its documented behavior](https://github.com/Vatix-Protocol/vatix-backend/issues/1724) — `Vatix-Protocol/vatix-backend` (güncellendi: 2026-12-23)
+- [ ] [[outreach] The Alerts guide's rule tables are stale: 4 of 11 presets shown, 7 condition types listed (2 uncreatable), 3 of 5 channels documented (good first issue)](https://github.com/kubestellar/docs/issues/8197) — `kubestellar/docs` (güncellendi: 2026-12-23)
+- [ ] [Hold isRetryable in apps/workers/src/settlement/error-codes.ts to its documented behavior](https://github.com/Vatix-Protocol/vatix-backend/issues/1729) — `Vatix-Protocol/vatix-backend` (güncellendi: 2026-12-23)
+- [ ] [Hold value in apps/workers/src/settlement/settlement-worker.ts to its documented behavior](https://github.com/Vatix-Protocol/vatix-backend/issues/1728) — `Vatix-Protocol/vatix-backend` (güncellendi: 2026-12-23)
+- [ ] [[Referrals] Report referral copy failures accurately on restricted browsers](https://github.com/SO4-Markets/interface/issues/1202) — `SO4-Markets/interface` (güncellendi: 2026-12-23)
+- [ ] [docs: add `@example` JSDoc blocks to every ArgEncoder hint](https://github.com/Raveu-lab/soroban-devkit-core/issues/22) — `Raveu-lab/soroban-devkit-core` (güncellendi: 2026-12-23)
+- [ ] [feat(i18n): extract text from shared validation errors](https://github.com/opengovsg/FormSG/issues/10940) — `opengovsg/FormSG` (güncellendi: 2026-12-23)
+- [ ] [Hold readPositiveIntEnv in apps/oracle/submission-queue.ts to its documented behavior](https://github.com/Vatix-Protocol/vatix-backend/issues/1722) — `Vatix-Protocol/vatix-backend` (güncellendi: 2026-12-23)
 
 ## Dart
 
-- [ ] [Translate Jarvinho to Hindi (language pack)](https://github.com/DEVcatropa/jarvinho/issues/7) — `DEVcatropa/jarvinho` (güncellendi: 2026-12-22)
-- [ ] [Add Google Gemini as an AI provider](https://github.com/DEVcatropa/jarvinho/issues/8) — `DEVcatropa/jarvinho` (güncellendi: 2026-12-22)
-- [ ] [CSV export leaves out the sighting date, depth and expert notes](https://github.com/Sym-jay/WildID/issues/35) — `Sym-jay/WildID` (güncellendi: 2026-12-22)
-- [ ] [Wellness Knowledge Seed: Evidence-Based Habit Guides](https://github.com/opencodeiiita/BloomPath/issues/82) — `opencodeiiita/BloomPath` (güncellendi: 2026-12-22)
-- [ ] [Tidy leftovers in the backend](https://github.com/Sym-jay/WildID/issues/38) — `Sym-jay/WildID` (güncellendi: 2026-12-22)
-- [ ] [Remove app code that nothing uses](https://github.com/Sym-jay/WildID/issues/37) — `Sym-jay/WildID` (güncellendi: 2026-12-22)
-- [ ] [Server answers 500 for a damaged photo instead of 400](https://github.com/Sym-jay/WildID/issues/36) — `Sym-jay/WildID` (güncellendi: 2026-12-22)
-- [ ] [Recover the photo if Android closes the app while the camera is open](https://github.com/Sym-jay/WildID/issues/33) — `Sym-jay/WildID` (güncellendi: 2026-12-22)
+- [ ] [Operation grid: names cut with text at 200 %](https://github.com/FlorianRuen/Revizo/issues/127) — `FlorianRuen/Revizo` (güncellendi: 2026-12-23)
+- [ ] [Update Next.js landing page headings and metadata in webapp/app/page.tsx](https://github.com/aprameyak/recipedia/issues/97) — `aprameyak/recipedia` (güncellendi: 2026-12-22)
+- [ ] [[CHORE]: Tests for the sign-in guard (AuthGuard)](https://github.com/CommandLineCoding/Elephant/issues/549) — `CommandLineCoding/Elephant` (güncellendi: 2026-12-22)
+- [ ] [[CHORE]: Add down migrations for 002–012](https://github.com/CommandLineCoding/Elephant/issues/184) — `CommandLineCoding/Elephant` (güncellendi: 2026-12-22)
+- [ ] [[CHORE]: A troubleshooting guide](https://github.com/CommandLineCoding/Elephant/issues/552) — `CommandLineCoding/Elephant` (güncellendi: 2026-12-22)
+- [ ] [[CHORE]: Format the server's Go files and check formatting in CI](https://github.com/CommandLineCoding/Elephant/issues/551) — `CommandLineCoding/Elephant` (güncellendi: 2026-12-22)
+- [ ] [[CHORE]: Tests for password hashing and token hashing](https://github.com/CommandLineCoding/Elephant/issues/550) — `CommandLineCoding/Elephant` (güncellendi: 2026-12-22)
+- [ ] [[CHORE]: Tests for the CORS middleware](https://github.com/CommandLineCoding/Elephant/issues/548) — `CommandLineCoding/Elephant` (güncellendi: 2026-12-22)
