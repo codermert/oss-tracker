@@ -1,50 +1,50 @@
 # Önerilen Issue'lar
 
-_Son güncelleme: 2026-12-23 12:51 UTC_
+_Son güncelleme: 2026-12-24 12:56 UTC_
 
 Bu liste her gün otomatik güncellenir. Bir issue seçip PR açtığında
 `scripts/log_contribution.sh` ile `CONTRIBUTIONS.md`'ye kaydet.
 
 ## Python
 
-- [ ] [[Test] Add tests to events-catalog and storage-kinds](https://github.com/Soroban-Cookbook/Soroban_Cookbook_online/issues/1657) — `Soroban-Cookbook/Soroban_Cookbook_online` (güncellendi: 2026-12-23)
-- [ ] [[P1] Windows 安装完成后首次启动长时间没有可见反馈](https://github.com/ThinkFlowLab/OpenDirector/issues/1286) — `ThinkFlowLab/OpenDirector` (güncellendi: 2026-12-23)
-- [ ] [[Test] Add tests to marketplace](https://github.com/Soroban-Cookbook/Soroban_Cookbook_online/issues/1658) — `Soroban-Cookbook/Soroban_Cookbook_online` (güncellendi: 2026-12-23)
-- [ ] [Feature: add a temperature table command](https://github.com/codepiyusss/open_source_issue_contribution/issues/340) — `codepiyusss/open_source_issue_contribution` (güncellendi: 2026-12-23)
-- [ ] [Improve: add type hints to fixit/wordcount.py](https://github.com/codepiyusss/open_source_issue_contribution/issues/342) — `codepiyusss/open_source_issue_contribution` (güncellendi: 2026-12-23)
-- [ ] [[shared-ci] suite failing across AI-native-Systems-Research/ascender](https://github.com/AI-native-Systems-Research/ascender/issues/488) — `AI-native-Systems-Research/ascender` (güncellendi: 2026-12-23)
-- [ ] [Bind implicit nested HTML form labels to their controls](https://github.com/kunaldrafts25/OriginSpan-MCP/issues/12) — `kunaldrafts25/OriginSpan-MCP` (güncellendi: 2026-12-23)
-- [ ] [Show how to use the local gateway from your language](https://github.com/DavidVoitenko/proxy-workbench/issues/174) — `DavidVoitenko/proxy-workbench` (güncellendi: 2026-12-23)
+- [ ] [Add a tested example of using the files from JavaScript](https://github.com/opensourcedragon/awkward-files/issues/5) — `opensourcedragon/awkward-files` (güncellendi: 2026-12-24)
+- [ ] [Add a text file that was encoded twice](https://github.com/opensourcedragon/awkward-files/issues/4) — `opensourcedragon/awkward-files` (güncellendi: 2026-12-24)
+- [ ] [Add a workbook with hidden rows](https://github.com/opensourcedragon/awkward-files/issues/3) — `opensourcedragon/awkward-files` (güncellendi: 2026-12-24)
+- [ ] [Add a photo that is stored as a mirror image](https://github.com/opensourcedragon/awkward-files/issues/2) — `opensourcedragon/awkward-files` (güncellendi: 2026-12-24)
+- [ ] [Add a CSV file separated by tabs](https://github.com/opensourcedragon/awkward-files/issues/1) — `opensourcedragon/awkward-files` (güncellendi: 2026-12-24)
+- [ ] [test: cover attendance that is only just above the target](https://github.com/acmrvce/rvce-cli-opensource/issues/44) — `acmrvce/rvce-cli-opensource` (güncellendi: 2026-12-24)
+- [ ] [quietframe-tactile accepts a negative or misplaced --stop-after and then runs forever](https://github.com/DresdenGman/QuietFrame/issues/78) — `DresdenGman/QuietFrame` (güncellendi: 2026-12-24)
+- [ ] [scout-21: 1558.570 MHz toward HIP114622 (drifts like a ground source)](https://github.com/luizpersechini/cold-case-seti/issues/35) — `luizpersechini/cold-case-seti` (güncellendi: 2026-12-24)
 
 ## Javascript
 
-- [ ] [Add `enum` and `variant` fields to JSON findings](https://github.com/codepacct/codepact-core/issues/44) — `codepacct/codepact-core` (güncellendi: 2026-12-23)
-- [ ] [安卓图标与启动图补齐](https://github.com/daiyihui06/qingsheng-voice-call/issues/2) — `daiyihui06/qingsheng-voice-call` (güncellendi: 2026-12-23)
-- [ ] [[Starter · Build] Compare rental offers by true cost and move-in cash](https://github.com/hpoenixf/fundlix/issues/875) — `hpoenixf/fundlix` (güncellendi: 2026-12-23)
-- [ ] [Add a `max-annotations` input](https://github.com/codepacct/codepact-action/issues/29) — `codepacct/codepact-action` (güncellendi: 2026-12-23)
-- [ ] [Native speakers wanted: check the editor's translations](https://github.com/Psychronic-Games/RPGReactor/issues/148) — `Psychronic-Games/RPGReactor` (güncellendi: 2026-12-23)
-- [ ] [Tests: Add unit tests for src/unified-chat/chat-memory.js](https://github.com/hubforge-labs/Knitz/issues/184) — `hubforge-labs/Knitz` (güncellendi: 2026-12-23)
-- [ ] [Tests: Add unit tests for src/handoff/relevance.js](https://github.com/hubforge-labs/Knitz/issues/183) — `hubforge-labs/Knitz` (güncellendi: 2026-12-23)
-- [ ] [Tests: Add unit tests for src/browsers.js](https://github.com/hubforge-labs/Knitz/issues/182) — `hubforge-labs/Knitz` (güncellendi: 2026-12-23)
+- [ ] [Check artwork credits and captions with and without an artist](https://github.com/6529-Collections/6529-translate/issues/89) — `6529-Collections/6529-translate` (güncellendi: 2026-12-24)
+- [ ] [Templates for feature requests and pull requests](https://github.com/scalingwolf/db-aimirror-mcp/issues/102) — `scalingwolf/db-aimirror-mcp` (güncellendi: 2026-12-24)
+- [ ] [Setup guides for more AI tools](https://github.com/scalingwolf/db-aimirror-mcp/issues/101) — `scalingwolf/db-aimirror-mcp` (güncellendi: 2026-12-24)
+- [ ] [Test with every supported PostgreSQL version](https://github.com/scalingwolf/db-aimirror-mcp/issues/100) — `scalingwolf/db-aimirror-mcp` (güncellendi: 2026-12-24)
+- [ ] [More example packs](https://github.com/scalingwolf/db-aimirror-mcp/issues/98) — `scalingwolf/db-aimirror-mcp` (güncellendi: 2026-12-24)
+- [ ] [Example: an alert when something is refused](https://github.com/scalingwolf/db-aimirror-mcp/issues/97) — `scalingwolf/db-aimirror-mcp` (güncellendi: 2026-12-24)
+- [ ] [SQLite: check the file for damage](https://github.com/scalingwolf/db-aimirror-mcp/issues/94) — `scalingwolf/db-aimirror-mcp` (güncellendi: 2026-12-24)
+- [ ] [MySQL: find unused and duplicate indexes](https://github.com/scalingwolf/db-aimirror-mcp/issues/93) — `scalingwolf/db-aimirror-mcp` (güncellendi: 2026-12-24)
 
 ## Typescript
 
-- [ ] [Hold tokensMatch in apps/oracle/routes/health.ts to its documented behavior](https://github.com/Vatix-Protocol/vatix-backend/issues/1724) — `Vatix-Protocol/vatix-backend` (güncellendi: 2026-12-23)
-- [ ] [[outreach] The Alerts guide's rule tables are stale: 4 of 11 presets shown, 7 condition types listed (2 uncreatable), 3 of 5 channels documented (good first issue)](https://github.com/kubestellar/docs/issues/8197) — `kubestellar/docs` (güncellendi: 2026-12-23)
-- [ ] [Hold isRetryable in apps/workers/src/settlement/error-codes.ts to its documented behavior](https://github.com/Vatix-Protocol/vatix-backend/issues/1729) — `Vatix-Protocol/vatix-backend` (güncellendi: 2026-12-23)
-- [ ] [Hold value in apps/workers/src/settlement/settlement-worker.ts to its documented behavior](https://github.com/Vatix-Protocol/vatix-backend/issues/1728) — `Vatix-Protocol/vatix-backend` (güncellendi: 2026-12-23)
-- [ ] [[Referrals] Report referral copy failures accurately on restricted browsers](https://github.com/SO4-Markets/interface/issues/1202) — `SO4-Markets/interface` (güncellendi: 2026-12-23)
-- [ ] [docs: add `@example` JSDoc blocks to every ArgEncoder hint](https://github.com/Raveu-lab/soroban-devkit-core/issues/22) — `Raveu-lab/soroban-devkit-core` (güncellendi: 2026-12-23)
-- [ ] [feat(i18n): extract text from shared validation errors](https://github.com/opengovsg/FormSG/issues/10940) — `opengovsg/FormSG` (güncellendi: 2026-12-23)
-- [ ] [Hold readPositiveIntEnv in apps/oracle/submission-queue.ts to its documented behavior](https://github.com/Vatix-Protocol/vatix-backend/issues/1722) — `Vatix-Protocol/vatix-backend` (güncellendi: 2026-12-23)
+- [ ] [feat(web): say the level of a difficulty in plain words](https://github.com/AsoBeast/asobeast/issues/1319) — `AsoBeast/asobeast` (güncellendi: 2026-12-24)
+- [ ] [A32NX/FMS: Runway identifier missing on PERF APPR page for rwy only approach](https://github.com/flybywiresim/aircraft/issues/11102) — `flybywiresim/aircraft` (güncellendi: 2026-12-24)
+- [ ] [[Frontend][Easy] Redesign Login & Signup card with a cozy Winter Night frosted-glass theme](https://github.com/CfRadar/backend-basic-login-Signup/issues/61) — `CfRadar/backend-basic-login-Signup` (güncellendi: 2026-12-24)
+- [ ] [Command palette: open missions, agents and pages with Ctrl+K](https://github.com/suiramdev/chef/issues/513) — `suiramdev/chef` (güncellendi: 2026-12-24)
+- [ ] [Bug — Include non-tech role tracks and stop `IntroSequence` shortcuts from firing inside text inputs](https://github.com/rishav-raj-genx/Hireable/issues/26) — `rishav-raj-genx/Hireable` (güncellendi: 2026-12-24)
+- [ ] [Bug — Report real sign-out errors and point guest sidebar profile link to `/dashboard/profile`](https://github.com/rishav-raj-genx/Hireable/issues/25) — `rishav-raj-genx/Hireable` (güncellendi: 2026-12-24)
+- [ ] [Bug — Keep free tools free and show honest no-checkout upgrade copy after 3 free interviews](https://github.com/rishav-raj-genx/Hireable/issues/24) — `rishav-raj-genx/Hireable` (güncellendi: 2026-12-24)
+- [ ] [Your carrier's sentence gives "unknown"? Add it](https://github.com/Hanzs/carrier-mail/issues/5) — `Hanzs/carrier-mail` (güncellendi: 2026-12-24)
 
 ## Dart
 
-- [ ] [Operation grid: names cut with text at 200 %](https://github.com/FlorianRuen/Revizo/issues/127) — `FlorianRuen/Revizo` (güncellendi: 2026-12-23)
-- [ ] [Update Next.js landing page headings and metadata in webapp/app/page.tsx](https://github.com/aprameyak/recipedia/issues/97) — `aprameyak/recipedia` (güncellendi: 2026-12-22)
-- [ ] [[CHORE]: Tests for the sign-in guard (AuthGuard)](https://github.com/CommandLineCoding/Elephant/issues/549) — `CommandLineCoding/Elephant` (güncellendi: 2026-12-22)
-- [ ] [[CHORE]: Add down migrations for 002–012](https://github.com/CommandLineCoding/Elephant/issues/184) — `CommandLineCoding/Elephant` (güncellendi: 2026-12-22)
-- [ ] [[CHORE]: A troubleshooting guide](https://github.com/CommandLineCoding/Elephant/issues/552) — `CommandLineCoding/Elephant` (güncellendi: 2026-12-22)
-- [ ] [[CHORE]: Format the server's Go files and check formatting in CI](https://github.com/CommandLineCoding/Elephant/issues/551) — `CommandLineCoding/Elephant` (güncellendi: 2026-12-22)
-- [ ] [[CHORE]: Tests for password hashing and token hashing](https://github.com/CommandLineCoding/Elephant/issues/550) — `CommandLineCoding/Elephant` (güncellendi: 2026-12-22)
-- [ ] [[CHORE]: Tests for the CORS middleware](https://github.com/CommandLineCoding/Elephant/issues/548) — `CommandLineCoding/Elephant` (güncellendi: 2026-12-22)
+- [ ] [Native speakers wanted: validate or add translations](https://github.com/stefano81/upshot/issues/58) — `stefano81/upshot` (güncellendi: 2026-12-24)
+- [ ] [docs: Update smooth_app package architecture documentation](https://github.com/openfoodfacts/smooth-app/issues/8249) — `openfoodfacts/smooth-app` (güncellendi: 2026-12-24)
+- [ ] [[Feature]: Make Trash / Recycle Bin easier to find from Library and Storage](https://github.com/SachinD6/orbit/issues/40) — `SachinD6/orbit` (güncellendi: 2026-12-24)
+- [ ] [Improve test code coverage for lib/views/after_auth_screens/join_org_after_auth/join_organisation_after_auth.dart](https://github.com/PalisadoesFoundation/talawa/issues/2905) — `PalisadoesFoundation/talawa` (güncellendi: 2026-12-24)
+- [ ] [Improve test code coverage for lib/view_model/after_auth_view_models/event_view_models/edit_event_view_model.dart](https://github.com/PalisadoesFoundation/talawa/issues/2916) — `PalisadoesFoundation/talawa` (güncellendi: 2026-12-24)
+- [ ] [Show how to convert clock times to radial angles](https://github.com/takumi-dev/radial-label-layout/issues/2) — `takumi-dev/radial-label-layout` (güncellendi: 2026-12-24)
+- [ ] [Add a right-to-left regression test with repeated display names](https://github.com/takumi-dev/radial-label-layout/issues/1) — `takumi-dev/radial-label-layout` (güncellendi: 2026-12-24)
+- [ ] [Correct the comparison with the program that you use](https://github.com/blackshrub/myPresenter/issues/15) — `blackshrub/myPresenter` (güncellendi: 2026-12-24)
