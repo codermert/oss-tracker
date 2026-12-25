@@ -1,50 +1,50 @@
 # Önerilen Issue'lar
 
-_Son güncelleme: 2026-12-24 12:56 UTC_
+_Son güncelleme: 2026-12-25 12:48 UTC_
 
 Bu liste her gün otomatik güncellenir. Bir issue seçip PR açtığında
 `scripts/log_contribution.sh` ile `CONTRIBUTIONS.md`'ye kaydet.
 
 ## Python
 
-- [ ] [Add a tested example of using the files from JavaScript](https://github.com/opensourcedragon/awkward-files/issues/5) — `opensourcedragon/awkward-files` (güncellendi: 2026-12-24)
-- [ ] [Add a text file that was encoded twice](https://github.com/opensourcedragon/awkward-files/issues/4) — `opensourcedragon/awkward-files` (güncellendi: 2026-12-24)
-- [ ] [Add a workbook with hidden rows](https://github.com/opensourcedragon/awkward-files/issues/3) — `opensourcedragon/awkward-files` (güncellendi: 2026-12-24)
-- [ ] [Add a photo that is stored as a mirror image](https://github.com/opensourcedragon/awkward-files/issues/2) — `opensourcedragon/awkward-files` (güncellendi: 2026-12-24)
-- [ ] [Add a CSV file separated by tabs](https://github.com/opensourcedragon/awkward-files/issues/1) — `opensourcedragon/awkward-files` (güncellendi: 2026-12-24)
-- [ ] [test: cover attendance that is only just above the target](https://github.com/acmrvce/rvce-cli-opensource/issues/44) — `acmrvce/rvce-cli-opensource` (güncellendi: 2026-12-24)
-- [ ] [quietframe-tactile accepts a negative or misplaced --stop-after and then runs forever](https://github.com/DresdenGman/QuietFrame/issues/78) — `DresdenGman/QuietFrame` (güncellendi: 2026-12-24)
-- [ ] [scout-21: 1558.570 MHz toward HIP114622 (drifts like a ground source)](https://github.com/luizpersechini/cold-case-seti/issues/35) — `luizpersechini/cold-case-seti` (güncellendi: 2026-12-24)
+- [ ] [Undo a correction, and keep the headings of an uploaded CV](https://github.com/theanasuddin/landswell/issues/31) — `theanasuddin/landswell` (güncellendi: 2026-12-25)
+- [ ] [Clear stale execution-center errors when an empty refresh succeeds](https://github.com/study8677/Steward/issues/7) — `study8677/Steward` (güncellendi: 2026-12-25)
+- [ ] [Say that a fetch refspec without + can leave a cached branch out of date](https://github.com/Fallrod2/Jalonne/issues/606) — `Fallrod2/Jalonne` (güncellendi: 2026-12-25)
+- [ ] [[Standing][Good first issue][$0] 公开失败采集：把公开 issue 里的真实故障变成可核验 lesson（长期开放 · 不关闭）](https://github.com/Ikalus1988/MisakaNet/issues/6971) — `Ikalus1988/MisakaNet` (güncellendi: 2026-12-25)
+- [ ] [Add Swift, iOS, Gradle and Mathematica to the skill list](https://github.com/theanasuddin/landswell/issues/12) — `theanasuddin/landswell` (güncellendi: 2026-12-25)
+- [ ] [Show latency regressions instead of clamping them to zero](https://github.com/study8677/memobox/issues/10) — `study8677/memobox` (güncellendi: 2026-12-25)
+- [ ] [Say before a paper is attached that reading it uses one of the day's runs](https://github.com/shuxiachai/academic-commercialization-agent/issues/1284) — `shuxiachai/academic-commercialization-agent` (güncellendi: 2026-12-25)
+- [ ] [Expand digit-script tests for normalisers and redaction](https://github.com/farhan-t-dev/shadow-eval/issues/38) — `farhan-t-dev/shadow-eval` (güncellendi: 2026-12-25)
 
 ## Javascript
 
-- [ ] [Check artwork credits and captions with and without an artist](https://github.com/6529-Collections/6529-translate/issues/89) — `6529-Collections/6529-translate` (güncellendi: 2026-12-24)
-- [ ] [Templates for feature requests and pull requests](https://github.com/scalingwolf/db-aimirror-mcp/issues/102) — `scalingwolf/db-aimirror-mcp` (güncellendi: 2026-12-24)
-- [ ] [Setup guides for more AI tools](https://github.com/scalingwolf/db-aimirror-mcp/issues/101) — `scalingwolf/db-aimirror-mcp` (güncellendi: 2026-12-24)
-- [ ] [Test with every supported PostgreSQL version](https://github.com/scalingwolf/db-aimirror-mcp/issues/100) — `scalingwolf/db-aimirror-mcp` (güncellendi: 2026-12-24)
-- [ ] [More example packs](https://github.com/scalingwolf/db-aimirror-mcp/issues/98) — `scalingwolf/db-aimirror-mcp` (güncellendi: 2026-12-24)
-- [ ] [Example: an alert when something is refused](https://github.com/scalingwolf/db-aimirror-mcp/issues/97) — `scalingwolf/db-aimirror-mcp` (güncellendi: 2026-12-24)
-- [ ] [SQLite: check the file for damage](https://github.com/scalingwolf/db-aimirror-mcp/issues/94) — `scalingwolf/db-aimirror-mcp` (güncellendi: 2026-12-24)
-- [ ] [MySQL: find unused and duplicate indexes](https://github.com/scalingwolf/db-aimirror-mcp/issues/93) — `scalingwolf/db-aimirror-mcp` (güncellendi: 2026-12-24)
+- [ ] [Make client and payment dialogs accessible by keyboard](https://github.com/StillnWater/invoiceflow/issues/4) — `StillnWater/invoiceflow` (güncellendi: 2026-12-25)
+- [ ] [Include the entire selected end date in statement date filters](https://github.com/StillnWater/invoiceflow/issues/3) — `StillnWater/invoiceflow` (güncellendi: 2026-12-25)
+- [ ] [Fix invoice line-item amounts displayed 100× too small](https://github.com/StillnWater/invoiceflow/issues/1) — `StillnWater/invoiceflow` (güncellendi: 2026-12-25)
+- [ ] [placeholder-code: flag "omitted for brevity", "code unchanged" and "same as before"](https://github.com/tisankanj/slop-check/issues/404) — `tisankanj/slop-check` (güncellendi: 2026-12-25)
+- [ ] [lint-escape: flag rubocop:disable all, allow(clippy::all), swiftlint:disable all and mypy: ignore-errors](https://github.com/tisankanj/slop-check/issues/402) — `tisankanj/slop-check` (güncellendi: 2026-12-25)
+- [ ] [Action: add outputs for the number of high, medium and low findings](https://github.com/tisankanj/slop-check/issues/389) — `tisankanj/slop-check` (güncellendi: 2026-12-25)
+- [ ] [docs: refresh screenshots, add short demo GIF/video, and quick-start tips](https://github.com/Covai-Labs/ace/issues/296) — `Covai-Labs/ace` (güncellendi: 2026-12-25)
+- [ ] [Add --init to create a starter .slopcheckrc.json](https://github.com/tisankanj/slop-check/issues/384) — `tisankanj/slop-check` (güncellendi: 2026-12-25)
 
 ## Typescript
 
-- [ ] [feat(web): say the level of a difficulty in plain words](https://github.com/AsoBeast/asobeast/issues/1319) — `AsoBeast/asobeast` (güncellendi: 2026-12-24)
-- [ ] [A32NX/FMS: Runway identifier missing on PERF APPR page for rwy only approach](https://github.com/flybywiresim/aircraft/issues/11102) — `flybywiresim/aircraft` (güncellendi: 2026-12-24)
-- [ ] [[Frontend][Easy] Redesign Login & Signup card with a cozy Winter Night frosted-glass theme](https://github.com/CfRadar/backend-basic-login-Signup/issues/61) — `CfRadar/backend-basic-login-Signup` (güncellendi: 2026-12-24)
-- [ ] [Command palette: open missions, agents and pages with Ctrl+K](https://github.com/suiramdev/chef/issues/513) — `suiramdev/chef` (güncellendi: 2026-12-24)
-- [ ] [Bug — Include non-tech role tracks and stop `IntroSequence` shortcuts from firing inside text inputs](https://github.com/rishav-raj-genx/Hireable/issues/26) — `rishav-raj-genx/Hireable` (güncellendi: 2026-12-24)
-- [ ] [Bug — Report real sign-out errors and point guest sidebar profile link to `/dashboard/profile`](https://github.com/rishav-raj-genx/Hireable/issues/25) — `rishav-raj-genx/Hireable` (güncellendi: 2026-12-24)
-- [ ] [Bug — Keep free tools free and show honest no-checkout upgrade copy after 3 free interviews](https://github.com/rishav-raj-genx/Hireable/issues/24) — `rishav-raj-genx/Hireable` (güncellendi: 2026-12-24)
-- [ ] [Your carrier's sentence gives "unknown"? Add it](https://github.com/Hanzs/carrier-mail/issues/5) — `Hanzs/carrier-mail` (güncellendi: 2026-12-24)
+- [ ] [Call for translators: Hindi (हिन्दी)](https://github.com/helalaou/aerotizen/issues/490) — `helalaou/aerotizen` (güncellendi: 2026-12-25)
+- [ ] [Stigmer Desktop stays on "Connecting…" forever when the chosen server never answers](https://github.com/stigmer/stigmer/issues/4142) — `stigmer/stigmer` (güncellendi: 2026-12-25)
+- [ ] [Allow Web UI writes when it runs on port 80](https://github.com/EschatiaLabs/reevesagents/issues/710) — `EschatiaLabs/reevesagents` (güncellendi: 2026-12-25)
+- [ ] [Show a friendly page when something breaks](https://github.com/VirajSawad1021/Vyom/issues/32) — `VirajSawad1021/Vyom` (güncellendi: 2026-12-25)
+- [ ] [Count late-night sales as Night, not Morning](https://github.com/VirajSawad1021/Vyom/issues/31) — `VirajSawad1021/Vyom` (güncellendi: 2026-12-25)
+- [ ] [Read amounts written as 500/-](https://github.com/VirajSawad1021/Vyom/issues/30) — `VirajSawad1021/Vyom` (güncellendi: 2026-12-25)
+- [ ] [Read dates with month names, such as 5 Jan 2027](https://github.com/VirajSawad1021/Vyom/issues/29) — `VirajSawad1021/Vyom` (güncellendi: 2026-12-25)
+- [ ] [[good first issue, hacktoberfest] 🍛 Add new Trivia Question 1307 (good-first-issue)](https://github.com/lingdojo/kana-dojo/issues/36287) — `lingdojo/kana-dojo` (güncellendi: 2026-12-25)
 
 ## Dart
 
-- [ ] [Native speakers wanted: validate or add translations](https://github.com/stefano81/upshot/issues/58) — `stefano81/upshot` (güncellendi: 2026-12-24)
-- [ ] [docs: Update smooth_app package architecture documentation](https://github.com/openfoodfacts/smooth-app/issues/8249) — `openfoodfacts/smooth-app` (güncellendi: 2026-12-24)
-- [ ] [[Feature]: Make Trash / Recycle Bin easier to find from Library and Storage](https://github.com/SachinD6/orbit/issues/40) — `SachinD6/orbit` (güncellendi: 2026-12-24)
-- [ ] [Improve test code coverage for lib/views/after_auth_screens/join_org_after_auth/join_organisation_after_auth.dart](https://github.com/PalisadoesFoundation/talawa/issues/2905) — `PalisadoesFoundation/talawa` (güncellendi: 2026-12-24)
-- [ ] [Improve test code coverage for lib/view_model/after_auth_view_models/event_view_models/edit_event_view_model.dart](https://github.com/PalisadoesFoundation/talawa/issues/2916) — `PalisadoesFoundation/talawa` (güncellendi: 2026-12-24)
-- [ ] [Show how to convert clock times to radial angles](https://github.com/takumi-dev/radial-label-layout/issues/2) — `takumi-dev/radial-label-layout` (güncellendi: 2026-12-24)
-- [ ] [Add a right-to-left regression test with repeated display names](https://github.com/takumi-dev/radial-label-layout/issues/1) — `takumi-dev/radial-label-layout` (güncellendi: 2026-12-24)
-- [ ] [Correct the comparison with the program that you use](https://github.com/blackshrub/myPresenter/issues/15) — `blackshrub/myPresenter` (güncellendi: 2026-12-24)
+- [ ] [Add a new language / Thêm một ngôn ngữ mới](https://github.com/vivutech/nhaminh/issues/4) — `vivutech/nhaminh` (güncellendi: 2026-12-25)
+- [ ] [Let the phone app choose the server address / Cho app điện thoại nhập địa chỉ máy chủ](https://github.com/vivutech/nhaminh/issues/3) — `vivutech/nhaminh` (güncellendi: 2026-12-25)
+- [ ] [Docker: publish a ready-made image / Phát hành sẵn ảnh Docker](https://github.com/vivutech/nhaminh/issues/2) — `vivutech/nhaminh` (güncellendi: 2026-12-25)
+- [ ] [Proofread the English interface / Đọc lại bản tiếng Anh](https://github.com/vivutech/nhaminh/issues/1) — `vivutech/nhaminh` (güncellendi: 2026-12-25)
+- [ ] [Show how to persist a single changed vote](https://github.com/takumi-dev/group-date-poll/issues/2) — `takumi-dev/group-date-poll` (güncellendi: 2026-12-25)
+- [ ] [Add an example of voting with localized labels](https://github.com/takumi-dev/group-date-poll/issues/1) — `takumi-dev/group-date-poll` (güncellendi: 2026-12-25)
+- [ ] [Make the sort button work in the Albums and Artists tabs](https://github.com/MhDTam/ToneHarbor/issues/18) — `MhDTam/ToneHarbor` (güncellendi: 2026-12-25)
+- [ ] [Search should match words in any order](https://github.com/MhDTam/ToneHarbor/issues/17) — `MhDTam/ToneHarbor` (güncellendi: 2026-12-25)
