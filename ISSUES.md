@@ -1,50 +1,50 @@
 # Önerilen Issue'lar
 
-_Son güncelleme: 2026-12-25 12:48 UTC_
+_Son güncelleme: 2026-12-26 12:05 UTC_
 
 Bu liste her gün otomatik güncellenir. Bir issue seçip PR açtığında
 `scripts/log_contribution.sh` ile `CONTRIBUTIONS.md`'ye kaydet.
 
 ## Python
 
-- [ ] [Undo a correction, and keep the headings of an uploaded CV](https://github.com/theanasuddin/landswell/issues/31) — `theanasuddin/landswell` (güncellendi: 2026-12-25)
-- [ ] [Clear stale execution-center errors when an empty refresh succeeds](https://github.com/study8677/Steward/issues/7) — `study8677/Steward` (güncellendi: 2026-12-25)
-- [ ] [Say that a fetch refspec without + can leave a cached branch out of date](https://github.com/Fallrod2/Jalonne/issues/606) — `Fallrod2/Jalonne` (güncellendi: 2026-12-25)
-- [ ] [[Standing][Good first issue][$0] 公开失败采集：把公开 issue 里的真实故障变成可核验 lesson（长期开放 · 不关闭）](https://github.com/Ikalus1988/MisakaNet/issues/6971) — `Ikalus1988/MisakaNet` (güncellendi: 2026-12-25)
-- [ ] [Add Swift, iOS, Gradle and Mathematica to the skill list](https://github.com/theanasuddin/landswell/issues/12) — `theanasuddin/landswell` (güncellendi: 2026-12-25)
-- [ ] [Show latency regressions instead of clamping them to zero](https://github.com/study8677/memobox/issues/10) — `study8677/memobox` (güncellendi: 2026-12-25)
-- [ ] [Say before a paper is attached that reading it uses one of the day's runs](https://github.com/shuxiachai/academic-commercialization-agent/issues/1284) — `shuxiachai/academic-commercialization-agent` (güncellendi: 2026-12-25)
-- [ ] [Expand digit-script tests for normalisers and redaction](https://github.com/farhan-t-dev/shadow-eval/issues/38) — `farhan-t-dev/shadow-eval` (güncellendi: 2026-12-25)
+- [ ] [15 conditions in `paper2_eval.py`'s attempt loop and failure categories have no test: switching them off keeps the whole suite green, and a timeout then counts as `other`, a wrong-size image passes, and one invalid model reply stops the whole evaluation](https://github.com/ML4SCI/DeepLense-AI-Scientist/issues/971) — `ML4SCI/DeepLense-AI-Scientist` (güncellendi: 2026-12-26)
+- [ ] [15 conditions in the planner's diagnostic summary have no test: switching them off keeps the whole suite green, and the planner then reads a flat accuracy as `regressing` and a growing train/val gap as `stable`, and never hears how the loss changed](https://github.com/ML4SCI/DeepLense-AI-Scientist/issues/973) — `ML4SCI/DeepLense-AI-Scientist` (güncellendi: 2026-12-26)
+- [ ] [Reject whitespace-only upgrade diagnostics and stream error messages](https://github.com/Constantine3/rjaq/issues/357) — `Constantine3/rjaq` (güncellendi: 2026-12-26)
+- [ ] [Test Omna for Chrome: hunt for a masking miss](https://github.com/gaurjin/omna-plugin/issues/99) — `gaurjin/omna-plugin` (güncellendi: 2026-12-26)
+- [ ] [Revisión comunitaria: auditar el recibo del agua de Andalucía (5 revisiones independientes)](https://github.com/gsusI/vota-con-la-chola/issues/20) — `gsusI/vota-con-la-chola` (güncellendi: 2026-12-26)
+- [ ] [sellable-mcp serve --help prints nothing, and serve ignores its options without --http](https://github.com/HarshDubey23/SELLABLE/issues/269) — `HarshDubey23/SELLABLE` (güncellendi: 2026-12-26)
+- [ ] [catalog search prints next_cursor but has no way to use it](https://github.com/HarshDubey23/SELLABLE/issues/275) — `HarshDubey23/SELLABLE` (güncellendi: 2026-12-26)
+- [ ] [15 conditions behind the simulation approval box have no test: switching them off keeps the whole suite green, and the box is then missing when the model sends JSON text, hides a class's own halo mass or redshifts, or shows the wrong vortex mass](https://github.com/ML4SCI/DeepLense-AI-Scientist/issues/972) — `ML4SCI/DeepLense-AI-Scientist` (güncellendi: 2026-12-26)
 
 ## Javascript
 
-- [ ] [Make client and payment dialogs accessible by keyboard](https://github.com/StillnWater/invoiceflow/issues/4) — `StillnWater/invoiceflow` (güncellendi: 2026-12-25)
-- [ ] [Include the entire selected end date in statement date filters](https://github.com/StillnWater/invoiceflow/issues/3) — `StillnWater/invoiceflow` (güncellendi: 2026-12-25)
-- [ ] [Fix invoice line-item amounts displayed 100× too small](https://github.com/StillnWater/invoiceflow/issues/1) — `StillnWater/invoiceflow` (güncellendi: 2026-12-25)
-- [ ] [placeholder-code: flag "omitted for brevity", "code unchanged" and "same as before"](https://github.com/tisankanj/slop-check/issues/404) — `tisankanj/slop-check` (güncellendi: 2026-12-25)
-- [ ] [lint-escape: flag rubocop:disable all, allow(clippy::all), swiftlint:disable all and mypy: ignore-errors](https://github.com/tisankanj/slop-check/issues/402) — `tisankanj/slop-check` (güncellendi: 2026-12-25)
-- [ ] [Action: add outputs for the number of high, medium and low findings](https://github.com/tisankanj/slop-check/issues/389) — `tisankanj/slop-check` (güncellendi: 2026-12-25)
-- [ ] [docs: refresh screenshots, add short demo GIF/video, and quick-start tips](https://github.com/Covai-Labs/ace/issues/296) — `Covai-Labs/ace` (güncellendi: 2026-12-25)
-- [ ] [Add --init to create a starter .slopcheckrc.json](https://github.com/tisankanj/slop-check/issues/384) — `tisankanj/slop-check` (güncellendi: 2026-12-25)
+- [ ] [The examples list opens with what the latest release added](https://github.com/neomjs/neo/issues/25050) — `neomjs/neo` (güncellendi: 2026-12-26)
+- [ ] [Use the shared secure prompt for the security key PIN dialog](https://github.com/IsmaelMartinez/teams-for-linux/issues/3429) — `IsmaelMartinez/teams-for-linux` (güncellendi: 2026-12-26)
+- [ ] [Make the roadmap's stage descriptions match the issue labels](https://github.com/hannahro15/Musical-Match-Saga/issues/710) — `hannahro15/Musical-Match-Saga` (güncellendi: 2026-12-26)
+- [ ] [Stop the Privacy Policy scrolling sideways on small phones](https://github.com/hannahro15/Musical-Match-Saga/issues/709) — `hannahro15/Musical-Match-Saga` (güncellendi: 2026-12-26)
+- [ ] [Avoid an extra blank row when exporting an empty deck to TSV](https://github.com/uhfra/PDF2Study/issues/47) — `uhfra/PDF2Study` (güncellendi: 2026-12-26)
+- [ ] [Restyle the Privacy, Accessibility and 404 pages to match](https://github.com/hannahro15/Musical-Match-Saga/issues/608) — `hannahro15/Musical-Match-Saga` (güncellendi: 2026-12-26)
+- [ ] [Add the new features and files to the README](https://github.com/hannahro15/Musical-Match-Saga/issues/546) — `hannahro15/Musical-Match-Saga` (güncellendi: 2026-12-26)
+- [ ] [Use the tile pastels and purple for celebrations](https://github.com/hannahro15/Musical-Match-Saga/issues/606) — `hannahro15/Musical-Match-Saga` (güncellendi: 2026-12-26)
 
 ## Typescript
 
-- [ ] [Call for translators: Hindi (हिन्दी)](https://github.com/helalaou/aerotizen/issues/490) — `helalaou/aerotizen` (güncellendi: 2026-12-25)
-- [ ] [Stigmer Desktop stays on "Connecting…" forever when the chosen server never answers](https://github.com/stigmer/stigmer/issues/4142) — `stigmer/stigmer` (güncellendi: 2026-12-25)
-- [ ] [Allow Web UI writes when it runs on port 80](https://github.com/EschatiaLabs/reevesagents/issues/710) — `EschatiaLabs/reevesagents` (güncellendi: 2026-12-25)
-- [ ] [Show a friendly page when something breaks](https://github.com/VirajSawad1021/Vyom/issues/32) — `VirajSawad1021/Vyom` (güncellendi: 2026-12-25)
-- [ ] [Count late-night sales as Night, not Morning](https://github.com/VirajSawad1021/Vyom/issues/31) — `VirajSawad1021/Vyom` (güncellendi: 2026-12-25)
-- [ ] [Read amounts written as 500/-](https://github.com/VirajSawad1021/Vyom/issues/30) — `VirajSawad1021/Vyom` (güncellendi: 2026-12-25)
-- [ ] [Read dates with month names, such as 5 Jan 2027](https://github.com/VirajSawad1021/Vyom/issues/29) — `VirajSawad1021/Vyom` (güncellendi: 2026-12-25)
-- [ ] [[good first issue, hacktoberfest] 🍛 Add new Trivia Question 1307 (good-first-issue)](https://github.com/lingdojo/kana-dojo/issues/36287) — `lingdojo/kana-dojo` (güncellendi: 2026-12-25)
+- [ ] [Up air and down air are drawn sideways, but hit above and below](https://github.com/Bash-Entertainment/bash-fighter/issues/346) — `Bash-Entertainment/bash-fighter` (güncellendi: 2026-12-26)
+- [ ] [Pull the repeated filter fields in the web app's citations hooks into one helper](https://github.com/elmohq/elmo/issues/1449) — `elmohq/elmo` (güncellendi: 2026-12-26)
+- [ ] [Add tests for the post-game summary](https://github.com/chaitanya580/chessmate/issues/8) — `chaitanya580/chessmate` (güncellendi: 2026-12-26)
+- [ ] [Show the on/off keyboard shortcut on the settings page](https://github.com/Jatinprajapati7869/wordtide/issues/302) — `Jatinprajapati7869/wordtide` (güncellendi: 2026-12-26)
+- [ ] [Scan Nunjucks (.njk) templates for physical Tailwind classes](https://github.com/mohmad-dev/rtlguard/issues/18) — `mohmad-dev/rtlguard` (güncellendi: 2026-12-26)
+- [ ] [Quit must also stop the sync engine](https://github.com/TheGuyDangerous/Syncy/issues/90) — `TheGuyDangerous/Syncy` (güncellendi: 2026-12-26)
+- [ ] [Changing one file can delete the saved versions of another](https://github.com/TheGuyDangerous/Syncy/issues/88) — `TheGuyDangerous/Syncy` (güncellendi: 2026-12-26)
+- [ ] [a11y(console): add focus management and dialog semantics to QR modal](https://github.com/ashroxy/zenv/issues/9) — `ashroxy/zenv` (güncellendi: 2026-12-26)
 
 ## Dart
 
-- [ ] [Add a new language / Thêm một ngôn ngữ mới](https://github.com/vivutech/nhaminh/issues/4) — `vivutech/nhaminh` (güncellendi: 2026-12-25)
-- [ ] [Let the phone app choose the server address / Cho app điện thoại nhập địa chỉ máy chủ](https://github.com/vivutech/nhaminh/issues/3) — `vivutech/nhaminh` (güncellendi: 2026-12-25)
-- [ ] [Docker: publish a ready-made image / Phát hành sẵn ảnh Docker](https://github.com/vivutech/nhaminh/issues/2) — `vivutech/nhaminh` (güncellendi: 2026-12-25)
-- [ ] [Proofread the English interface / Đọc lại bản tiếng Anh](https://github.com/vivutech/nhaminh/issues/1) — `vivutech/nhaminh` (güncellendi: 2026-12-25)
-- [ ] [Show how to persist a single changed vote](https://github.com/takumi-dev/group-date-poll/issues/2) — `takumi-dev/group-date-poll` (güncellendi: 2026-12-25)
-- [ ] [Add an example of voting with localized labels](https://github.com/takumi-dev/group-date-poll/issues/1) — `takumi-dev/group-date-poll` (güncellendi: 2026-12-25)
-- [ ] [Make the sort button work in the Albums and Artists tabs](https://github.com/MhDTam/ToneHarbor/issues/18) — `MhDTam/ToneHarbor` (güncellendi: 2026-12-25)
-- [ ] [Search should match words in any order](https://github.com/MhDTam/ToneHarbor/issues/17) — `MhDTam/ToneHarbor` (güncellendi: 2026-12-25)
+- [ ] [LiveRooms keeps the previous user's id after logout](https://github.com/AOSSIE-Org/Resonate/issues/938) — `AOSSIE-Org/Resonate` (güncellendi: 2026-12-26)
+- [ ] [Translate the on-device viewer into your language](https://github.com/alisinaee/logspy/issues/83) — `alisinaee/logspy` (güncellendi: 2026-12-26)
+- [ ] [[Feature] Countdown widgets for exams](https://github.com/TUM-Dev/campus_flutter/issues/314) — `TUM-Dev/campus_flutter` (güncellendi: 2026-12-26)
+- [ ] [[swift2objc] Variadic parameters](https://github.com/dart-lang/native/issues/1753) — `dart-lang/native` (güncellendi: 2026-12-26)
+- [ ] [Contribution](https://github.com/renggli/dart-rx/issues/10) — `renggli/dart-rx` (güncellendi: 2026-12-26)
+- [ ] [Docs: LOGSPY with Retrofit and Chopper](https://github.com/alisinaee/logspy/issues/84) — `alisinaee/logspy` (güncellendi: 2026-12-26)
+- [ ] [logspy completion for PowerShell](https://github.com/alisinaee/logspy/issues/82) — `alisinaee/logspy` (güncellendi: 2026-12-26)
+- [ ] [Show the GraphQL operation name in the Network list](https://github.com/alisinaee/logspy/issues/81) — `alisinaee/logspy` (güncellendi: 2026-12-26)
