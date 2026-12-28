@@ -1,50 +1,50 @@
 # Önerilen Issue'lar
 
-_Son güncelleme: 2026-12-27 12:19 UTC_
+_Son güncelleme: 2026-12-28 15:04 UTC_
 
 Bu liste her gün otomatik güncellenir. Bir issue seçip PR açtığında
 `scripts/log_contribution.sh` ile `CONTRIBUTIONS.md`'ye kaydet.
 
 ## Python
 
-- [ ] [docs: update Helios README to reflect the nine-state atlas](https://github.com/Crystal32378/celestial-dev-pets/issues/2) — `Crystal32378/celestial-dev-pets` (güncellendi: 2026-12-27)
-- [ ] [[maint] Migrate the change log with the Towncrier infra to use Markdown](https://github.com/pytest-dev/pytest-asyncio/issues/1664) — `pytest-dev/pytest-asyncio` (güncellendi: 2026-12-27)
-- [ ] [Translate docs/TRANSLATING.md into Hindi](https://github.com/AnandPandey/pocket-projects/issues/24) — `AnandPandey/pocket-projects` (güncellendi: 2026-12-27)
-- [ ] [[maint] Link the GH repo from RTD front page or sidebar more prominently](https://github.com/pytest-dev/pytest-asyncio/issues/1651) — `pytest-dev/pytest-asyncio` (güncellendi: 2026-12-27)
-- [ ] [Test on KDE Plasma with X11](https://github.com/DiegoCraft26/abrams-coach/issues/8) — `DiegoCraft26/abrams-coach` (güncellendi: 2026-12-27)
-- [ ] [Add a PKGBUILD for Arch Linux](https://github.com/DiegoCraft26/abrams-coach/issues/7) — `DiegoCraft26/abrams-coach` (güncellendi: 2026-12-27)
-- [ ] [Good first job: a table as CSV](https://github.com/Mustafeez786/telegram-headcount/issues/4) — `Mustafeez786/telegram-headcount` (güncellendi: 2026-12-27)
-- [ ] [Good first job: findings in Hindi](https://github.com/Mustafeez786/telegram-headcount/issues/2) — `Mustafeez786/telegram-headcount` (güncellendi: 2026-12-27)
+- [ ] [Add optional machine-readable JSON report](https://github.com/Vikram-Pagadala/hf-dataset-card-check/issues/1) — `Vikram-Pagadala/hf-dataset-card-check` (güncellendi: 2026-12-28)
+- [ ] [Document glob examples and test their behavior](https://github.com/Vikram-Pagadala/cursor-rule-audit/issues/2) — `Vikram-Pagadala/cursor-rule-audit` (güncellendi: 2026-12-28)
+- [ ] [Add per-code finding summary](https://github.com/Vikram-Pagadala/cursor-rule-audit/issues/1) — `Vikram-Pagadala/cursor-rule-audit` (güncellendi: 2026-12-28)
+- [ ] [`repromend incidents --status` accepts any value silently](https://github.com/Boarreto/repromend/issues/95) — `Boarreto/repromend` (güncellendi: 2026-12-28)
+- [ ] [An ignored event returns HTTP 500 when its counter cannot be written](https://github.com/Boarreto/repromend/issues/93) — `Boarreto/repromend` (güncellendi: 2026-12-28)
+- [ ] [pre-commit runs a different Ruff version from CI](https://github.com/Boarreto/repromend/issues/94) — `Boarreto/repromend` (güncellendi: 2026-12-28)
+- [ ] [`repromend incidents` crashes on Windows when the output is redirected](https://github.com/Boarreto/repromend/issues/92) — `Boarreto/repromend` (güncellendi: 2026-12-28)
+- [ ] [Panel: long test commands make the incident detail scroll sideways](https://github.com/Boarreto/repromend/issues/91) — `Boarreto/repromend` (güncellendi: 2026-12-28)
 
 ## Javascript
 
-- [ ] [Rust client crate and offline Ed25519 receipt verifier (malibu-exchange-rs)](https://github.com/MalibuAI/malibu-exchange-sdk/issues/1) — `MalibuAI/malibu-exchange-sdk` (güncellendi: 2026-12-27)
-- [ ] [Add AI Development Best Practices](https://github.com/DhanushNehru/Ultimate-AI-Resources/issues/5) — `DhanushNehru/Ultimate-AI-Resources` (güncellendi: 2026-12-27)
-- [ ] [Test that a duplicate key in a baseline still stops a report-only CLI run](https://github.com/ThamaraiselvanS2005/prism/issues/62) — `ThamaraiselvanS2005/prism` (güncellendi: 2026-12-27)
-- [ ] [C · Fix the combinations calculator #OpenCode11](https://github.com/silven-mohan/OpenCode/issues/11) — `silven-mohan/OpenCode` (güncellendi: 2026-12-27)
-- [ ] [Check `links:`: no link in the docs leads to nothing](https://github.com/Mustafeez786/asked-vs-done/issues/30) — `Mustafeez786/asked-vs-done` (güncellendi: 2026-12-27)
-- [ ] [Check `zip:`: the archive really has the files in it](https://github.com/Mustafeez786/asked-vs-done/issues/31) — `Mustafeez786/asked-vs-done` (güncellendi: 2026-12-27)
-- [ ] [Check `port:`: the server is really running](https://github.com/Mustafeez786/asked-vs-done/issues/29) — `Mustafeez786/asked-vs-done` (güncellendi: 2026-12-27)
-- [ ] [a11y: investigate repeated caption announcements in screen readers](https://github.com/Crystal32378/peacock-taste-display/issues/4) — `Crystal32378/peacock-taste-display` (güncellendi: 2026-12-27)
+- [ ] [Research resources on Undue Medical Debt site](https://github.com/davgross/homeless-in-slo-resource-guide/issues/531) — `davgross/homeless-in-slo-resource-guide` (güncellendi: 2026-12-28)
+- [ ] [Add Waggle?](https://github.com/davgross/homeless-in-slo-resource-guide/issues/533) — `davgross/homeless-in-slo-resource-guide` (güncellendi: 2026-12-28)
+- [ ] [Accessibility pass: labels, focus states and screen reader output](https://github.com/DhanushNehru/CustomCodeEditor/issues/242) — `DhanushNehru/CustomCodeEditor` (güncellendi: 2026-12-28)
+- [ ] [Docs: make the README GIF smaller](https://github.com/clean09/loopscope/issues/10) — `clean09/loopscope` (güncellendi: 2026-12-28)
+- [ ] [Sintonia: 15 coppie di opposti nuove](https://github.com/chri52/informatica-facile/issues/32) — `chri52/informatica-facile` (güncellendi: 2026-12-28)
+- [ ] [fetch-avatars: a --base with a query or fragment blames index.json for a file outside the download folder](https://github.com/ch-bas/rocketbox-threejs/issues/368) — `ch-bas/rocketbox-threejs` (güncellendi: 2026-12-28)
+- [ ] [[Feature]: Add a Copy Comparison Link button](https://github.com/DivyashreeR008/Open-Agents/issues/2776) — `DivyashreeR008/Open-Agents` (güncellendi: 2026-12-28)
+- [ ] [Good first issue: improve WebGL and keyboard accessibility](https://github.com/shivam6392/genesis-world/issues/3) — `shivam6392/genesis-world` (güncellendi: 2026-12-28)
 
 ## Typescript
 
-- [ ] [Shorten the texts in the 3D picture view](https://github.com/schlatter/propario/issues/126) — `schlatter/propario` (güncellendi: 2026-12-27)
-- [ ] [Shorten the texts about troubleshooting](https://github.com/schlatter/propario/issues/125) — `schlatter/propario` (güncellendi: 2026-12-27)
-- [ ] [Shorten the texts about the recovery key](https://github.com/schlatter/propario/issues/124) — `schlatter/propario` (güncellendi: 2026-12-27)
-- [ ] [Find and ask: pass the price limit on to one more site](https://github.com/schlatter/propario/issues/111) — `schlatter/propario` (güncellendi: 2026-12-27)
-- [ ] [Paste samples: a Codeforces "Note" ends up in the expected output](https://github.com/shwetankg07/loopback/issues/62) — `shwetankg07/loopback` (güncellendi: 2026-12-27)
-- [ ] [Unit tests for toCodeMirrorDiagnostics (where error markers land in the editor)](https://github.com/shwetankg07/loopback/issues/61) — `shwetankg07/loopback` (güncellendi: 2026-12-27)
-- [ ] [Give the scratchpad notes, the stopwatch and the download bar accessible names](https://github.com/shwetankg07/loopback/issues/60) — `shwetankg07/loopback` (güncellendi: 2026-12-27)
-- [ ] [Arrow keys and selected state for the Split / I/O / Sample tests tabs and the phone view buttons](https://github.com/shwetankg07/loopback/issues/59) — `shwetankg07/loopback` (güncellendi: 2026-12-27)
+- [ ] [Move keyboard focus into the Controls, Moves and Feedback panels when they open](https://github.com/Bash-Entertainment/bash-fighter/issues/378) — `Bash-Entertainment/bash-fighter` (güncellendi: 2026-12-28)
+- [ ] [【Contributor】Dela贡献者信息展示添加](https://github.com/Chang-Yo/Dela/issues/199) — `Chang-Yo/Dela` (güncellendi: 2026-12-28)
+- [ ] [Broken external links](https://github.com/ajfriesen/esphome-devices/issues/8) — `ajfriesen/esphome-devices` (güncellendi: 2026-12-28)
+- [ ] [[Documentation]:  Update Nuxt example for 3 version](https://github.com/ueberdosis/tiptap/issues/4965) — `ueberdosis/tiptap` (güncellendi: 2026-12-28)
+- [ ] [Mock Interview: count "2000 new customers" as a number](https://github.com/santoshtanugula/clarity-open-tools/issues/66) — `santoshtanugula/clarity-open-tools` (güncellendi: 2026-12-28)
+- [ ] [A generated TypeScript client leaves a reference's kind empty when the reference is one of a spec oneof's choices](https://github.com/stigmer/stigmer/issues/4242) — `stigmer/stigmer` (güncellendi: 2026-12-28)
+- [ ] [In dark mode, the initials on Settings → Members float with no circle behind them](https://github.com/stigmer/stigmer/issues/4241) — `stigmer/stigmer` (güncellendi: 2026-12-28)
+- [ ] [Show company status in plain words for more registers](https://github.com/stella/stella/issues/13210) — `stella/stella` (güncellendi: 2026-12-28)
 
 ## Dart
 
-- [ ] [[RFC 讨论] 你希望 AHPU Next 社区版（CE）率先孵化哪些实验性功能？](https://github.com/AHPU-Open/AHPU_NEXT-CE/issues/4) — `AHPU-Open/AHPU_NEXT-CE` (güncellendi: 2026-12-27)
-- [ ] [[文档共建] 补充国产 Android ROM 桌面小组件与实况胶囊适配实测表](https://github.com/AHPU-Open/AHPU_NEXT-CE/issues/3) — `AHPU-Open/AHPU_NEXT-CE` (güncellendi: 2026-12-27)
-- [ ] [[皮肤投稿] 征集原创合规 .ahputheme 皮肤包上架在线皮肤广场](https://github.com/AHPU-Open/AHPU_NEXT-CE/issues/2) — `AHPU-Open/AHPU_NEXT-CE` (güncellendi: 2026-12-27)
-- [ ] [[iOS 真机验收] 征集 iPhone 同学实测校园网直连、桌面双小组件与灵动岛](https://github.com/AHPU-Open/AHPU_NEXT-CE/issues/1) — `AHPU-Open/AHPU_NEXT-CE` (güncellendi: 2026-12-27)
-- [ ] [[Chore] Clean up duplicate website/ directory, empty lib/ui/, and add PR template](https://github.com/DhigveerrajuG/BhasaVyas/issues/43) — `DhigveerrajuG/BhasaVyas` (güncellendi: 2026-12-27)
-- [ ] [Offer to restore a backup on the first start](https://github.com/Shreyvats01/chess/issues/88) — `Shreyvats01/chess` (güncellendi: 2026-12-27)
-- [ ] [Show which fetched games you have already reviewed](https://github.com/Shreyvats01/chess/issues/87) — `Shreyvats01/chess` (güncellendi: 2026-12-27)
-- [ ] [Tap a theme after a puzzle to learn about it](https://github.com/Shreyvats01/chess/issues/85) — `Shreyvats01/chess` (güncellendi: 2026-12-27)
+- [ ] [[L10n]: Add a new community language ARB (e.g., Hiligaynon, Spanish, or Japanese)](https://github.com/JeriStack/GhostBuster/issues/26) — `JeriStack/GhostBuster` (güncellendi: 2026-12-28)
+- [ ] [🚀 Welcome to BloomPath — January Phase | Make Your First Contribution](https://github.com/opencodeiiita/BloomPath/issues/133) — `opencodeiiita/BloomPath` (güncellendi: 2026-12-28)
+- [ ] [[Accessibility]: Expand 2.0x text-scale & Semantics widget tests for Voice Script Manager](https://github.com/JeriStack/GhostBuster/issues/29) — `JeriStack/GhostBuster` (güncellendi: 2026-12-28)
+- [ ] [[Docs]: Add physical device QA test report to Device Verification Matrix](https://github.com/JeriStack/GhostBuster/issues/28) — `JeriStack/GhostBuster` (güncellendi: 2026-12-28)
+- [ ] [[UI/UX]: Show subtle playing indicator and duration tag in Ringtone picker](https://github.com/JeriStack/GhostBuster/issues/27) — `JeriStack/GhostBuster` (güncellendi: 2026-12-28)
+- [ ] [Show entry history](https://github.com/authpass/authpass/issues/92) — `authpass/authpass` (güncellendi: 2026-12-28)
+- [ ] [Bug: Daily goal setting is ignored on Home and the streak screen](https://github.com/r1shabhsharma05/Fynn/issues/65) — `r1shabhsharma05/Fynn` (güncellendi: 2026-12-28)
+- [ ] [Bug: Question of the Day can only reach 366 of 882 questions](https://github.com/r1shabhsharma05/Fynn/issues/64) — `r1shabhsharma05/Fynn` (güncellendi: 2026-12-28)
