@@ -1,50 +1,50 @@
 # Önerilen Issue'lar
 
-_Son güncelleme: 2026-12-28 15:04 UTC_
+_Son güncelleme: 2026-12-29 14:11 UTC_
 
 Bu liste her gün otomatik güncellenir. Bir issue seçip PR açtığında
 `scripts/log_contribution.sh` ile `CONTRIBUTIONS.md`'ye kaydet.
 
 ## Python
 
-- [ ] [Add optional machine-readable JSON report](https://github.com/Vikram-Pagadala/hf-dataset-card-check/issues/1) — `Vikram-Pagadala/hf-dataset-card-check` (güncellendi: 2026-12-28)
-- [ ] [Document glob examples and test their behavior](https://github.com/Vikram-Pagadala/cursor-rule-audit/issues/2) — `Vikram-Pagadala/cursor-rule-audit` (güncellendi: 2026-12-28)
-- [ ] [Add per-code finding summary](https://github.com/Vikram-Pagadala/cursor-rule-audit/issues/1) — `Vikram-Pagadala/cursor-rule-audit` (güncellendi: 2026-12-28)
-- [ ] [`repromend incidents --status` accepts any value silently](https://github.com/Boarreto/repromend/issues/95) — `Boarreto/repromend` (güncellendi: 2026-12-28)
-- [ ] [An ignored event returns HTTP 500 when its counter cannot be written](https://github.com/Boarreto/repromend/issues/93) — `Boarreto/repromend` (güncellendi: 2026-12-28)
-- [ ] [pre-commit runs a different Ruff version from CI](https://github.com/Boarreto/repromend/issues/94) — `Boarreto/repromend` (güncellendi: 2026-12-28)
-- [ ] [`repromend incidents` crashes on Windows when the output is redirected](https://github.com/Boarreto/repromend/issues/92) — `Boarreto/repromend` (güncellendi: 2026-12-28)
-- [ ] [Panel: long test commands make the incident detail scroll sideways](https://github.com/Boarreto/repromend/issues/91) — `Boarreto/repromend` (güncellendi: 2026-12-28)
+- [ ] [Identify the asset when portfolio CSV validation fails](https://github.com/mbaresakubva-cyber/W24-Quant-Engine/issues/2) — `mbaresakubva-cyber/W24-Quant-Engine` (güncellendi: 2026-12-29)
+- [ ] [feat(recipe): replay a saved synthetic OpenTelemetry review without recapture](https://github.com/charles-ycg/agent-eval-studio/issues/14) — `charles-ycg/agent-eval-studio` (güncellendi: 2026-12-29)
+- [ ] [Implement validation job for prod models inheriting from base models](https://github.com/oppia/oppia/issues/21869) — `oppia/oppia` (güncellendi: 2026-12-29)
+- [ ] [Handle missing API keys in Research Paper Chat](https://github.com/MasirJafri1/AI-Chatbots-and-Agents/issues/11) — `MasirJafri1/AI-Chatbots-and-Agents` (güncellendi: 2026-12-29)
+- [ ] [consolidation: keep the fixed part of each prompt first, so providers can cache it](https://github.com/Filippo-Venturini/ctxvault/issues/107) — `Filippo-Venturini/ctxvault` (güncellendi: 2026-12-29)
+- [ ] [Add a Terraform rule: S3 bucket with public ACL or security group open to 0.0.0.0/0](https://github.com/engrshoaibh/owasp-security-audit-skill/issues/10) — `engrshoaibh/owasp-security-audit-skill` (güncellendi: 2026-12-29)
+- [ ] [Detect GCP service-account JSON keys and Azure storage connection strings](https://github.com/engrshoaibh/owasp-security-audit-skill/issues/13) — `engrshoaibh/owasp-security-audit-skill` (güncellendi: 2026-12-29)
+- [ ] [Test binary STL files whose header begins with “solid”](https://github.com/maisamakife1-ai/obj-preflight/issues/32) — `maisamakife1-ai/obj-preflight` (güncellendi: 2026-12-29)
 
 ## Javascript
 
-- [ ] [Research resources on Undue Medical Debt site](https://github.com/davgross/homeless-in-slo-resource-guide/issues/531) — `davgross/homeless-in-slo-resource-guide` (güncellendi: 2026-12-28)
-- [ ] [Add Waggle?](https://github.com/davgross/homeless-in-slo-resource-guide/issues/533) — `davgross/homeless-in-slo-resource-guide` (güncellendi: 2026-12-28)
-- [ ] [Accessibility pass: labels, focus states and screen reader output](https://github.com/DhanushNehru/CustomCodeEditor/issues/242) — `DhanushNehru/CustomCodeEditor` (güncellendi: 2026-12-28)
-- [ ] [Docs: make the README GIF smaller](https://github.com/clean09/loopscope/issues/10) — `clean09/loopscope` (güncellendi: 2026-12-28)
-- [ ] [Sintonia: 15 coppie di opposti nuove](https://github.com/chri52/informatica-facile/issues/32) — `chri52/informatica-facile` (güncellendi: 2026-12-28)
-- [ ] [fetch-avatars: a --base with a query or fragment blames index.json for a file outside the download folder](https://github.com/ch-bas/rocketbox-threejs/issues/368) — `ch-bas/rocketbox-threejs` (güncellendi: 2026-12-28)
-- [ ] [[Feature]: Add a Copy Comparison Link button](https://github.com/DivyashreeR008/Open-Agents/issues/2776) — `DivyashreeR008/Open-Agents` (güncellendi: 2026-12-28)
-- [ ] [Good first issue: improve WebGL and keyboard accessibility](https://github.com/shivam6392/genesis-world/issues/3) — `shivam6392/genesis-world` (güncellendi: 2026-12-28)
+- [ ] [noSmooth() breaks positioned WEBGL canvas](https://github.com/processing/p5.js/issues/7548) — `processing/p5.js` (güncellendi: 2026-12-29)
+- [ ] [[Website] Home page header stays see through when reduced transparency is on](https://github.com/blowhorn-ai/blowhorn-site/issues/1442) — `blowhorn-ai/blowhorn-site` (güncellendi: 2026-12-29)
+- [ ] [[Bug]: Class rendering changes commas inside quoted parameter literals](https://github.com/tt-a1i/archify/issues/1127) — `tt-a1i/archify` (güncellendi: 2026-12-29)
+- [ ] [feat(release): downloadable signed Windows installer with clean-machine install testing](https://github.com/Quasynvo/Quasnooze/issues/403) — `Quasynvo/Quasnooze` (güncellendi: 2026-12-29)
+- [ ] [docs(seo): create a long-tail keyword and content map](https://github.com/Quasynvo/Quasnooze/issues/425) — `Quasynvo/Quasnooze` (güncellendi: 2026-12-29)
+- [ ] [feat(a11y): extend the command palette to saved conversations](https://github.com/Quasynvo/Quasnooze/issues/424) — `Quasynvo/Quasnooze` (güncellendi: 2026-12-29)
+- [ ] [feat(voice): drive speaking animation from real output audio](https://github.com/Quasynvo/Quasnooze/issues/423) — `Quasynvo/Quasnooze` (güncellendi: 2026-12-29)
+- [ ] [feat(desktop): remember Signal Ribbon overlay placement](https://github.com/Quasynvo/Quasnooze/issues/422) — `Quasynvo/Quasnooze` (güncellendi: 2026-12-29)
 
 ## Typescript
 
-- [ ] [Move keyboard focus into the Controls, Moves and Feedback panels when they open](https://github.com/Bash-Entertainment/bash-fighter/issues/378) — `Bash-Entertainment/bash-fighter` (güncellendi: 2026-12-28)
-- [ ] [【Contributor】Dela贡献者信息展示添加](https://github.com/Chang-Yo/Dela/issues/199) — `Chang-Yo/Dela` (güncellendi: 2026-12-28)
-- [ ] [Broken external links](https://github.com/ajfriesen/esphome-devices/issues/8) — `ajfriesen/esphome-devices` (güncellendi: 2026-12-28)
-- [ ] [[Documentation]:  Update Nuxt example for 3 version](https://github.com/ueberdosis/tiptap/issues/4965) — `ueberdosis/tiptap` (güncellendi: 2026-12-28)
-- [ ] [Mock Interview: count "2000 new customers" as a number](https://github.com/santoshtanugula/clarity-open-tools/issues/66) — `santoshtanugula/clarity-open-tools` (güncellendi: 2026-12-28)
-- [ ] [A generated TypeScript client leaves a reference's kind empty when the reference is one of a spec oneof's choices](https://github.com/stigmer/stigmer/issues/4242) — `stigmer/stigmer` (güncellendi: 2026-12-28)
-- [ ] [In dark mode, the initials on Settings → Members float with no circle behind them](https://github.com/stigmer/stigmer/issues/4241) — `stigmer/stigmer` (güncellendi: 2026-12-28)
-- [ ] [Show company status in plain words for more registers](https://github.com/stella/stella/issues/13210) — `stella/stella` (güncellendi: 2026-12-28)
+- [ ] [Show a project's facts in a box beside its description](https://github.com/hannahro15/open-source-discovery-platform/issues/261) — `hannahro15/open-source-discovery-platform` (güncellendi: 2026-12-29)
+- [ ] [Add an offline example of a repeated step across parallel jobs](https://github.com/chidori31/runbend/issues/2) — `chidori31/runbend` (güncellendi: 2026-12-29)
+- [ ] [Use the same spacing under every page heading](https://github.com/hannahro15/open-source-discovery-platform/issues/331) — `hannahro15/open-source-discovery-platform` (güncellendi: 2026-12-29)
+- [ ] [Tidy the buttons on the "Page not found" and error pages](https://github.com/hannahro15/open-source-discovery-platform/issues/330) — `hannahro15/open-source-discovery-platform` (güncellendi: 2026-12-29)
+- [ ] [Tidy the wording on the FAQ page](https://github.com/hannahro15/open-source-discovery-platform/issues/329) — `hannahro15/open-source-discovery-platform` (güncellendi: 2026-12-29)
+- [ ] [Style the home page intro and "How it works" section](https://github.com/hannahro15/open-source-discovery-platform/issues/144) — `hannahro15/open-source-discovery-platform` (güncellendi: 2026-12-29)
+- [ ] [Find `.cursorrules` files automatically](https://github.com/bstack-tools/baton/issues/3) — `bstack-tools/baton` (güncellendi: 2026-12-29)
+- [ ] [Test the backoffice in Safari (iPhone or Mac)](https://github.com/nicolasdb/solid-backoffice/issues/100) — `nicolasdb/solid-backoffice` (güncellendi: 2026-12-29)
 
 ## Dart
 
-- [ ] [[L10n]: Add a new community language ARB (e.g., Hiligaynon, Spanish, or Japanese)](https://github.com/JeriStack/GhostBuster/issues/26) — `JeriStack/GhostBuster` (güncellendi: 2026-12-28)
-- [ ] [🚀 Welcome to BloomPath — January Phase | Make Your First Contribution](https://github.com/opencodeiiita/BloomPath/issues/133) — `opencodeiiita/BloomPath` (güncellendi: 2026-12-28)
-- [ ] [[Accessibility]: Expand 2.0x text-scale & Semantics widget tests for Voice Script Manager](https://github.com/JeriStack/GhostBuster/issues/29) — `JeriStack/GhostBuster` (güncellendi: 2026-12-28)
-- [ ] [[Docs]: Add physical device QA test report to Device Verification Matrix](https://github.com/JeriStack/GhostBuster/issues/28) — `JeriStack/GhostBuster` (güncellendi: 2026-12-28)
-- [ ] [[UI/UX]: Show subtle playing indicator and duration tag in Ringtone picker](https://github.com/JeriStack/GhostBuster/issues/27) — `JeriStack/GhostBuster` (güncellendi: 2026-12-28)
-- [ ] [Show entry history](https://github.com/authpass/authpass/issues/92) — `authpass/authpass` (güncellendi: 2026-12-28)
-- [ ] [Bug: Daily goal setting is ignored on Home and the streak screen](https://github.com/r1shabhsharma05/Fynn/issues/65) — `r1shabhsharma05/Fynn` (güncellendi: 2026-12-28)
-- [ ] [Bug: Question of the Day can only reach 366 of 882 questions](https://github.com/r1shabhsharma05/Fynn/issues/64) — `r1shabhsharma05/Fynn` (güncellendi: 2026-12-28)
+- [ ] [docs: shrinkWrap with onEndReached loads every page, and unbounded lists are not supported](https://github.com/Franklyn-R-Silva/mosaic_grid/issues/46) — `Franklyn-R-Silva/mosaic_grid` (güncellendi: 2026-12-29)
+- [ ] [Feature Request: iPad Support](https://github.com/gwitko/Conduit/issues/119) — `gwitko/Conduit` (güncellendi: 2026-12-29)
+- [ ] [Add South African vehicle/home-loan balloon payment amortisation option](https://github.com/thandofrans28-ship-it/sa-money-core/issues/4) — `thandofrans28-ship-it/sa-money-core` (güncellendi: 2026-12-29)
+- [ ] [Show bold text and lists in replies](https://github.com/habtshd/offAI/issues/7) — `habtshd/offAI` (güncellendi: 2026-12-29)
+- [ ] [Review the Amharic replies as a native speaker](https://github.com/habtshd/offAI/issues/5) — `habtshd/offAI` (güncellendi: 2026-12-29)
+- [ ] [Translate the interface into Amharic](https://github.com/habtshd/offAI/issues/6) — `habtshd/offAI` (güncellendi: 2026-12-29)
+- [ ] [Check the Arabic translation](https://github.com/mahabub407/fotonido/issues/8) — `mahabub407/fotonido` (güncellendi: 2026-12-29)
+- [ ] [Test the offline help directory fixture for missing contact data](https://github.com/moviii/paddyguard-mobile-public/issues/20) — `moviii/paddyguard-mobile-public` (güncellendi: 2026-12-29)
