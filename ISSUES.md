@@ -1,50 +1,50 @@
 # Önerilen Issue'lar
 
-_Son güncelleme: 2026-12-31 13:38 UTC_
+_Son güncelleme: 2027-01-01 14:08 UTC_
 
 Bu liste her gün otomatik güncellenir. Bir issue seçip PR açtığında
 `scripts/log_contribution.sh` ile `CONTRIBUTIONS.md`'ye kaydet.
 
 ## Python
 
-- [ ] [test: Cover the rendered Markdown and HTML of the benchmark report](https://github.com/cubrid-lab/cubrid-benchmark/issues/181) — `cubrid-lab/cubrid-benchmark` (güncellendi: 2026-12-31)
-- [ ] [test: Cover worker failures in the multi-threaded driver benchmark](https://github.com/cubrid-lab/cubrid-benchmark/issues/180) — `cubrid-lab/cubrid-benchmark` (güncellendi: 2026-12-31)
-- [ ] [test: Cover the regression rule of the driver baseline summary](https://github.com/cubrid-lab/cubrid-benchmark/issues/179) — `cubrid-lab/cubrid-benchmark` (güncellendi: 2026-12-31)
-- [ ] [docs: Say when the CUBRID-only plugin of the Tier 1 experiment is still needed](https://github.com/cubrid-lab/cubrid-benchmark/issues/176) — `cubrid-lab/cubrid-benchmark` (güncellendi: 2026-12-31)
-- [ ] [test: Check that experiment and run identifiers match their folder names](https://github.com/cubrid-lab/cubrid-benchmark/issues/178) — `cubrid-lab/cubrid-benchmark` (güncellendi: 2026-12-31)
-- [ ] [docs: Correct and complete the section table in the fundamentals README](https://github.com/cubrid-lab/cubrid-cookbook-python/issues/774) — `cubrid-lab/cubrid-cookbook-python` (güncellendi: 2026-12-31)
-- [ ] [test: Check that the ORM overhead aggregates still match their raw measurements](https://github.com/cubrid-lab/cubrid-benchmark/issues/177) — `cubrid-lab/cubrid-benchmark` (güncellendi: 2026-12-31)
-- [ ] [docs: Show in the experiment template how to record a comparable run](https://github.com/cubrid-lab/cubrid-benchmark/issues/175) — `cubrid-lab/cubrid-benchmark` (güncellendi: 2026-12-31)
+- [ ] [Add optional unused-wheel reporting to local inventory](https://github.com/DoneitP1/DepBisect/issues/177) — `DoneitP1/DepBisect` (güncellendi: 2027-01-01)
+- [ ] [Regression-test median evaluation metrics and mean correctness with outlier runs](https://github.com/study8677/memobox/issues/144) — `study8677/memobox` (güncellendi: 2027-01-01)
+- [ ] [Allow static wheelhouse inventory for a single snapshot](https://github.com/DoneitP1/DepBisect/issues/176) — `DoneitP1/DepBisect` (güncellendi: 2027-01-01)
+- [ ] [Call for Community-Authored Blind Test Cases (Zero-Overlap Real-World Memory Suite)](https://github.com/krouter-memory/KRouter/issues/154) — `krouter-memory/KRouter` (güncellendi: 2027-01-01)
+- [ ] [Add optional change-count statistics to static diff](https://github.com/DoneitP1/DepBisect/issues/175) — `DoneitP1/DepBisect` (güncellendi: 2027-01-01)
+- [ ] [Allow versioned saved JSON reports with human-readable stdout](https://github.com/DoneitP1/DepBisect/issues/173) — `DoneitP1/DepBisect` (güncellendi: 2027-01-01)
+- [ ] [Add JSON output for uv dependency explanations](https://github.com/DoneitP1/DepBisect/issues/167) — `DoneitP1/DepBisect` (güncellendi: 2027-01-01)
+- [ ] [Extend JSON error output to static CLI commands](https://github.com/DoneitP1/DepBisect/issues/166) — `DoneitP1/DepBisect` (güncellendi: 2027-01-01)
 
 ## Javascript
 
-- [ ] [Let browsers keep files that never change](https://github.com/betterbohol/better-bohol/issues/85) — `betterbohol/better-bohol` (güncellendi: 2026-12-31)
-- [ ] [Mark Hindi words as Hindi in the sign library](https://github.com/mitarthpathak/yap-render/issues/86) — `mitarthpathak/yap-render` (güncellendi: 2026-12-31)
-- [ ] [Add Fly.io and Coolify 1-click DNS presets in /dashboard/ and CLI](https://github.com/openindo/openindo.com/issues/71) — `openindo/openindo.com` (güncellendi: 2026-12-31)
-- [ ] [Add --json output flag to openindo CLI subcommands](https://github.com/openindo/openindo.com/issues/70) — `openindo/openindo.com` (güncellendi: 2026-12-31)
-- [ ] [Turn off browser features the site does not use](https://github.com/betterbohol/better-bohol/issues/86) — `betterbohol/better-bohol` (güncellendi: 2026-12-31)
-- [ ] [feat(audio): Add notification sound volume control and mute toggle](https://github.com/moisesz10/Loqui/issues/35) — `moisesz10/Loqui` (güncellendi: 2026-12-31)
-- [ ] [feat(chat): Add message search/filter inside active channel](https://github.com/moisesz10/Loqui/issues/34) — `moisesz10/Loqui` (güncellendi: 2026-12-31)
-- [ ] [feat(ui): Add keyboard shortcuts for Mute and Deafen in voice channels](https://github.com/moisesz10/Loqui/issues/33) — `moisesz10/Loqui` (güncellendi: 2026-12-31)
+- [ ] [HER Hack-Astron #10 | Spark × SparkACEHarness Local Agent Challenge｜端侧 Agent 实战挑战赛](https://github.com/XHToken/spark-ace-harness/issues/7) — `XHToken/spark-ace-harness` (güncellendi: 2027-01-01)
+- [ ] [[3D] Split the dog skeleton into named bones](https://github.com/Micromubi/vetcare/issues/2) — `Micromubi/vetcare` (güncellendi: 2027-01-01)
+- [ ] [💡Allow playing Comment Voice Replies](https://github.com/code-charity/youtube/issues/4200) — `code-charity/youtube` (güncellendi: 2027-01-01)
+- [ ] [[Chore] Move the demo services image off Node 18 (EOL) and build from a lockfile](https://github.com/sanjaysaini383/observability-platform/issues/23) — `sanjaysaini383/observability-platform` (güncellendi: 2027-01-01)
+- [ ] [Go: a renamed method or field is not told when the value comes out of a channel](https://github.com/LeoBernazzoli/co-op/issues/898) — `LeoBernazzoli/co-op` (güncellendi: 2027-01-01)
+- [ ] [C#: in a Program.cs without a class, a renamed method of a variable is not told](https://github.com/LeoBernazzoli/co-op/issues/897) — `LeoBernazzoli/co-op` (güncellendi: 2027-01-01)
+- [ ] [Without a connection, coop plan says "Nobody has shared a plan.", which it cannot know](https://github.com/LeoBernazzoli/co-op/issues/896) — `LeoBernazzoli/co-op` (güncellendi: 2027-01-01)
+- [ ] [Rust: after "use super::stock::Level" a renamed method or field of Level is not told](https://github.com/LeoBernazzoli/co-op/issues/895) — `LeoBernazzoli/co-op` (güncellendi: 2027-01-01)
 
 ## Typescript
 
-- [ ] [Show a concrete first command when the job list is empty](https://github.com/mahmoudAli-lab/Fourline/issues/11) — `mahmoudAli-lab/Fourline` (güncellendi: 2026-12-31)
-- [ ] [[Tech]: Test active-tab provider detection and message delivery with a mocked browser](https://github.com/vib3withsimran/AI-Context-Companion/issues/203) — `vib3withsimran/AI-Context-Companion` (güncellendi: 2026-12-31)
-- [ ] [CI fetches the public sdk-js submodule with a token](https://github.com/zrzur/web/issues/177) — `zrzur/web` (güncellendi: 2026-12-31)
-- [ ] [Run the tests of the public pages, the plugin SDK and the security headers in CI](https://github.com/zrzur/web/issues/176) — `zrzur/web` (güncellendi: 2026-12-31)
-- [ ] [[good first issue, hacktoberfest] 🀄 Add new Video Game Quote 507 (good-first-issue)](https://github.com/lingdojo/kana-dojo/issues/36735) — `lingdojo/kana-dojo` (güncellendi: 2026-12-31)
-- [ ] [secrets: detect Shopify access tokens](https://github.com/VefkHQ/vefkit/issues/296) — `VefkHQ/vefkit` (güncellendi: 2026-12-31)
-- [ ] [secrets: detect Supabase secret keys](https://github.com/VefkHQ/vefkit/issues/297) — `VefkHQ/vefkit` (güncellendi: 2026-12-31)
-- [ ] [[Analytics] Add Reservoir Sampling (Algorithm R) Stream Sampler in src/lib/analytics/reservoir-sample.ts](https://github.com/TheVicky1/Pact_OS/issues/961) — `TheVicky1/Pact_OS` (güncellendi: 2026-12-31)
+- [ ] [Commit the storybook.lock file that Storybook 11.1 generates](https://github.com/magoon-labs/gamelord/issues/701) — `magoon-labs/gamelord` (güncellendi: 2027-01-01)
+- [ ] [Bundled homebrew games show their file names instead of their titles](https://github.com/magoon-labs/gamelord/issues/683) — `magoon-labs/gamelord` (güncellendi: 2027-01-01)
+- [ ] [Long ROM folder path pushes the buttons out of Settings > Library](https://github.com/magoon-labs/gamelord/issues/668) — `magoon-labs/gamelord` (güncellendi: 2027-01-01)
+- [ ] [[Docs/Trust]: Add a plain-language Data & Privacy page linked from the app](https://github.com/divyanshakya966/Next-Gen-Skillforge/issues/105) — `divyanshakya966/Next-Gen-Skillforge` (güncellendi: 2027-01-01)
+- [ ] [Let readers jump to a file in long tours](https://github.com/Krish6115/GitKitty/issues/54) — `Krish6115/GitKitty` (güncellendi: 2027-01-01)
+- [ ] [Accessibility: label icon buttons and describe the charts](https://github.com/coderTanisha22/Caring-AI/issues/8) — `coderTanisha22/Caring-AI` (güncellendi: 2027-01-01)
+- [ ] [Add an Arabic README (README.ar.md)](https://github.com/mohmad-dev/eg-phone-js/issues/4) — `mohmad-dev/eg-phone-js` (güncellendi: 2027-01-01)
+- [ ] [feat(preset): Nuxt preset for client-exposed NUXT_PUBLIC_* secrets](https://github.com/mohmad-dev/envpilot/issues/7) — `mohmad-dev/envpilot` (güncellendi: 2027-01-01)
 
 ## Dart
 
-- [ ] [Newcomer guide: your first Rise contribution, end to end](https://github.com/anubhavaanand/code-amber-rise/issues/4) — `anubhavaanand/code-amber-rise` (güncellendi: 2026-12-31)
-- [ ] [Newcomer guide: finding an issue, opening a PR, and which docs to read](https://github.com/anubhavaanand/code-amber-rise/issues/3) — `anubhavaanand/code-amber-rise` (güncellendi: 2026-12-31)
-- [ ] [[Bug] 从视频 A 的推荐列表进入视频 B 后，横竖屏切换会回弹到 A 的方向](https://github.com/dev4harmony/PiliPlus/issues/236) — `dev4harmony/PiliPlus` (güncellendi: 2026-12-31)
-- [ ] [Add troubleshooting entries for common local setup problems](https://github.com/NxtLabTech/DoubtQueue/issues/48) — `NxtLabTech/DoubtQueue` (güncellendi: 2026-12-31)
-- [ ] [feat: implement Redis-backed WebSocket communication across workers](https://github.com/adityarajput0704/Drop4Life-Blood-Donation-Network/issues/2) — `adityarajput0704/Drop4Life-Blood-Donation-Network` (güncellendi: 2026-12-31)
-- [ ] [[Bug] 快捷方式菜单无法展示](https://github.com/TNT-Likely/BeeCount/issues/671) — `TNT-Likely/BeeCount` (güncellendi: 2026-12-31)
-- [ ] [Add tests for fillGalleryInputs in the CLI](https://github.com/casama-ai/casama/issues/2) — `casama-ai/casama` (güncellendi: 2026-12-30)
-- [ ] [Null check operator used on a null value](https://github.com/vintage/scratcher/issues/50) — `vintage/scratcher` (güncellendi: 2026-12-30)
+- [ ] [🎨 UI: Harden Accessibility (Text Scaling) & Motion Preferences](https://github.com/Zcross091/KuroX/issues/26) — `Zcross091/KuroX` (güncellendi: 2027-01-01)
+- [ ] [Fix Emergency Medical ID Condition cell overflow on phone width](https://github.com/CodeByArnob/ThalCare-Plus/issues/5) — `CodeByArnob/ThalCare-Plus` (güncellendi: 2027-01-01)
+- [ ] [Warn clearly before exporting an unencrypted backup](https://github.com/CodeByArnob/ThalCare-Plus/issues/8) — `CodeByArnob/ThalCare-Plus` (güncellendi: 2027-01-01)
+- [ ] [Add a regression test that release manifest has no network permission](https://github.com/CodeByArnob/ThalCare-Plus/issues/7) — `CodeByArnob/ThalCare-Plus` (güncellendi: 2027-01-01)
+- [ ] [Add platform folders to the example app and check it on a device](https://github.com/crawlclick/crawlclick-flutter/issues/1) — `crawlclick/crawlclick-flutter` (güncellendi: 2027-01-01)
+- [ ] [[Nettoyage] Supprimer les utilitaires inutilisés hérités du modèle de départ](https://github.com/ckan-cheick/ar-war/issues/6) — `ckan-cheick/ar-war` (güncellendi: 2027-01-01)
+- [ ] [[Tests] Ajouter des tests unitaires complets pour RoomCode (encodage IP et checksum)](https://github.com/ckan-cheick/ar-war/issues/5) — `ckan-cheick/ar-war` (güncellendi: 2027-01-01)
+- [ ] [[Accessibilité] Option de viseur (réticule) à contraste élevé sur le HUD](https://github.com/ckan-cheick/ar-war/issues/4) — `ckan-cheick/ar-war` (güncellendi: 2027-01-01)
