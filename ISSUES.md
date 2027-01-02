@@ -1,50 +1,50 @@
 # Önerilen Issue'lar
 
-_Son güncelleme: 2027-01-01 14:08 UTC_
+_Son güncelleme: 2027-01-02 12:46 UTC_
 
 Bu liste her gün otomatik güncellenir. Bir issue seçip PR açtığında
 `scripts/log_contribution.sh` ile `CONTRIBUTIONS.md`'ye kaydet.
 
 ## Python
 
-- [ ] [Add optional unused-wheel reporting to local inventory](https://github.com/DoneitP1/DepBisect/issues/177) — `DoneitP1/DepBisect` (güncellendi: 2027-01-01)
-- [ ] [Regression-test median evaluation metrics and mean correctness with outlier runs](https://github.com/study8677/memobox/issues/144) — `study8677/memobox` (güncellendi: 2027-01-01)
-- [ ] [Allow static wheelhouse inventory for a single snapshot](https://github.com/DoneitP1/DepBisect/issues/176) — `DoneitP1/DepBisect` (güncellendi: 2027-01-01)
-- [ ] [Call for Community-Authored Blind Test Cases (Zero-Overlap Real-World Memory Suite)](https://github.com/krouter-memory/KRouter/issues/154) — `krouter-memory/KRouter` (güncellendi: 2027-01-01)
-- [ ] [Add optional change-count statistics to static diff](https://github.com/DoneitP1/DepBisect/issues/175) — `DoneitP1/DepBisect` (güncellendi: 2027-01-01)
-- [ ] [Allow versioned saved JSON reports with human-readable stdout](https://github.com/DoneitP1/DepBisect/issues/173) — `DoneitP1/DepBisect` (güncellendi: 2027-01-01)
-- [ ] [Add JSON output for uv dependency explanations](https://github.com/DoneitP1/DepBisect/issues/167) — `DoneitP1/DepBisect` (güncellendi: 2027-01-01)
-- [ ] [Extend JSON error output to static CLI commands](https://github.com/DoneitP1/DepBisect/issues/166) — `DoneitP1/DepBisect` (güncellendi: 2027-01-01)
+- [ ] [--linked does not say when names were dropped as too common](https://github.com/tonydzi/hot-session-search/issues/47) — `tonydzi/hot-session-search` (güncellendi: 2027-01-02)
+- [ ] [Show what a gap in the evidence is, not only its title](https://github.com/shuxiachai/academic-commercialization-agent/issues/1962) — `shuxiachai/academic-commercialization-agent` (güncellendi: 2027-01-02)
+- [ ] [Give a market size the year that stands directly before it](https://github.com/shuxiachai/academic-commercialization-agent/issues/1960) — `shuxiachai/academic-commercialization-agent` (güncellendi: 2027-01-02)
+- [ ] [Let "[...]" end a sentence when the page looks for market sizes](https://github.com/shuxiachai/academic-commercialization-agent/issues/1959) — `shuxiachai/academic-commercialization-agent` (güncellendi: 2027-01-02)
+- [ ] [Make the command line work on Windows](https://github.com/PALLATARUNTEJA/open_job_feeds/issues/20) — `PALLATARUNTEJA/open_job_feeds` (güncellendi: 2027-01-02)
+- [ ] [Leave out papers and theses in university libraries from the market sources](https://github.com/shuxiachai/academic-commercialization-agent/issues/1957) — `shuxiachai/academic-commercialization-agent` (güncellendi: 2027-01-02)
+- [ ] [Document the fork-to-feature-branch PR workflow for first-time contributors](https://github.com/cnusrini/rx_arrow/issues/43) — `cnusrini/rx_arrow` (güncellendi: 2027-01-02)
+- [ ] [Count one document at two addresses of a government site as one source](https://github.com/shuxiachai/academic-commercialization-agent/issues/1955) — `shuxiachai/academic-commercialization-agent` (güncellendi: 2027-01-02)
 
 ## Javascript
 
-- [ ] [HER Hack-Astron #10 | Spark × SparkACEHarness Local Agent Challenge｜端侧 Agent 实战挑战赛](https://github.com/XHToken/spark-ace-harness/issues/7) — `XHToken/spark-ace-harness` (güncellendi: 2027-01-01)
-- [ ] [[3D] Split the dog skeleton into named bones](https://github.com/Micromubi/vetcare/issues/2) — `Micromubi/vetcare` (güncellendi: 2027-01-01)
-- [ ] [💡Allow playing Comment Voice Replies](https://github.com/code-charity/youtube/issues/4200) — `code-charity/youtube` (güncellendi: 2027-01-01)
-- [ ] [[Chore] Move the demo services image off Node 18 (EOL) and build from a lockfile](https://github.com/sanjaysaini383/observability-platform/issues/23) — `sanjaysaini383/observability-platform` (güncellendi: 2027-01-01)
-- [ ] [Go: a renamed method or field is not told when the value comes out of a channel](https://github.com/LeoBernazzoli/co-op/issues/898) — `LeoBernazzoli/co-op` (güncellendi: 2027-01-01)
-- [ ] [C#: in a Program.cs without a class, a renamed method of a variable is not told](https://github.com/LeoBernazzoli/co-op/issues/897) — `LeoBernazzoli/co-op` (güncellendi: 2027-01-01)
-- [ ] [Without a connection, coop plan says "Nobody has shared a plan.", which it cannot know](https://github.com/LeoBernazzoli/co-op/issues/896) — `LeoBernazzoli/co-op` (güncellendi: 2027-01-01)
-- [ ] [Rust: after "use super::stock::Level" a renamed method or field of Level is not told](https://github.com/LeoBernazzoli/co-op/issues/895) — `LeoBernazzoli/co-op` (güncellendi: 2027-01-01)
+- [ ] [Comprison on NULL differes from SQL](https://github.com/AlaSQL/alasql/issues/1414) — `AlaSQL/alasql` (güncellendi: 2027-01-02)
+- [ ] [Written-answer feedback says "All the key terms are there" for words that have no key terms](https://github.com/ethansmm07/Daily-Definitions/issues/1) — `ethansmm07/Daily-Definitions` (güncellendi: 2027-01-02)
+- [ ] [Feature: allow editing all habit fields (note, priority, color, icon)](https://github.com/DevHomes/TrackHOBI/issues/5) — `DevHomes/TrackHOBI` (güncellendi: 2027-01-02)
+- [ ] [Do not use Exchange Rate Value as the transaction value](https://github.com/EricJunior1/savewise-statement-importer/issues/200) — `EricJunior1/savewise-statement-importer` (güncellendi: 2027-01-02)
+- [ ] [[Feature Proposal] Add new privacy-safe features to the Community section](https://github.com/Jayant-Chaudhary/medBrief/issues/7) — `Jayant-Chaudhary/medBrief` (güncellendi: 2027-01-02)
+- [ ] [HER Hack-Astron #10 | Spark × SparkACEHarness Local Agent Challenge｜端侧 Agent 实战挑战赛](https://github.com/XHToken/spark-ace-harness/issues/7) — `XHToken/spark-ace-harness` (güncellendi: 2027-01-02)
+- [ ] [More kinds of company: a hospital, an online shop, an electricity company?](https://github.com/colombo-77/Trapman/issues/1) — `colombo-77/Trapman` (güncellendi: 2027-01-02)
+- [ ] [Export bookmarks to a file](https://github.com/ArtAstryx/ArtBrowser/issues/2) — `ArtAstryx/ArtBrowser` (güncellendi: 2027-01-02)
 
 ## Typescript
 
-- [ ] [Commit the storybook.lock file that Storybook 11.1 generates](https://github.com/magoon-labs/gamelord/issues/701) — `magoon-labs/gamelord` (güncellendi: 2027-01-01)
-- [ ] [Bundled homebrew games show their file names instead of their titles](https://github.com/magoon-labs/gamelord/issues/683) — `magoon-labs/gamelord` (güncellendi: 2027-01-01)
-- [ ] [Long ROM folder path pushes the buttons out of Settings > Library](https://github.com/magoon-labs/gamelord/issues/668) — `magoon-labs/gamelord` (güncellendi: 2027-01-01)
-- [ ] [[Docs/Trust]: Add a plain-language Data & Privacy page linked from the app](https://github.com/divyanshakya966/Next-Gen-Skillforge/issues/105) — `divyanshakya966/Next-Gen-Skillforge` (güncellendi: 2027-01-01)
-- [ ] [Let readers jump to a file in long tours](https://github.com/Krish6115/GitKitty/issues/54) — `Krish6115/GitKitty` (güncellendi: 2027-01-01)
-- [ ] [Accessibility: label icon buttons and describe the charts](https://github.com/coderTanisha22/Caring-AI/issues/8) — `coderTanisha22/Caring-AI` (güncellendi: 2027-01-01)
-- [ ] [Add an Arabic README (README.ar.md)](https://github.com/mohmad-dev/eg-phone-js/issues/4) — `mohmad-dev/eg-phone-js` (güncellendi: 2027-01-01)
-- [ ] [feat(preset): Nuxt preset for client-exposed NUXT_PUBLIC_* secrets](https://github.com/mohmad-dev/envpilot/issues/7) — `mohmad-dev/envpilot` (güncellendi: 2027-01-01)
+- [ ] [Docs: the ChatCopsBot page says it doesn't follow links, but `crawl` does](https://github.com/codercops/chatcops/issues/665) — `codercops/chatcops` (güncellendi: 2027-01-02)
+- [ ] [【OSCP】YASA漏洞复现实践](https://github.com/antgroup/YASA-Engine/issues/57) — `antgroup/YASA-Engine` (güncellendi: 2027-01-02)
+- [ ] [Einstellungen: sichtbare Backticks im Text zum Terminal-Befehl](https://github.com/elija-7580/Based/issues/608) — `elija-7580/Based` (güncellendi: 2027-01-02)
+- [ ] [Remember window size and position between launches](https://github.com/Jatinprajapati7869/grokbot-multi-account/issues/5) — `Jatinprajapati7869/grokbot-multi-account` (güncellendi: 2027-01-02)
+- [ ] [secrets: detect Databricks access tokens](https://github.com/VefkHQ/vefkit/issues/311) — `VefkHQ/vefkit` (güncellendi: 2027-01-02)
+- [ ] [Allow removing a file attached to an unsent message](https://github.com/Jatinprajapati7869/grokbot-multi-account/issues/4) — `Jatinprajapati7869/grokbot-multi-account` (güncellendi: 2027-01-02)
+- [ ] [Keep chat position when reading older messages](https://github.com/Jatinprajapati7869/grokbot-multi-account/issues/3) — `Jatinprajapati7869/grokbot-multi-account` (güncellendi: 2027-01-02)
+- [ ] [secrets: detect Linear API keys](https://github.com/VefkHQ/vefkit/issues/310) — `VefkHQ/vefkit` (güncellendi: 2027-01-02)
 
 ## Dart
 
-- [ ] [🎨 UI: Harden Accessibility (Text Scaling) & Motion Preferences](https://github.com/Zcross091/KuroX/issues/26) — `Zcross091/KuroX` (güncellendi: 2027-01-01)
-- [ ] [Fix Emergency Medical ID Condition cell overflow on phone width](https://github.com/CodeByArnob/ThalCare-Plus/issues/5) — `CodeByArnob/ThalCare-Plus` (güncellendi: 2027-01-01)
-- [ ] [Warn clearly before exporting an unencrypted backup](https://github.com/CodeByArnob/ThalCare-Plus/issues/8) — `CodeByArnob/ThalCare-Plus` (güncellendi: 2027-01-01)
-- [ ] [Add a regression test that release manifest has no network permission](https://github.com/CodeByArnob/ThalCare-Plus/issues/7) — `CodeByArnob/ThalCare-Plus` (güncellendi: 2027-01-01)
-- [ ] [Add platform folders to the example app and check it on a device](https://github.com/crawlclick/crawlclick-flutter/issues/1) — `crawlclick/crawlclick-flutter` (güncellendi: 2027-01-01)
-- [ ] [[Nettoyage] Supprimer les utilitaires inutilisés hérités du modèle de départ](https://github.com/ckan-cheick/ar-war/issues/6) — `ckan-cheick/ar-war` (güncellendi: 2027-01-01)
-- [ ] [[Tests] Ajouter des tests unitaires complets pour RoomCode (encodage IP et checksum)](https://github.com/ckan-cheick/ar-war/issues/5) — `ckan-cheick/ar-war` (güncellendi: 2027-01-01)
-- [ ] [[Accessibilité] Option de viseur (réticule) à contraste élevé sur le HUD](https://github.com/ckan-cheick/ar-war/issues/4) — `ckan-cheick/ar-war` (güncellendi: 2027-01-01)
+- [ ] [Show how many sessions are in the list](https://github.com/NxtLabTech/DoubtQueue/issues/113) — `NxtLabTech/DoubtQueue` (güncellendi: 2027-01-02)
+- [ ] [UX: Clearly show supported import sources (WHOOP, NOOP, Apple Health) in the Import UI](https://github.com/OpenStrap/edge/issues/1347) — `OpenStrap/edge` (güncellendi: 2027-01-02)
+- [ ] [[Linux] 统一桌面预加载开关，放开播放锁、画面旋转与高倍速音频滤镜](https://github.com/Sxuan-Coder/open-apex-drama/issues/236) — `Sxuan-Coder/open-apex-drama` (güncellendi: 2027-01-02)
+- [ ] [[Linux] 修复老板键设置页文案误导与最小化恢复状态脱节](https://github.com/Sxuan-Coder/open-apex-drama/issues/239) — `Sxuan-Coder/open-apex-drama` (güncellendi: 2027-01-02)
+- [ ] [[Linux] 修复剧集分享与诊断日志导出（替换不可用的 share_plus）](https://github.com/Sxuan-Coder/open-apex-drama/issues/235) — `Sxuan-Coder/open-apex-drama` (güncellendi: 2027-01-02)
+- [ ] [Show weeks and months in the "time ago" text](https://github.com/NxtLabTech/DoubtQueue/issues/112) — `NxtLabTech/DoubtQueue` (güncellendi: 2027-01-02)
+- [ ] [Placements.confirm cannot be retried after a transport failure: it returns alreadyConfirmed](https://github.com/crawlclick/crawlclick-flutter/issues/10) — `crawlclick/crawlclick-flutter` (güncellendi: 2027-01-02)
+- [ ] [[Feature] 您好，导航栏易读性差](https://github.com/TNT-Likely/BeeCount/issues/484) — `TNT-Likely/BeeCount` (güncellendi: 2027-01-02)
